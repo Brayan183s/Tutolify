@@ -1,0 +1,93 @@
+.login-page { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 48px 24px 32px; }
+.login-brand { display: flex; align-items: center; flex-direction: column; gap: 16px; margin-bottom: 32px; }
+.login-brand img { width: 48px; height: 48px; }
+.login-card { width: min(100%, 448px); padding: 40px; }
+.login-card h1 { font-size: 40px; margin: 8px 0 16px; }
+.login-card .intro { margin-bottom: 32px; }
+.login-footer { text-align: center; margin: 32px 0 0; font-size: 12px; color: var(--texto-suave); }
+.login-note { margin: 16px 0 0; text-align: center; font-size: 12px; color: var(--texto-suave); }
+.app-header { height: 88px; padding: 0 32px; background: var(--superficie); border-bottom: 1px solid var(--gris-claro); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.header-brand { display: flex; align-items: center; gap: 16px; }
+.app-shell { display: grid; grid-template-columns: 248px minmax(0, 1fr); min-height: calc(100svh - 88px); }
+.sidebar { background: var(--marfil); padding: 32px 24px; border-right: 1px solid var(--gris-claro); }
+.sidebar .eyebrow { margin-bottom: 24px; padding: 0 16px; }
+.sidebar nav { display: grid; gap: 8px; }
+.sidebar a, .sidebar button { min-height: 48px; display: flex; align-items: center; gap: 16px; width: 100%; padding: 8px 16px; border: 0; border-left: 2px solid transparent; text-align: left; background: transparent; color: var(--carbon); text-decoration: none; border-radius: 0 8px 8px 0; }
+.sidebar [aria-current=page] { border-left-color: var(--carbon); font-weight: 600; background: var(--marmol); }
+.sidebar a:hover, .sidebar button:hover { background: var(--marmol); }
+.sidebar .logout { margin-top: 32px; border-top: 1px solid var(--gris-claro); padding-top: 16px; }
+.content { width: 100%; max-width: 1184px; margin: 0 auto; padding: 48px 32px; min-width: 0; }
+.page-header { margin-bottom: 32px; }
+.stats-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.stat-value { font-family: var(--serif); font-size: 40px; line-height: 1.2; }
+.stat-card { display: grid; grid-template-columns: 1fr auto; gap: 16px; }
+.stat-card > .icon { grid-column: 2; grid-row: 1; }
+.stat-card h2 { font: 500 14px/1.6 var(--sans); grid-column: 1; grid-row: 1; margin: 0; }
+.stat-card .stat-value { grid-column: 1 / -1; margin: 0; }
+.quick-access { margin-top: 40px; }
+.quick-access h2 { margin-bottom: 16px; }
+.student-list { padding: 24px 0 0; overflow: hidden; }
+.student-list .search-field, .student-list #list-status, .student-list #page-error { margin-left: 24px; margin-right: 24px; }
+.search-field { max-width: 480px; }
+.search-input { position: relative; }
+.search-input .icon { position: absolute; top: 12px; left: 16px; }
+.search-input input { padding-left: 56px; }
+.student-link { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; font-size: 14px; }
+@media (max-width: 600px) {
+  .student-list { padding-bottom: 8px; }
+  .student-list .data-table { padding: 0 24px; }
+  .student-list td[data-label]::before { content: attr(data-label); display: block; color: var(--texto-suave); font-size: 12px; }
+  .student-list td:first-child { padding-top: 16px; font-weight: 500; }
+}
+.form-card { width: 100%; max-width: 720px; margin: 0 auto; }
+.form-card h1 { font-size: 28px; }
+.form-section { border: 0; padding: 0; margin: 32px 0 0; min-width: 0; }
+.form-section legend { font: 600 20px/1.6 var(--serif); padding: 0; margin-bottom: 24px; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; }
+@media (max-width: 600px) { .form-grid { grid-template-columns: minmax(0,1fr); gap: 0; } }
+.upload-zone h2 { font-size: 20px; margin: 16px 0; }
+.upload-zone.dragging { background: var(--marfil); border-color: var(--carbon); }
+.upload-zone .file-input { min-height: 1px; }
+.file-input:focus-visible + label { outline: 2px solid var(--carbon); outline-offset: 2px; }
+.file-name { overflow-wrap: anywhere; margin-top: 16px; }
+.checkbox-field { margin-top: 24px; }
+.checkbox-field label { display: flex; align-items: center; gap: 16px; min-height: 44px; cursor: pointer; }
+.checkbox-field input { width: 20px; height: 20px; min-height: 20px; margin: 0; accent-color: var(--carbon); }
+.detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.student-heading { display: flex; align-items: flex-start; gap: 24px; }
+.student-heading > div:last-child { min-width: 0; }
+.student-heading h1 { overflow-wrap: anywhere; }
+.student-avatar { display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 64px; height: 64px; background: var(--marfil); border-radius: 10px; }
+.student-avatar .icon { width: 32px; height: 32px; }
+.data-details { margin: 0; display: grid; gap: 24px; }
+.data-details dt { color: var(--texto-suave); font-size: 12px; margin-bottom: 8px; }
+.data-details dd { margin: 0; overflow-wrap: anywhere; }
+.student-actions { margin-top: 24px; }
+.actions-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 600px) {
+  .student-heading { gap: 16px; }
+  .student-avatar { width: 48px; height: 48px; }
+  .actions-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.profile-menu { position: relative; }
+.profile-menu summary { display: flex; align-items: center; gap: 8px; cursor: pointer; min-height: 48px; font-size: 14px; }
+.profile-menu button { position: absolute; right: 0; top: 56px; white-space: nowrap; z-index: 10; }
+.mobile-menu { display: none; }
+.skip-link { position: fixed; top: -80px; left: 16px; z-index: 50; }
+.skip-link:focus { top: 16px; }
+@media (max-width: 899px) {
+  .app-header { height: 80px; padding: 0 24px; }
+  .app-shell { display: block; min-height: calc(100svh - 80px); }
+  .mobile-menu { display: inline-flex; }
+  .sidebar { position: fixed; top: 80px; left: 0; bottom: 0; width: 272px; max-width: 100%; z-index: 20; display: none; overflow-y: auto; }
+  .sidebar.is-open { display: block; }
+  .content { padding: 32px 24px; }
+}
+@media (max-width: 600px) {
+  .login-page { padding: 32px 16px; }
+  .login-card { padding: 32px 24px; }
+  .login-card h1 { font-size: 28px; }
+  .header-brand .brand { font-size: 20px; }
+  .profile-name { max-width: 96px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .stats-grid, .detail-grid { grid-template-columns: minmax(0, 1fr); }
+}

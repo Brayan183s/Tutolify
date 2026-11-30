@@ -1,0 +1,28 @@
+{
+  "name": "tutolify",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tutolify — gestión de tutorías del ITSZN",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "keys": "node src/tools/keys.mjs",
+    "db:init": "node db/init.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "docx": "^9.16.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-mysql-session": "^3.0.3",
+    "express-rate-limit": "^8.7.5",
+    "express-session": "^1.19.0",
+    "helmet": "^8.3.0",
+    "multer": "^2.5.0",
+    "mysql2": "^3.25.0"
+  }
+}

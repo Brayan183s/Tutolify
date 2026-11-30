@@ -1,0 +1,123 @@
+SET FOREIGN_KEY_CHECKS=0;
+DROP TABLE IF EXISTS sesiones, bitacora_seguridad, fichas_identificacion, tutorias, canalizaciones, alumnos, areas_apoyo, carreras, tutores, usuarios, roles;
+SET FOREIGN_KEY_CHECKS=1;
+
+CREATE TABLE roles (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(30) NOT NULL UNIQUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE usuarios (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  usuario_cifrado VARBINARY(255) NOT NULL,
+  usuario_hash CHAR(64) CHARACTER SET ascii COLLATE ascii_bin NOT NULL UNIQUE,
+  password_hash VARCHAR(100) CHARACTER SET ascii NOT NULL,
+  rol_id INT UNSIGNED NOT NULL,
+  intentos_fallidos TINYINT UNSIGNED NOT NULL DEFAULT 0,
+  bloqueado_hasta DATETIME(3) NULL,
+  ultimo_acceso DATETIME(3) NULL,
+  activo TINYINT(1) NOT NULL DEFAULT 1,
+  creado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (rol_id) REFERENCES roles(id) ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE tutores (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  usuario_id INT UNSIGNED NOT NULL UNIQUE,
+  nombre_completo VARCHAR(120) NOT NULL,
+  FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE carreras (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(120) NOT NULL UNIQUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE areas_apoyo (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL UNIQUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE alumnos (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  tutor_id INT UNSIGNED NOT NULL,
+  numero_control VARCHAR(20) NOT NULL UNIQUE,
+  nombre_completo VARCHAR(120) NOT NULL,
+  correo VARCHAR(254) NOT NULL,
+  telefono CHAR(10) NOT NULL,
+  carrera_id INT UNSIGNED NOT NULL,
+  semestre TINYINT UNSIGNED NOT NULL CHECK (semestre BETWEEN 1 AND 12),
+  grupo VARCHAR(10) NOT NULL,
+  creado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  actualizado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_alumnos_tutor (tutor_id),
+  FOREIGN KEY (tutor_id) REFERENCES tutores(id) ON UPDATE CASCADE,
+  FOREIGN KEY (carrera_id) REFERENCES carreras(id) ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE fichas_identificacion (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  alumno_id INT UNSIGNED NOT NULL,
+  subido_por_tutor_id INT UNSIGNED NOT NULL,
+  nombre_original VARCHAR(255) NOT NULL,
+  nombre_almacenado VARCHAR(41) NOT NULL UNIQUE,
+  ruta_relativa VARCHAR(100) NOT NULL,
+  mime VARCHAR(100) NOT NULL,
+  tamano_bytes BIGINT UNSIGNED NOT NULL,
+  requisitada TINYINT(1) NOT NULL CHECK (requisitada = 1),
+  creado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  eliminado_en DATETIME NULL,
+  vigencia TINYINT GENERATED ALWAYS AS (CASE WHEN eliminado_en IS NULL THEN 1 ELSE NULL END) STORED,
+  UNIQUE KEY uq_ficha_vigente (alumno_id, vigencia),
+  FOREIGN KEY (alumno_id) REFERENCES alumnos(id) ON UPDATE CASCADE,
+  FOREIGN KEY (subido_por_tutor_id) REFERENCES tutores(id) ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE tutorias (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  alumno_id INT UNSIGNED NOT NULL,
+  tutor_id INT UNSIGNED NOT NULL,
+  tipo ENUM('entrevista_inicial','atencion_individual') NOT NULL,
+  fecha DATE NOT NULL,
+  observaciones TEXT NOT NULL,
+  creado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  actualizado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  eliminado_en DATETIME NULL,
+  INDEX idx_tutorias_alumno_fecha (alumno_id, fecha),
+  FOREIGN KEY (alumno_id) REFERENCES alumnos(id) ON UPDATE CASCADE,
+  FOREIGN KEY (tutor_id) REFERENCES tutores(id) ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE canalizaciones (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  alumno_id INT UNSIGNED NOT NULL,
+  tutor_id INT UNSIGNED NOT NULL,
+  area_apoyo_id INT UNSIGNED NOT NULL,
+  motivo TEXT NOT NULL,
+  fecha DATE NOT NULL,
+  estatus ENUM('pendiente','atendida') NOT NULL DEFAULT 'pendiente',
+  creado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  actualizado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  eliminado_en DATETIME NULL,
+  INDEX idx_canalizaciones_alumno_estatus (alumno_id, estatus),
+  FOREIGN KEY (alumno_id) REFERENCES alumnos(id) ON UPDATE CASCADE,
+  FOREIGN KEY (tutor_id) REFERENCES tutores(id) ON UPDATE CASCADE,
+  FOREIGN KEY (area_apoyo_id) REFERENCES areas_apoyo(id) ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE bitacora_seguridad (
+  id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  usuario_id INT UNSIGNED NULL,
+  evento VARCHAR(40) NOT NULL,
+  ip VARCHAR(45) NOT NULL,
+  detalle VARCHAR(255) NOT NULL DEFAULT '',
+  creado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE sesiones (
+  session_id VARCHAR(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_bin NOT NULL PRIMARY KEY,
+  expires INT UNSIGNED NOT NULL,
+  data MEDIUMTEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin NOT NULL,
+  INDEX idx_sesiones_expires (expires)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;

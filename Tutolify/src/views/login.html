@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Iniciar sesión · Tutolify</title>
+  <link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <script type="module" src="/js/login.js"></script>
+</head>
+<body>
+  <main class="login-page">
+    <div class="login-brand" aria-label="Tutolify">
+      <img src="/img/logo.svg" width="48" height="48" alt="Espacio de logo de Tutolify">
+      <span class="brand">TUTOLIFY</span>
+    </div>
+    <section class="card login-card" aria-labelledby="login-title">
+      <p class="eyebrow">Acompañamiento que transforma</p>
+      <h1 id="login-title">Iniciar sesión</h1>
+      <p class="muted small intro">Tu espacio para acompañar a cada alumno.</p>
+      <div id="login-error" class="alert small" role="alert" hidden></div>
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="usuario">Usuario</label>
+          <input id="usuario" name="usuario" type="text" autocomplete="username" maxlength="128" required aria-describedby="usuario-error" placeholder="Ingresa tu usuario" autocapitalize="none" spellcheck="false">
+          <p id="usuario-error" class="field-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="contrasena">Contraseña</label>
+          <div class="password-field">
+            <input id="contrasena" name="contrasena" type="password" autocomplete="current-password" maxlength="128" required aria-describedby="contrasena-error" placeholder="Ingresa tu contraseña">
+            <button class="icon-button" id="toggle-password" type="button" aria-label="Mostrar contraseña" aria-pressed="false" aria-controls="contrasena">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3-6 10-6 10 6 10 6-3 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <p id="contrasena-error" class="field-error" hidden></p>
+        </div>
+        <button class="button full" type="submit">Iniciar sesión</button>
+      </form>
+    </section>
+    <p class="login-footer">Instituto Tecnológico Superior Zacatecas Norte<br>Gestión de tutorías</p>
+  </main>
+</body>
+</html>

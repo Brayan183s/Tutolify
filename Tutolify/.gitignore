@@ -1,0 +1,6 @@
+.env
+node_modules/
+storage/
+test-results/
+*.log
+.npm-cache/
