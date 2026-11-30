@@ -1,0 +1,29 @@
+--- original/docs/06-pruebas-y-gate.md
++++ arnes/docs/06-pruebas-y-gate.md
+@@ -14,10 +14,8 @@
+ 
+ ## Comandos
+ ```
+-npm run keys                 # genera claves en .env (solo las vacías)
+-npm run db:reset:test        # recrea tutolify_test (esquema + seed)
+-npm run db:reset:main        # recrea tutolify (principal) — SOLO si el usuario lo pide
+-npm run dev                  # app en http://localhost:3000 con BD principal
++npm install                  # instalar dependencias del arnés y también en la web
++npm run db:reset:test        # solo tutolify_test, con esquema/seed/.env de APP_DIR
+ npm run test:api             # todas las pruebas API
+ npm run test:e2e             # e2e sin ventana
+ npm run test:e2e:headed      # e2e con Chrome visible y lento
+@@ -45,3 +43,13 @@
+ 
+ ## Si el gate falla
+ Lee el mensaje, reproduce, corrige **el código** (no la prueba, salvo que el requisito haya cambiado). Si lo intentaste 3 veces sin entender la causa, escribe la duda en `PREGUNTAS.md` con lo que ya probaste y detente.
++
++## Diseño separado (2026-11-30)
++
++APP_DIR se resuelve respecto al arnés y por defecto vale ../Tutolify. En PowerShell: `$env:APP_DIR = '../Tutolify'`. tests/helpers/app-path.mjs resuelve imports y lecturas de la web sin cambiar aserciones. scripts/, docs/, evidencias/ y .gate siguen perteneciendo al arnés.
++
++Playwright mantiene todas sus opciones y arranca el servidor con cwd en la web. db-reset usa el .env, schema.sql y seed.mjs de la web y conserva las defensas de _test. security-scan conserva todas sus reglas y escanea src/, public/, db/ y .gitignore de APP_DIR. El gate conserva sus ocho etapas. Auditoría se ejecuta además explícitamente porque sus archivos no llevan prefijo huNN-.
++
++Iniciar la web desde su carpeta con npm run dev. keys y db:init pertenecen solo a la web; db:init rechaza cualquier base que ya tenga tablas. No ejecutarlo sobre la principal existente. La plantilla usa tutolify_app limitado a tutolify; el arnés usa el .env local autorizado con acceso a tutolify_test.
++
++Solo se autorizan cambios de rutas; SHA y diff por archivo en evidencias/separacion. Equivalencia: 67 API + 37 e2e, más 3 API + 2 e2e de auditoría; los mismos 24 endpoints.

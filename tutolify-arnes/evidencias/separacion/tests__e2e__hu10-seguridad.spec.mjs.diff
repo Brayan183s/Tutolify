@@ -1,0 +1,15 @@
+--- original/tests/e2e/hu10-seguridad.spec.mjs
++++ arnes/tests/e2e/hu10-seguridad.spec.mjs
+@@ -1,10 +1,11 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { test,expect } from '@playwright/test';
+ import fs from 'node:fs/promises';
+ import { resetTestDatabase,httpClient } from '../helpers/api.mjs';
+ import { loginAs,observePage,withTestDatabase } from '../helpers/browser.mjs';
+ import { preparedResources,tutoriaBody,canalizacionBody } from '../helpers/api-inventory.mjs';
+ import { snapshotFiles,cleanupCreatedFiles } from '../helpers/uploads.mjs';
+-import { loadConfig } from '../../src/config.js';
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ let files;
+ test.beforeEach(async()=>{resetTestDatabase();files=await snapshotFiles();});
+ test.afterEach(async()=>cleanupCreatedFiles(files));

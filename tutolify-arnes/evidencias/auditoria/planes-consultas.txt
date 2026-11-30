@@ -1,0 +1,125 @@
+Consulta 1
+SELECT a.id, a.nombre_completo, a.numero_control,
+    c.nombre AS carrera, a.semestre, a.grupo FROM alumnos a JOIN carreras c ON c.id=a.carrera_id
+    WHERE a.tutor_id = ? AND (a.nombre_completo LIKE ? ESCAPE '=' OR a.numero_control LIKE ? ESCAPE '=')
+    ORDER BY a.nombre_completo, a.id
+-> Nested loop inner join  (cost=1.99 rows=8)
+    -> Sort: a.nombre_completo, a.id  (cost=0.768 rows=8)
+        -> Filter: ((a.nombre_completo like '%%' escape '=') or (a.numero_control like '%%' escape '='))  (cost=0.768 rows=8)
+            -> Index lookup on a using idx_alumnos_tutor (tutor_id = 1)  (cost=0.768 rows=8)
+    -> Single-row index lookup on c using PRIMARY (id = a.carrera_id)  (cost=0.31 rows=1)
+
+
+Consulta 2
+SELECT a.id, a.nombre_completo, a.numero_control,
+    c.nombre AS carrera, a.semestre, a.grupo FROM alumnos a JOIN carreras c ON c.id=a.carrera_id
+    WHERE a.tutor_id = ? AND (a.nombre_completo LIKE ? ESCAPE '=' OR a.numero_control LIKE ? ESCAPE '=')
+    ORDER BY a.nombre_completo, a.id
+-> Nested loop inner join  (cost=1.99 rows=8)
+    -> Sort: a.nombre_completo, a.id  (cost=0.768 rows=8)
+        -> Filter: ((a.nombre_completo like '%Sofía%' escape '=') or (a.numero_control like '%Sofía%' escape '='))  (cost=0.768 rows=8)
+            -> Index lookup on a using idx_alumnos_tutor (tutor_id = 1)  (cost=0.768 rows=8)
+    -> Single-row index lookup on c using PRIMARY (id = a.carrera_id)  (cost=0.31 rows=1)
+
+
+Consulta 3
+SELECT
+    (SELECT COUNT(a.id) FROM alumnos a WHERE a.tutor_id = ?) AS alumnos,
+    (SELECT COUNT(t.id) FROM tutorias t JOIN alumnos a ON a.id=t.alumno_id WHERE a.tutor_id = ? AND t.eliminado_en IS NULL) AS tutorias,
+    (SELECT COUNT(c.id) FROM canalizaciones c JOIN alumnos a ON a.id=c.alumno_id WHERE a.tutor_id = ? AND c.eliminado_en IS NULL) AS canalizaciones,
+    (SELECT COUNT(a.id) FROM alumnos a WHERE a.tutor_id = ? AND EXISTS (SELECT f.id FROM fichas_identificacion f WHERE f.alumno_id=a.id AND f.eliminado_en IS NULL)) AS expedientes
+-> Rows fetched before execution  (cost=0..0 rows=1)
+-> Select #2 (subquery in projection; run only once)
+    -> Aggregate: count(a.id)  (cost=2.9 rows=1)
+        -> Covering index lookup on a using idx_alumnos_tutor (tutor_id = 1)  (cost=1.05 rows=8)
+-> Select #3 (subquery in projection; run only once)
+    -> Aggregate: count(t.id)  (cost=3.25 rows=1)
+        -> Nested loop inner join  (cost=3.09 rows=0.7)
+            -> Filter: (t.eliminado_en is null)  (cost=2.35 rows=2.1)
+                -> Table scan on t  (cost=2.35 rows=21)
+            -> Filter: (a.tutor_id = 1)  (cost=0.266 rows=0.333)
+                -> Single-row index lookup on a using PRIMARY (id = t.alumno_id)  (cost=0.266 rows=1)
+-> Select #4 (subquery in projection; run only once)
+    -> Aggregate: count(c.id)  (cost=1.96 rows=1)
+        -> Nested loop inner join  (cost=1.87 rows=0.4)
+            -> Filter: (c.eliminado_en is null)  (cost=1.45 rows=1.2)
+                -> Table scan on c  (cost=1.45 rows=12)
+            -> Filter: (a.tutor_id = 1)  (cost=0.278 rows=0.333)
+                -> Single-row index lookup on a using PRIMARY (id = c.alumno_id)  (cost=0.278 rows=1)
+-> Select #5 (subquery in projection; run only once)
+    -> Aggregate: count(a.id)  (cost=0.777 rows=1)
+        -> Remove duplicate a rows using temporary table (weedout)  (cost=0.7 rows=0.333)
+            -> Nested loop inner join  (cost=0.7 rows=0.333)
+                -> Filter: (f.eliminado_en is null)  (cost=0.35 rows=1)
+                    -> Table scan on f  (cost=0.35 rows=1)
+                -> Filter: (a.tutor_id = 1)  (cost=0.283 rows=0.333)
+                    -> Single-row index lookup on a using PRIMARY (id = f.alumno_id)  (cost=0.283 rows=1)
+
+
+Consulta 4
+SELECT a.id, a.nombre_completo, a.numero_control, a.correo, a.telefono,
+    c.nombre AS carrera, a.semestre, a.grupo FROM alumnos a JOIN carreras c ON c.id=a.carrera_id
+    WHERE a.id = ? AND a.tutor_id = ?
+-> Rows fetched before execution  (cost=0..0 rows=1)
+
+
+Consulta 5
+SELECT t.id,t.alumno_id,a.nombre_completo AS alumno_nombre,t.tipo,t.fecha,t.observaciones FROM tutorias t JOIN alumnos a ON a.id=t.alumno_id
+    WHERE t.tutor_id = ? AND a.tutor_id = ? AND t.eliminado_en IS NULL ORDER BY t.fecha DESC,t.id DESC
+-> Nested loop inner join  (cost=1.47 rows=2.33)
+    -> Sort: t.fecha DESC, t.id DESC  (cost=0.595 rows=7)
+        -> Filter: (t.eliminado_en is null)  (cost=0.595 rows=7)
+            -> Index lookup on t using tutor_id (tutor_id = 1)  (cost=0.595 rows=7)
+    -> Filter: (a.tutor_id = 1)  (cost=0.298 rows=0.333)
+        -> Single-row index lookup on a using PRIMARY (id = t.alumno_id)  (cost=0.298 rows=1)
+
+
+Consulta 6
+SELECT t.id,t.alumno_id,a.nombre_completo AS alumno_nombre,t.tipo,t.fecha,t.observaciones FROM tutorias t JOIN alumnos a ON a.id=t.alumno_id
+    WHERE t.tutor_id = ? AND a.tutor_id = ? AND t.alumno_id = ? AND t.eliminado_en IS NULL ORDER BY t.fecha DESC,t.id DESC
+-> Filter: ((t.tutor_id = 1) and (t.eliminado_en is null))  (cost=0.51 rows=0.0952)
+    -> Index lookup on t using idx_tutorias_alumno_fecha (alumno_id = 1) (reverse)  (cost=0.51 rows=2)
+
+
+Consulta 7
+SELECT c.id,c.alumno_id,a.nombre_completo AS alumno_nombre,c.area_apoyo_id,
+    ar.nombre AS area,c.motivo,c.fecha,c.estatus FROM canalizaciones c JOIN alumnos a ON a.id=c.alumno_id JOIN areas_apoyo ar ON ar.id=c.area_apoyo_id
+    WHERE c.tutor_id = ? AND a.tutor_id = ? AND c.eliminado_en IS NULL
+    AND (? IS NULL OR c.alumno_id = ?) AND (? IS NULL OR c.estatus = ?) ORDER BY c.fecha DESC,c.id DESC
+-> Nested loop inner join  (cost=1.54 rows=1.33)
+    -> Nested loop inner join  (cost=1.04 rows=4)
+        -> Sort: c.fecha DESC, c.id DESC  (cost=0.54 rows=4)
+            -> Filter: (c.eliminado_en is null)  (cost=0.54 rows=4)
+                -> Index lookup on c using tutor_id (tutor_id = 1)  (cost=0.54 rows=4)
+        -> Single-row index lookup on ar using PRIMARY (id = c.area_apoyo_id)  (cost=0.5 rows=1)
+    -> Filter: (a.tutor_id = 1)  (cost=0.333 rows=0.333)
+        -> Single-row index lookup on a using PRIMARY (id = c.alumno_id)  (cost=0.333 rows=1)
+
+
+Consulta 8
+SELECT id, nombre_original, mime, tamano_bytes, creado_en
+    FROM fichas_identificacion WHERE alumno_id = ? AND eliminado_en IS NULL
+-> Filter: (fichas_identificacion.eliminado_en is null)  (cost=0.35 rows=1)
+    -> Index lookup on fichas_identificacion using uq_ficha_vigente (alumno_id = 1)  (cost=0.35 rows=1)
+
+
+Consulta 9
+SELECT a.id,a.nombre_completo,a.numero_control,
+ EXISTS(SELECT f.id FROM fichas_identificacion f WHERE f.alumno_id=a.id AND f.eliminado_en IS NULL) AS ficha_cargada,
+ (SELECT COUNT(t.id) FROM tutorias t WHERE t.alumno_id=a.id AND t.tutor_id = ? AND t.eliminado_en IS NULL) AS tutorias,
+ (SELECT COUNT(c.id) FROM canalizaciones c WHERE c.alumno_id=a.id AND c.tutor_id = ? AND c.eliminado_en IS NULL) AS canalizaciones
+ FROM alumnos a WHERE a.tutor_id = ? ORDER BY a.nombre_completo,a.id
+-> Sort: a.nombre_completo, a.id  (cost=1.4 rows=8)
+    -> Index lookup on a using idx_alumnos_tutor (tutor_id = 1)  (cost=1.4 rows=8)
+-> Select #2 (subquery in projection; dependent)
+    -> Limit: 1 row(s)  (cost=0.35 rows=1)
+        -> Filter: (f.eliminado_en is null)  (cost=0.35 rows=1)
+            -> Index lookup on f using uq_ficha_vigente (alumno_id = a.id)  (cost=0.35 rows=1)
+-> Select #3 (subquery in projection; dependent)
+    -> Aggregate: count(t.id)  (cost=0.608 rows=1)
+        -> Filter: ((t.tutor_id = 1) and (t.eliminado_en is null))  (cost=0.55 rows=0.25)
+            -> Index lookup on t using idx_tutorias_alumno_fecha (alumno_id = a.id)  (cost=0.55 rows=5.25)
+-> Select #4 (subquery in projection; dependent)
+    -> Aggregate: count(c.id)  (cost=0.278 rows=1)
+        -> Filter: ((c.tutor_id = 1) and (c.eliminado_en is null))  (cost=0.258 rows=0.0833)
+            -> Index lookup on c using idx_canalizaciones_alumno_estatus (alumno_id = a.id)  (cost=0.258 rows=1)

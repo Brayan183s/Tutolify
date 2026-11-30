@@ -1,0 +1,30 @@
+--- original-local/evidencias/separacion/comprobar-web-sola.mjs
++++ depurado/evidencias/separacion/comprobar-web-sola.mjs
+@@ -1,3 +1,4 @@
++import { APP_DIR } from '../../tests/helpers/app-path.mjs';
+ import fs from 'node:fs/promises';
+ import path from 'node:path';
+ import { spawn, spawnSync } from 'node:child_process';
+@@ -7,7 +8,7 @@
+ import mysql from 'mysql2/promise';
+ import dotenv from 'dotenv';
+ const workspace = path.resolve('..');
+-const app = path.join(workspace, 'tutolify-repo', 'Tutolify');
++const app = APP_DIR;
+ const evidence = path.resolve('evidencias/separacion');
+ const temp = await fs.mkdtemp(path.join(workspace, 'tmp-web-sola-'));
+ assert.equal(path.dirname(temp), workspace);
+@@ -80,8 +81,11 @@
+   const csrfResponse = await fetch(url+'/api/csrf');
+   const { token } = await csrfResponse.json();
+   const cookie = csrfResponse.headers.getSetCookie().map(x=>x.split(';')[0]).join('; ');
+-  const credentialsDocument = await fs.readFile('docs/CREDENCIALES_PRUEBA.md','utf8');
+-  const row = credentialsDocument.split('\n').find(line=>line.includes('`tutor.garcia`')).split('|').slice(1,4).map(cell=>cell.trim().replace(/^`|`$/g,''));
++  const sampleSeed = await fs.readFile(path.join(app, 'db', 'seed.mjs'), 'utf8');
++  const sample = sampleSeed.match(/\bconst tutors = (\[[\s\S]*?\n\]);/);
++  assert.ok(sample, 'El seed debe declarar las cuentas ficticias de prueba.');
++  const row = JSON.parse(sample[1]).find(entry => entry[0] === 'tutor.garcia');
++  assert.ok(row, 'La cuenta ficticia debe existir en el seed.');
+   const login = await fetch(url+'/api/login',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':token,Cookie:cookie},body:JSON.stringify({usuario:row[0],contrasena:row[1]})});
+   assert.equal(login.status,200);report.loginPruebaHTTP=200;
+   const authenticatedCookie=login.headers.getSetCookie().map(x=>x.split(';')[0]).join('; ');

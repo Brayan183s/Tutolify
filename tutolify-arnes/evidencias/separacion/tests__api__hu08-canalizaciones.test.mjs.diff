@@ -1,0 +1,13 @@
+--- original/tests/api/hu08-canalizaciones.test.mjs
++++ arnes/tests/api/hu08-canalizaciones.test.mjs
+@@ -1,8 +1,9 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { beforeEach,afterEach,test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import { resetTestDatabase,startApp,httpClient } from '../helpers/api.mjs';
+ import { wordXml,xmlText } from '../helpers/word.mjs';
+-import { hoyMexico } from '../../public/js/atencion-validacion.js';
++const { hoyMexico } = await import(appFileURL('public/js/atencion-validacion.js'));
+ let ctx,client;
+ const motive=`Atención psicológica & apoyo <script>window.__motivo=1</script> "comillas" D'Angelo\nSegunda línea ñ`;
+ const valid=()=>({alumno_id:1,area_apoyo_id:1,motivo:motive});

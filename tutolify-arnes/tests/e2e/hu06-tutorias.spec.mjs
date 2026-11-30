@@ -1,0 +1,29 @@
+import { test,expect } from '@playwright/test';
+import fs from 'node:fs/promises';
+import { resetTestDatabase } from '../helpers/api.mjs';
+import { loginAs,observePage,withTestDatabase } from '../helpers/browser.mjs';
+const literal=`<script>window.__nota=1</script><img src=x onerror="window.__nota=2"> D'Angelo "texto"\nSegunda línea ñ`;
+test.beforeEach(()=>resetTestDatabase());
+async function fill(page,notes=literal){await page.getByLabel('Tipo de atención',{exact:true}).selectOption('atencion_individual');await page.getByLabel('Fecha de atención',{exact:true}).fill('2026-01-15');await page.getByLabel('Observaciones de la sesión',{exact:true}).fill(notes);}
+test('T-HU06-05 desde expediente, texto libre real escapado, confirmación y SQL',async({page})=>{
+ const errors=observePage(page);await loginAs(page);await page.goto('/alumnos/1');await page.getByRole('link',{name:'Registrar tutoría',exact:true}).click();await expect(page.getByLabel('Alumno',{exact:true})).toHaveValue('1');await fill(page);
+ await fs.mkdir('evidencias/HU-06',{recursive:true});for(const width of [1280,768,390]){await page.setViewportSize({width,height:900});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.evaluate(()=>scrollTo(0,0));await page.screenshot({path:`evidencias/HU-06/registro-${width}.png`,fullPage:true});}
+ await page.getByRole('button',{name:'Guardar registro',exact:true}).click();await expect(page).toHaveURL(/\/alumnos\/1$/);await expect(page.getByRole('status')).toContainText('Tutoría guardada correctamente');await expect(page.getByText(literal,{exact:true})).toBeVisible();expect(await page.evaluate(()=>window.__nota)).toBeUndefined();expect(await page.locator('main img').count()).toBe(0);
+ await withTestDatabase(async db=>{const [[row]]=await db.execute('SELECT alumno_id,tutor_id,tipo,fecha,observaciones FROM tutorias ORDER BY id DESC LIMIT 1');expect(row).toEqual({alumno_id:1,tutor_id:1,tipo:'atencion_individual',fecha:'2026-01-15',observaciones:literal});await fs.writeFile('evidencias/HU-06/verificacion-sql.json',JSON.stringify(row,null,2));});expect(errors).toEqual([]);
+});
+test('T-HU06-06 cancelar, errores por campo y contador actualizado',async({page})=>{
+ const errors=observePage(page);await loginAs(page);await expect(page.locator('[data-count=tutorias]')).toHaveText('6');await page.goto('/alumnos/1/tutorias/nueva');await fill(page,'Registro descartado');await page.getByRole('link',{name:'Cancelar',exact:true}).click();
+ await withTestDatabase(async db=>expect((await db.execute('SELECT COUNT(id) AS n FROM tutorias'))[0][0].n).toBe(21));
+ await page.goto('/tutorias/nueva');await page.getByLabel('Fecha de atención',{exact:true}).fill('');await page.getByRole('button',{name:'Guardar registro',exact:true}).click();await expect(page.getByLabel('Alumno',{exact:true})).toBeFocused();for(const id of ['alumno_id','tipo','fecha','observaciones'])await expect(page.locator('#'+id+'-error')).toBeVisible();
+ await page.getByLabel('Alumno',{exact:true}).selectOption('1');await fill(page,'Nueva atención documentada');await page.getByRole('button',{name:'Guardar registro',exact:true}).click();await expect(page).toHaveURL(/\/alumnos\/1$/);await page.goto('/inicio');await expect(page.locator('[data-count=tutorias]')).toHaveText('7');expect(errors).toEqual([]);
+});
+test('T-HU06-07 editar y ocultar con diálogo propio, cancelar y Escape preservan el registro',async({page})=>{
+ const errors=observePage(page);await loginAs(page);await page.goto('/alumnos/1/tutorias/nueva');await fill(page,'Registro para edición');await page.getByRole('button',{name:'Guardar registro',exact:true}).click();await expect(page).toHaveURL(/\/alumnos\/1$/);
+ let id;await withTestDatabase(async db=>{id=(await db.execute('SELECT MAX(id) AS id FROM tutorias'))[0][0].id;});
+ const card=()=>page.locator(`[data-tutoria="${id}"]`);await card().getByRole('link',{name:'Editar',exact:true}).click();await expect(page.getByLabel('Observaciones de la sesión',{exact:true})).toHaveValue('Registro para edición');await page.getByLabel('Observaciones de la sesión',{exact:true}).fill(literal);await page.getByRole('button',{name:'Guardar cambios',exact:true}).click();await expect(card()).toContainText(literal);
+ await card().getByRole('button',{name:'Eliminar',exact:true}).click();const dialog=page.getByRole('dialog',{name:'Eliminar tutoría',exact:true});await expect(dialog).toBeVisible();await expect(dialog).toHaveAttribute('aria-modal','true');await dialog.getByRole('button',{name:'Cancelar',exact:true}).click();await expect(card()).toBeVisible();
+ await card().getByRole('button',{name:'Eliminar',exact:true}).click();await page.keyboard.press('Escape');await expect(dialog).not.toBeVisible();await expect(card().getByRole('button',{name:'Eliminar',exact:true})).toBeFocused();
+ await card().getByRole('button',{name:'Eliminar',exact:true}).click();await expect(dialog.getByRole('button',{name:'Cancelar',exact:true})).toBeFocused();await page.keyboard.press('Shift+Tab');await expect(dialog.getByRole('button',{name:'Eliminar',exact:true})).toBeFocused();await page.keyboard.press('Tab');await expect(dialog.getByRole('button',{name:'Cancelar',exact:true})).toBeFocused();await page.keyboard.press('Escape');
+ await withTestDatabase(async db=>expect((await db.execute('SELECT eliminado_en,observaciones FROM tutorias WHERE id = ?',[id]))[0][0]).toEqual({eliminado_en:null,observaciones:literal}));
+ await card().getByRole('button',{name:'Eliminar',exact:true}).click();await dialog.getByRole('button',{name:'Eliminar',exact:true}).click();await expect(card()).toHaveCount(0);await expect(page.getByRole('status')).toContainText('Tutoría eliminada correctamente');await withTestDatabase(async db=>expect((await db.execute('SELECT eliminado_en FROM tutorias WHERE id = ?',[id]))[0][0].eliminado_en).toBeTruthy());expect(errors).toEqual([]);
+});

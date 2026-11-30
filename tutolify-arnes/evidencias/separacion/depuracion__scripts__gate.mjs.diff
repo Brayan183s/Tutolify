@@ -1,0 +1,11 @@
+--- original-local/scripts/gate.mjs
++++ depurado/scripts/gate.mjs
+@@ -7,7 +7,7 @@
+ import { fileURLToPath } from 'node:url';
+ 
+ const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+-const APP_DIR = path.resolve(RAIZ, process.env.APP_DIR || '../tutolify-repo/Tutolify');
++const APP_DIR = path.resolve(RAIZ, process.env.APP_DIR || '../Tutolify');
+ const HUS = ['HU-00', 'HU-01', 'HU-02', 'HU-03', 'HU-04', 'HU-05', 'HU-06', 'HU-07', 'HU-08', 'HU-09', 'HU-10'];
+ const ESTADO = path.join(RAIZ, '.gate', 'estado.json');
+ const sinVentana = process.argv.includes('--sin-ventana');

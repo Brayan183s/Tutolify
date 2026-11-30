@@ -1,0 +1,16 @@
+--- original/playwright.config.mjs
++++ arnes/playwright.config.mjs
+@@ -1,4 +1,5 @@
+ import { defineConfig, devices } from '@playwright/test';
++import { APP_DIR } from './tests/helpers/app-path.mjs';
+ 
+ const headed = process.argv.includes('--headed');
+ 
+@@ -25,6 +26,7 @@
+   },
+   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
+   webServer: {
++    cwd: APP_DIR,
+     command: 'node src/server.js',
+     url: 'http://127.0.0.1:3001/login',
+     reuseExistingServer: false,

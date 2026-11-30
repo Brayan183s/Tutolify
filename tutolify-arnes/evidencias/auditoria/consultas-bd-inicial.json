@@ -1,0 +1,91 @@
+[
+  {
+    "base": "tutolify",
+    "sql": "SELECT VERSION() AS version, DATABASE() AS base, @@sql_mode AS sql_mode, @@character_set_database AS charset, @@collation_database AS collation",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT TABLE_NAME, COLUMN_NAME, ORDINAL_POSITION, COLUMN_TYPE, IS_NULLABLE, COLUMN_DEFAULT, EXTRA, CHARACTER_SET_NAME, COLLATION_NAME, GENERATION_EXPRESSION FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_SCHEMA = ? ORDER BY TABLE_NAME, ORDINAL_POSITION",
+    "parametros": [
+      "tutolify"
+    ]
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT TABLE_NAME, INDEX_NAME, NON_UNIQUE, SEQ_IN_INDEX, COLUMN_NAME, INDEX_TYPE FROM INFORMATION_SCHEMA.STATISTICS WHERE TABLE_SCHEMA = ? ORDER BY TABLE_NAME, INDEX_NAME, SEQ_IN_INDEX",
+    "parametros": [
+      "tutolify"
+    ]
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT TABLE_NAME, CONSTRAINT_NAME, REFERENCED_TABLE_NAME, UPDATE_RULE, DELETE_RULE FROM INFORMATION_SCHEMA.REFERENTIAL_CONSTRAINTS WHERE CONSTRAINT_SCHEMA = ? ORDER BY TABLE_NAME, CONSTRAINT_NAME",
+    "parametros": [
+      "tutolify"
+    ]
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`nombre` FROM `roles` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`usuario_cifrado`,`usuario_hash`,`password_hash`,`rol_id`,`intentos_fallidos`,`bloqueado_hasta`,`ultimo_acceso`,`activo`,`creado_en` FROM `usuarios` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`usuario_id`,`nombre_completo` FROM `tutores` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`nombre` FROM `carreras` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`nombre` FROM `areas_apoyo` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`tutor_id`,`numero_control`,`nombre_completo`,`correo`,`telefono`,`carrera_id`,`semestre`,`grupo`,`creado_en`,`actualizado_en` FROM `alumnos` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`alumno_id`,`subido_por_tutor_id`,`nombre_original`,`nombre_almacenado`,`ruta_relativa`,`mime`,`tamano_bytes`,`requisitada`,`creado_en`,`eliminado_en`,`vigencia` FROM `fichas_identificacion` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`alumno_id`,`tutor_id`,`tipo`,`fecha`,`observaciones`,`creado_en`,`actualizado_en`,`eliminado_en` FROM `tutorias` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`alumno_id`,`tutor_id`,`area_apoyo_id`,`motivo`,`fecha`,`estatus`,`creado_en`,`actualizado_en`,`eliminado_en` FROM `canalizaciones` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `id`,`usuario_id`,`evento`,`ip`,`detalle`,`creado_en` FROM `bitacora_seguridad` ORDER BY id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT `session_id`,`expires`,`data` FROM `sesiones` ORDER BY session_id",
+    "parametros": []
+  },
+  {
+    "base": "tutolify",
+    "sql": "SELECT\n      (SELECT COUNT(a.id) FROM alumnos a LEFT JOIN tutores t ON t.id=a.tutor_id LEFT JOIN carreras c ON c.id=a.carrera_id WHERE t.id IS NULL OR c.id IS NULL) AS alumnos_huerfanos,\n      (SELECT COUNT(t.id) FROM tutorias t LEFT JOIN alumnos a ON a.id=t.alumno_id WHERE a.id IS NULL OR a.tutor_id<>t.tutor_id) AS tutorias_inconsistentes,\n      (SELECT COUNT(c.id) FROM canalizaciones c LEFT JOIN alumnos a ON a.id=c.alumno_id WHERE a.id IS NULL OR a.tutor_id<>c.tutor_id) AS canalizaciones_inconsistentes,\n      (SELECT COUNT(f.id) FROM fichas_identificacion f LEFT JOIN alumnos a ON a.id=f.alumno_id WHERE a.id IS NULL OR a.tutor_id<>f.subido_por_tutor_id) AS fichas_inconsistentes,\n      (SELECT COUNT(id) FROM usuarios WHERE password_hash NOT LIKE ? OR OCTET_LENGTH(usuario_cifrado)<=28 OR CHAR_LENGTH(usuario_hash)<>64) AS credenciales_mal_formadas,\n      (SELECT COUNT(id) FROM tutorias WHERE eliminado_en IS NOT NULL) AS tutorias_ocultas,\n      (SELECT COUNT(id) FROM canalizaciones WHERE eliminado_en IS NOT NULL) AS canalizaciones_ocultas,\n      (SELECT COUNT(id) FROM alumnos WHERE nombre_completo LIKE ?) AS nombres_con_acentos",
+    "parametros": [
+      "$2%",
+      "%í%"
+    ]
+  }
+]

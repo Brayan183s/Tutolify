@@ -1,0 +1,15 @@
+{
+  "base": "tutolify_test",
+  "fila_vigente": true,
+  "nombre_original": "verificacion.pdf",
+  "nombre_uuid": true,
+  "ruta_relativa_segura": true,
+  "mime": "application/pdf",
+  "tamano_bytes": 609,
+  "requisitada": 1,
+  "archivo_en_disco": true,
+  "hash_disco_y_descarga_iguales": true,
+  "contador_expedientes": 1,
+  "controles_por_teclado": true,
+  "errores_navegador": []
+}

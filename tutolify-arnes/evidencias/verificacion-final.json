@@ -1,0 +1,14 @@
+{
+  "verificacion": "Solo lectura; sin ejecutar pruebas ni reiniciar la base principal",
+  "base": "tutolify",
+  "version": "26.10.0",
+  "tutores": 3,
+  "alumnos": 24,
+  "carreras": 5,
+  "areas": 5,
+  "tutorias": 21,
+  "canalizaciones": 12,
+  "http_login": 200,
+  "url": "http://127.0.0.1:3000",
+  "limite_fichas_mb": 800
+}

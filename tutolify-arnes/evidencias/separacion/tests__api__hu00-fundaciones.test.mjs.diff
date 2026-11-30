@@ -1,0 +1,25 @@
+--- original/tests/api/hu00-fundaciones.test.mjs
++++ arnes/tests/api/hu00-fundaciones.test.mjs
+@@ -1,3 +1,4 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { before, after, test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import bcrypt from 'bcryptjs';
+@@ -43,7 +44,7 @@
+ });
+ 
+ test('T-HU00-03 usuarios cifrados con IV distinto, HMAC de 64 hex y bcrypt coste 12', async () => {
+-  const { decryptUsername, usernameHash } = await import('../../src/services/credentials.js');
++  const { decryptUsername, usernameHash } = await import(appFileURL('src/services/credentials.js'));
+   const [rows] = await context.pool.execute('SELECT usuario_cifrado, usuario_hash, password_hash FROM usuarios ORDER BY id');
+   assert.equal(rows.length, 3);
+   for (const row of rows) {
+@@ -87,7 +88,7 @@
+ });
+ 
+ test('Configuración segura: claves ausentes, iguales o cortas y base de pruebas errónea se rechazan', async () => {
+-  const { loadConfig } = await import('../../src/config.js');
++  const { loadConfig } = await import(appFileURL('src/config.js'));
+   for (const key of ['ENCRYPTION_KEY', 'HMAC_KEY', 'SESSION_SECRET']) {
+     assert.throws(() => loadConfig({ ...process.env, [key]: '' }));
+     assert.throws(() => loadConfig({ ...process.env, [key]: 'corta' }));

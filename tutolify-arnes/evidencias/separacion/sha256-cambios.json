@@ -1,0 +1,112 @@
+[
+  {
+    "archivo": "scripts/gate.mjs",
+    "antes": "d089b8063e3d638f3a669b50d09f0cf54cbfba08b4a26840a3edaf7089944c3c",
+    "despues": "37bd57d61161cc8a0379a6680d9b43b56f8fca32abf9c2eff1dbd5a9671cec77"
+  },
+  {
+    "archivo": "scripts/security-scan.mjs",
+    "antes": "e66f3f63850a1ad05616d27ff6a8f2e522a8984ceff32fd50ad3ba0f7fff671e",
+    "despues": "3c76492bdf17b00b3413a129769e585f8852603a95b13ea40353d13119705210"
+  },
+  {
+    "archivo": "scripts/db-reset.mjs",
+    "antes": "85e563662712ee2fe48b87026efaf56d5f2b52aadf3e6948f418bdbfaf6f0cf5",
+    "despues": "d4173b456e5610f84aa0e67e6f443e2e73b9e8371695c72be414a2b97dad3609"
+  },
+  {
+    "archivo": "playwright.config.mjs",
+    "antes": "0a8ceea47ac610e339cbb02397435d63fb3a7aaf0b63c2be1147c3686f10a8aa",
+    "despues": "56647a5798cef433af9ddbef8fac57b88ca23306823a16a92d7497214dfa2dfa"
+  },
+  {
+    "archivo": "AGENTS.md",
+    "antes": "5fdb93e5484a151df882137a7471615ed21bf87bbe2494006fd87fdd35c84b3e",
+    "despues": "b9c36b3523b83bea13e81dcf38b9097f8eac6020b23706e46abd2367877482a2"
+  },
+  {
+    "archivo": "PREGUNTAS.md",
+    "antes": "578899c55d5685e20b231130aaf39b33ac92ad5a491011f1e5126324ff27e541",
+    "despues": "9876cb567d0290929f4ea615c1bc4025c0b4051d5a6d5358928c18679502f7c3"
+  },
+  {
+    "archivo": "PROGRESS.md",
+    "antes": "c1d6ee3fe029bf61d0be204c8a389610dd4622b5b26cd749d35a9bc3e755fec6",
+    "despues": "1925a579468341a831c9d14f6a3bc8d5e4a1ffe5a60de7b745540d88ab538bce"
+  },
+  {
+    "archivo": "docs/06-pruebas-y-gate.md",
+    "antes": "5ebcfbf1a516868f4a776605499ecc1f7ee6d8390a9465eb879cb97c376b5863",
+    "despues": "6552d3e8ded746f219025f57b57beec6e82570e70312a3ce17d37e6a90d8eca2"
+  },
+  {
+    "archivo": "tests/api/auditoria-archivos-grandes.test.mjs",
+    "antes": "fdc720febea8843354b00b5897eaeecae24d756bb06e87c11733c0d7c8a2dc05",
+    "despues": "d03a254086e308d4257afa02a4c05fb78b8fb5869af55c6d773890514bef38da"
+  },
+  {
+    "archivo": "tests/api/hu00-fundaciones.test.mjs",
+    "antes": "a9f790a266d2d31715d53fe4374231b9a55f7632085e03245dfa9d6415121772",
+    "despues": "b3938274680c66ccf797191e73749bbe8108d7cfd5fefa9653611cb28351685d"
+  },
+  {
+    "archivo": "tests/api/hu01-autenticacion.test.mjs",
+    "antes": "934d67a732caa45c2ca89673a46dac2998d718aaa3e5b70585a9620e434afc8f",
+    "despues": "55874d07514e22c0b8c372c40450896ab6e2d28cd429d512110fcac52ce603bc"
+  },
+  {
+    "archivo": "tests/api/hu08-canalizaciones.test.mjs",
+    "antes": "084d505229ce77a44df6c2d3dd43d3ff4efb420c79ae087dc43f999929073f56",
+    "despues": "c2f8608101de6e541b48683c3150e8b22c9fb283f71eb719244c4b18128e2649"
+  },
+  {
+    "archivo": "tests/api/hu10-seguridad.test.mjs",
+    "antes": "6a564af2c96a6c0e2179851ba500b9605463e67118a2581f61c6e398e317e6a4",
+    "despues": "e1c4d7291c8827d448cb436df3d4fcd88601b2f8ba56454788d697385d980e12"
+  },
+  {
+    "archivo": "tests/e2e/auditoria-recorrido-completo.spec.mjs",
+    "antes": "b0cc696b5a248c00801d6957de2a847b386cf26ed360e53ee5c958f16213e68b",
+    "despues": "f90edfe11133dcd17c7604b2399d841f5de304057933be0632c5bacde19f53ba"
+  },
+  {
+    "archivo": "tests/e2e/hu08-canalizaciones.spec.mjs",
+    "antes": "8ebb01cbde368c0b339d21e0b8e4b51fda9a2928e1fa891781759c261406a338",
+    "despues": "6bdc8f1c3f948cbd4ff5db781e5f86eeda6100634991ed10fe386cacca996f89"
+  },
+  {
+    "archivo": "tests/e2e/hu10-seguridad.spec.mjs",
+    "antes": "daff4710ddbc7a75082a89f59abedc6c4c5e2ff7aab0bff307fee0bdcab5c0d0",
+    "despues": "519ebfef0fb57e35a6ad5ee024979703bd0be689cca218bda00e92e256a7e3d1"
+  },
+  {
+    "archivo": "tests/helpers/api-inventory.mjs",
+    "antes": "c3cfbc7a2c149fc028fe78e172062df25cb4ded8ee38dbb92b7ddff3844a5cdf",
+    "despues": "5491622e7d7cd61902e118cb4e8477e22c5140933e99d38ba3f2959804c09a98"
+  },
+  {
+    "archivo": "tests/helpers/api.mjs",
+    "antes": "44017888b6b17c82114abc36df48f9a4ec48a60b1d5035a0fefe481db4836b46",
+    "despues": "bb0298bd1346f7be28c3972337d46ad2b9321ba34085e2c0c76557692678cc4c"
+  },
+  {
+    "archivo": "tests/helpers/app-path.mjs",
+    "antes": null,
+    "despues": "1bb56fa78d8b8b0c473df8af70f85506f700f7132910bf8b66564b2dff1a0ba7"
+  },
+  {
+    "archivo": "tests/helpers/auditoria-servidor.mjs",
+    "antes": "a722eef164b7f3a6d06af9cadbb9189a0421a94ed9ed60cb55b9640d723ea929",
+    "despues": "6fd81dac538694f59c0e1959a8e5b176ce580335ceaa0e550508fbb71c39b263"
+  },
+  {
+    "archivo": "tests/helpers/browser.mjs",
+    "antes": "89f7beffa7725b32edb261f15083dbed8df4b01942c36123663f1506cd1c46e2",
+    "despues": "259262266e64c53460b9ce308ee5d146aa2645b7ff82c9423bfe39c30cc3b0ea"
+  },
+  {
+    "archivo": "tests/helpers/uploads.mjs",
+    "antes": "9e5c1766b4500c956e510a9f75507a9f56a250347d7070a553ecae4a4e56fe06",
+    "despues": "82e49aef6041263f6655aac6bdd506515101d3d8aad6af1cca93c754c42aeb74"
+  }
+]

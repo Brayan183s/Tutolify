@@ -1,0 +1,13 @@
+--- original/tests/helpers/browser.mjs
++++ arnes/tests/helpers/browser.mjs
+@@ -1,8 +1,9 @@
++import { appFileURL } from './app-path.mjs';
+ import assert from 'node:assert/strict';
+ import mysql from 'mysql2/promise';
+ import { expect } from '@playwright/test';
+ import { testCredentials } from './api.mjs';
+-import { loadConfig } from '../../src/config.js';
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ 
+ export async function withTestDatabase(action) {
+   const config = loadConfig();

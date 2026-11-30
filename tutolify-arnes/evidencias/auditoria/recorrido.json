@@ -1,0 +1,463 @@
+{
+  "base": "tutolify_test",
+  "pasos": [
+    {
+      "numero": 1,
+      "detalle": "Login incorrecto/correcto, cookie segura y cuatro contadores SQL",
+      "contadores": {
+        "alumnos": 8,
+        "tutorias": 6,
+        "canalizaciones": 3,
+        "expedientes": 0
+      }
+    },
+    {
+      "numero": 2,
+      "detalle": "Lista de ocho alumnos, búsqueda con/sin resultados y navegación al seleccionado"
+    },
+    {
+      "numero": 3,
+      "detalle": "Siete datos cotejados con SQL y cinco acciones presentes"
+    },
+    {
+      "numero": 4,
+      "detalle": "Edición inválida sin escritura y válida persistida por SQL"
+    },
+    {
+      "numero": 5,
+      "detalle": "Ficha persistida, visible y descarga de contenido idéntico",
+      "fichaId": 1,
+      "sha256": "36a3133cced69924635dbcf9dec1982838832358f004285e403229c10409f315"
+    },
+    {
+      "numero": 6,
+      "detalle": "Tutoría creada, consultada, editada y ocultada; Cancelar/Escape y foco atrapado; SQL en cada escritura",
+      "tutoriaId": 22
+    },
+    {
+      "numero": 7,
+      "detalle": "Canalización creada, Word real validado, editada/atendida y ocultada con diálogo; SQL",
+      "canalizacionId": 13,
+      "wordSha256": "c0c2c2e20977b3618da54ac39544f2dede66bc72e7227c585fed1fd4fd39d3db"
+    },
+    {
+      "numero": 8,
+      "detalle": "Indicadores excluyen ocultos y los cuatro contadores coinciden con SQL",
+      "contadores": {
+        "alumnos": 8,
+        "tutorias": 6,
+        "canalizaciones": 3,
+        "expedientes": 1
+      }
+    },
+    {
+      "numero": 9,
+      "detalle": "Logout, atrás y URL privada sin sesión bloqueados; cookie robada invalidada"
+    },
+    {
+      "numero": 10,
+      "detalle": "Segundo tutor aislado en lista y URL directa"
+    },
+    {
+      "numero": 11,
+      "detalle": "Cinco fallos bloquean, clave correcta sigue bloqueada, desbloqueo en 3 s y sesión expira tras 4 s sin actividad"
+    }
+  ],
+  "capturas": [
+    "evidencias/auditoria/login-390.png",
+    "evidencias/auditoria/login-768.png",
+    "evidencias/auditoria/login-1280.png",
+    "evidencias/auditoria/login-error-390.png",
+    "evidencias/auditoria/login-error-768.png",
+    "evidencias/auditoria/login-error-1280.png",
+    "evidencias/auditoria/inicio-390.png",
+    "evidencias/auditoria/inicio-768.png",
+    "evidencias/auditoria/inicio-1280.png",
+    "evidencias/auditoria/menu-movil-390.png",
+    "evidencias/auditoria/alumnos-390.png",
+    "evidencias/auditoria/alumnos-768.png",
+    "evidencias/auditoria/alumnos-1280.png",
+    "evidencias/auditoria/alumnos-vacio-390.png",
+    "evidencias/auditoria/alumnos-vacio-768.png",
+    "evidencias/auditoria/alumnos-vacio-1280.png",
+    "evidencias/auditoria/expediente-vacio-390.png",
+    "evidencias/auditoria/expediente-vacio-768.png",
+    "evidencias/auditoria/expediente-vacio-1280.png",
+    "evidencias/auditoria/editar-alumno-390.png",
+    "evidencias/auditoria/editar-alumno-768.png",
+    "evidencias/auditoria/editar-alumno-1280.png",
+    "evidencias/auditoria/editar-error-390.png",
+    "evidencias/auditoria/editar-error-768.png",
+    "evidencias/auditoria/editar-error-1280.png",
+    "evidencias/auditoria/ficha-390.png",
+    "evidencias/auditoria/ficha-768.png",
+    "evidencias/auditoria/ficha-1280.png",
+    "evidencias/auditoria/historial-vacio-390.png",
+    "evidencias/auditoria/historial-vacio-768.png",
+    "evidencias/auditoria/historial-vacio-1280.png",
+    "evidencias/auditoria/registrar-tutoria-390.png",
+    "evidencias/auditoria/registrar-tutoria-768.png",
+    "evidencias/auditoria/registrar-tutoria-1280.png",
+    "evidencias/auditoria/expediente-con-registros-390.png",
+    "evidencias/auditoria/expediente-con-registros-768.png",
+    "evidencias/auditoria/expediente-con-registros-1280.png",
+    "evidencias/auditoria/historial-390.png",
+    "evidencias/auditoria/historial-768.png",
+    "evidencias/auditoria/historial-1280.png",
+    "evidencias/auditoria/tutorias-general-390.png",
+    "evidencias/auditoria/tutorias-general-768.png",
+    "evidencias/auditoria/tutorias-general-1280.png",
+    "evidencias/auditoria/editar-tutoria-390.png",
+    "evidencias/auditoria/editar-tutoria-768.png",
+    "evidencias/auditoria/editar-tutoria-1280.png",
+    "evidencias/auditoria/dialogo-tutoria-390.png",
+    "evidencias/auditoria/dialogo-tutoria-768.png",
+    "evidencias/auditoria/dialogo-tutoria-1280.png",
+    "evidencias/auditoria/nueva-canalizacion-390.png",
+    "evidencias/auditoria/nueva-canalizacion-768.png",
+    "evidencias/auditoria/nueva-canalizacion-1280.png",
+    "evidencias/auditoria/formato-390.png",
+    "evidencias/auditoria/formato-768.png",
+    "evidencias/auditoria/formato-1280.png",
+    "evidencias/auditoria/editar-canalizacion-390.png",
+    "evidencias/auditoria/editar-canalizacion-768.png",
+    "evidencias/auditoria/editar-canalizacion-1280.png",
+    "evidencias/auditoria/canalizaciones-390.png",
+    "evidencias/auditoria/canalizaciones-768.png",
+    "evidencias/auditoria/canalizaciones-1280.png",
+    "evidencias/auditoria/dialogo-canalizacion-390.png",
+    "evidencias/auditoria/dialogo-canalizacion-768.png",
+    "evidencias/auditoria/dialogo-canalizacion-1280.png",
+    "evidencias/auditoria/expedientes-390.png",
+    "evidencias/auditoria/expedientes-768.png",
+    "evidencias/auditoria/expedientes-1280.png",
+    "evidencias/auditoria/no-encontrado-390.png",
+    "evidencias/auditoria/no-encontrado-768.png",
+    "evidencias/auditoria/no-encontrado-1280.png",
+    "evidencias/auditoria/login-bloqueado-390.png",
+    "evidencias/auditoria/login-bloqueado-768.png",
+    "evidencias/auditoria/login-bloqueado-1280.png"
+  ],
+  "teclado": [
+    {
+      "pantalla": "login",
+      "muestraFoco": {
+        "tag": "INPUT",
+        "key": 1,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "login",
+      "controlesRecorridos": 4,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "inicio",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "inicio",
+      "controlesRecorridos": 10,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "alumnos",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "alumnos",
+      "controlesRecorridos": 18,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "expediente",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "expediente",
+      "controlesRecorridos": 15,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "editar-alumno",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "editar-alumno",
+      "controlesRecorridos": 18,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "ficha",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "ficha",
+      "controlesRecorridos": 14,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "registrar-tutoria",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "registrar-tutoria",
+      "controlesRecorridos": 15,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "historial",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "historial",
+      "controlesRecorridos": 13,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "editar-tutoria",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "editar-tutoria",
+      "controlesRecorridos": 15,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "nueva-canalizacion",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "nueva-canalizacion",
+      "controlesRecorridos": 14,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "formato",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "formato",
+      "controlesRecorridos": 11,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "editar-canalizacion",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "editar-canalizacion",
+      "controlesRecorridos": 15,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "canalizaciones",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "canalizaciones",
+      "controlesRecorridos": 24,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    },
+    {
+      "pantalla": "expedientes",
+      "muestraFoco": {
+        "tag": "A",
+        "key": 2,
+        "outline": "solid",
+        "width": "1.6px",
+        "declaredOutline": "2px solid var(--carbon)",
+        "referenceWidth": "1.6px",
+        "dpr": 1.0000000149011612,
+        "file": false
+      }
+    },
+    {
+      "pantalla": "expedientes",
+      "controlesRecorridos": 17,
+      "etiquetas": "correctas",
+      "foco": "visible",
+      "tabInverso": true
+    }
+  ],
+  "errores": [],
+  "negativosEsperados": [
+    {
+      "consolaChromium": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "ruta": "/api/login"
+    },
+    {
+      "consolaChromium": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "ruta": "/alumnos/8"
+    },
+    {
+      "consolaChromium": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "ruta": "/alumnos/8/editar"
+    },
+    {
+      "consolaChromium": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "ruta": "/api/login"
+    },
+    {
+      "consolaChromium": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "ruta": "/api/login"
+    },
+    {
+      "consolaChromium": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "ruta": "/api/login"
+    },
+    {
+      "consolaChromium": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "ruta": "/api/login"
+    },
+    {
+      "consolaChromium": "Failed to load resource: the server responded with a status of 423 (Locked)",
+      "ruta": "/api/login"
+    },
+    {
+      "consolaChromium": "Failed to load resource: the server responded with a status of 423 (Locked)",
+      "ruta": "/api/login"
+    }
+  ],
+  "respuestasInspeccionadas": 85
+}

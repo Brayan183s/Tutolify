@@ -1,0 +1,15 @@
+{
+  "base": "tutolify_test",
+  "filas": 1,
+  "campos_verificados": [
+    "nombre_completo",
+    "numero_control",
+    "correo",
+    "telefono",
+    "carrera",
+    "semestre",
+    "grupo"
+  ],
+  "control": "20260001",
+  "nombre_original_restaurado": true
+}

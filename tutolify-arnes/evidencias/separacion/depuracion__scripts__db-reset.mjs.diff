@@ -1,0 +1,11 @@
+--- original-local/scripts/db-reset.mjs
++++ depurado/scripts/db-reset.mjs
+@@ -7,7 +7,7 @@
+ import { fileURLToPath, pathToFileURL } from 'node:url';
+ 
+ const ARNES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+-const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../tutolify-repo/Tutolify');
++const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../Tutolify');
+ const args = process.argv.slice(2);
+ const principal = args.includes('--main');
+ 

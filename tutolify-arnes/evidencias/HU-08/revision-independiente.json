@@ -1,0 +1,10 @@
+{
+  "base": "tutolify_test",
+  "cancelar_no_guarda": true,
+  "errores_tres_campos": true,
+  "foco_primero": true,
+  "cinco_areas": true,
+  "filtro_boton_y_selector": true,
+  "filas_pendientes_sql": 2,
+  "errores_navegador": []
+}

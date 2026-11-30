@@ -1,0 +1,13 @@
+--- original/tests/helpers/uploads.mjs
++++ arnes/tests/helpers/uploads.mjs
+@@ -1,8 +1,9 @@
++import { appFileURL } from './app-path.mjs';
+ import fs from 'node:fs/promises';
+ import path from 'node:path';
+ import assert from 'node:assert/strict';
+ import JSZip from 'jszip';
+-import { ROOT } from '../../src/config.js';
++const { ROOT } = await import(appFileURL('src/config.js'));
+ 
+ export const testUploadDirectory = path.join(ROOT, 'storage', 'test-fichas');
+ export const uuidFile = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}\.(pdf|docx?|png|jpe?g)$/;

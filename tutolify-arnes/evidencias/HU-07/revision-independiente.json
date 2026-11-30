@@ -1,0 +1,9 @@
+{
+  "base": "tutolify_test",
+  "filas_generales": 7,
+  "boton_consultar": true,
+  "expansion_por_teclado": true,
+  "texto_sql_identico": true,
+  "regreso_expediente": true,
+  "errores": []
+}

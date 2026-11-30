@@ -1,0 +1,110 @@
+{
+  "metodo": "Luminancia sRGB WCAG; umbral 4.5 texto normal y 3 componentes",
+  "texto": [
+    {
+      "texto": "#2D2D2D",
+      "fondo": "#F8F8F4",
+      "uso": "carbon/marmol",
+      "contraste": 12.94,
+      "AAtexto": true
+    },
+    {
+      "texto": "#2D2D2D",
+      "fondo": "#FFFFFF",
+      "uso": "carbon/blanco",
+      "contraste": 13.77,
+      "AAtexto": true
+    },
+    {
+      "texto": "#2D2D2D",
+      "fondo": "#F2ECE5",
+      "uso": "carbon/marfil",
+      "contraste": 11.74,
+      "AAtexto": true
+    },
+    {
+      "texto": "#2D2D2D",
+      "fondo": "#D5D5D2",
+      "uso": "carbon/gris",
+      "contraste": 9.36,
+      "AAtexto": true
+    },
+    {
+      "texto": "#F8F8F4",
+      "fondo": "#2D2D2D",
+      "uso": "marmol/carbon",
+      "contraste": 12.94,
+      "AAtexto": true
+    },
+    {
+      "texto": "#F8F8F4",
+      "fondo": "#1F1F1F",
+      "uso": "marmol/hover",
+      "contraste": 15.48,
+      "AAtexto": true
+    },
+    {
+      "texto": "#5E5E5A",
+      "fondo": "#F8F8F4",
+      "uso": "suave/marmol",
+      "contraste": 6.12,
+      "AAtexto": true
+    },
+    {
+      "texto": "#5E5E5A",
+      "fondo": "#FFFFFF",
+      "uso": "suave/blanco",
+      "contraste": 6.51,
+      "AAtexto": true
+    },
+    {
+      "texto": "#5E5E5A",
+      "fondo": "#F2ECE5",
+      "uso": "suave/marfil",
+      "contraste": 5.55,
+      "AAtexto": true
+    },
+    {
+      "texto": "#8C3B3B",
+      "fondo": "#FFFFFF",
+      "uso": "error/blanco",
+      "contraste": 7.49,
+      "AAtexto": true
+    },
+    {
+      "texto": "#8C3B3B",
+      "fondo": "#F3E2E0",
+      "uso": "error/errorFondo",
+      "contraste": 5.98,
+      "AAtexto": true
+    },
+    {
+      "texto": "#7A5A1E",
+      "fondo": "#F5EAD0",
+      "uso": "pendiente/pendienteFondo",
+      "contraste": 5.31,
+      "AAtexto": true
+    },
+    {
+      "texto": "#3F6B4F",
+      "fondo": "#E1ECE3",
+      "uso": "atendida/atendidaFondo",
+      "contraste": 5.05,
+      "AAtexto": true
+    }
+  ],
+  "bordes": [
+    {
+      "borde": "#D5D5D2",
+      "fondo": "#FFFFFF",
+      "contraste": 1.47,
+      "AAnoTextual": false
+    },
+    {
+      "borde": "#D5D5D2",
+      "fondo": "#F8F8F4",
+      "contraste": 1.38,
+      "AAnoTextual": false
+    }
+  ]
+}

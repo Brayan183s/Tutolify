@@ -1,0 +1,436 @@
+{
+  "base": "tutolify_test",
+  "rutas": [
+    {
+      "ruta": "GET /api/alumnos/:id",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "PUT /api/alumnos/:id",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/alumnos/:id/tutorias",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/alumnos/:id/expediente",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "POST /api/alumnos/:id/ficha",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/fichas/:id/descargar",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "PUT /api/tutorias/:id",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/canalizaciones/:id",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "PUT /api/canalizaciones/:id",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/canalizaciones/:id/formato.docx",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "DELETE /api/tutorias/:id",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "DELETE /api/canalizaciones/:id",
+      "carga": "' OR '1'='1",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/alumnos/:id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "PUT /api/alumnos/:id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/alumnos/:id/tutorias",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/alumnos/:id/expediente",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "POST /api/alumnos/:id/ficha",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/fichas/:id/descargar",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "PUT /api/tutorias/:id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/canalizaciones/:id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "PUT /api/canalizaciones/:id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/canalizaciones/:id/formato.docx",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "DELETE /api/tutorias/:id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "DELETE /api/canalizaciones/:id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/alumnos/:id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "PUT /api/alumnos/:id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/alumnos/:id/tutorias",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/alumnos/:id/expediente",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "POST /api/alumnos/:id/ficha",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/fichas/:id/descargar",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "PUT /api/tutorias/:id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/canalizaciones/:id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "PUT /api/canalizaciones/:id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "GET /api/canalizaciones/:id/formato.docx",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "DELETE /api/tutorias/:id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    },
+    {
+      "ruta": "DELETE /api/canalizaciones/:id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 404
+    }
+  ],
+  "campos": [
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "nombre_completo",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "correo",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "telefono",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "carrera_id",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "semestre",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "grupo",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/tutorias",
+      "campo": "alumno_id",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/tutorias",
+      "campo": "tipo",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/tutorias",
+      "campo": "fecha",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/canalizaciones",
+      "campo": "alumno_id",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/canalizaciones",
+      "campo": "area_apoyo_id",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "nombre_completo",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "correo",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "telefono",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "carrera_id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "semestre",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "grupo",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/tutorias",
+      "campo": "alumno_id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/tutorias",
+      "campo": "tipo",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/tutorias",
+      "campo": "fecha",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/canalizaciones",
+      "campo": "alumno_id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/canalizaciones",
+      "campo": "area_apoyo_id",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "nombre_completo",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "correo",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "telefono",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "carrera_id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "semestre",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos/1",
+      "campo": "grupo",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/tutorias",
+      "campo": "alumno_id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/tutorias",
+      "campo": "tipo",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/tutorias",
+      "campo": "fecha",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/canalizaciones",
+      "campo": "alumno_id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/canalizaciones",
+      "campo": "area_apoyo_id",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    }
+  ],
+  "filtros": [
+    {
+      "ruta": "/api/alumnos?q=",
+      "carga": "' OR '1'='1",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/tutorias?alumno_id=",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/canalizaciones?estatus=",
+      "carga": "' OR '1'='1",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos?q=",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/tutorias?alumno_id=",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/canalizaciones?estatus=",
+      "carga": "<img src=x onerror=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/alumnos?q=",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 200
+    },
+    {
+      "ruta": "/api/tutorias?alumno_id=",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    },
+    {
+      "ruta": "/api/canalizaciones?estatus=",
+      "carga": "\"><svg onload=\"window.__aud=1\">",
+      "estado": 400
+    }
+  ],
+  "tablasIntactas": {
+    "usuarios": 3,
+    "alumnos": 24
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "reemplazos": {
+    "rutasLocales": 3,
+    "usuarioWindows": 0,
+    "correosPersonales": 1,
+    "cliente": 1
+  },
+  "archivosCensurados": 3,
+  "ocurrenciasRutaAPP_DIRAdaptadas": 23,
+  "tablasCredencialesRetiradasREADME": 1,
+  "lectoresAdaptados": 2,
+  "seedSinCambios": true,
+  "diffsPublicadosDepurados": true
+}

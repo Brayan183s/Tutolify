@@ -1,0 +1,95 @@
+PÁGINA 1
+CHECKLIST DE HISTORIAS DE USUARIO
+ Tutolify - Desarrollo Ágil de Software
+HU-01 - Inicio de sesión
+ ■ Existe un campo para ingresar usuario.
+ ■ Existe un campo para ingresar contraseña.
+ ■ El sistema valida que ambos campos estén completos.
+ ■ Las credenciales correctas permiten iniciar sesión.
+ ■ Las credenciales incorrectas muestran un mensaje de error.
+ ■ No se puede acceder al sistema sin autenticarse.
+ ■ Al iniciar sesión correctamente se muestra la información correspondiente al tutor.
+ 
+HU-02 - Consultar lista de alumnos
+ ■ Se muestra la lista de alumnos asignados al tutor.
+ ■ Cada alumno muestra su información básica.
+ ■ El tutor puede seleccionar un alumno de la lista.
+ ■ Solo aparecen alumnos asignados al tutor autenticado.
+ ■ La lista se carga correctamente al ingresar al apartado de alumnos.
+ 
+HU-03 - Consultar expediente del alumno
+ ■ Se puede acceder al expediente desde la lista de alumnos.
+ ■ Se muestra la información personal del alumno.
+ ■ Se muestra la información académica disponible.
+ ■ La información corresponde al alumno seleccionado.
+ ■ El expediente se visualiza correctamente y de forma organizada.
+ 
+HU-04 - Cargar ficha de identificación
+ ■ Se puede seleccionar al alumno correspondiente.
+ ■ El sistema permite cargar la ficha de identificación previamente requisitada.
+ ■ Se validan los campos obligatorios.
+ ■ La información se guarda correctamente.
+ ■ La información queda almacenada en la base de datos.
+ ■ La información guardada aparece posteriormente en el expediente del alumno.
+ 
+
+PÁGINA 2
+HU-05 - Modificar información del alumno
+ ■ Se puede seleccionar al alumno que se desea modificar.
+ ■ Se muestra la información previamente registrada.
+ ■ Se puede editar la información personal.
+ ■ Se puede editar la información académica.
+ ■ Los datos modificados son validados antes de guardarse.
+ ■ Los cambios se guardan correctamente.
+ ■ El sistema muestra una confirmación después de actualizar.
+ ■ Al volver a consultar el expediente aparecen los datos actualizados.
+ 
+HU-06 - Registrar entrevista o atención individual
+ ■ Se puede seleccionar al alumno.
+ ■ Se puede indicar si el registro corresponde a una entrevista inicial o atención individual.
+ ■ Se pueden registrar las observaciones o información de la sesión.
+ ■ Los datos de la atención se guardan correctamente.
+ ■ El registro queda asociado al alumno seleccionado.
+ ■ El registro puede consultarse posteriormente en el expediente.
+ 
+HU-07 - Consultar historial de tutorías
+ ■ Se muestran las tutorías registradas del alumno.
+ ■ Cada registro muestra su fecha.
+ ■ Cada registro muestra las observaciones correspondientes.
+ ■ Los registros pertenecen al alumno seleccionado.
+ ■ Las tutorías aparecen de forma ordenada.
+ ■ El historial permite identificar las atenciones anteriores del alumno.
+ 
+HU-08 - Canalización de alumno
+ ■ Se puede seleccionar al alumno que será canalizado.
+ ■ Se puede seleccionar el servicio o área de apoyo.
+ ■ Se puede registrar el motivo de la canalización.
+ ■ La canalización se guarda correctamente.
+ ■ La canalización queda asociada al expediente del alumno.
+ ■ Se puede generar el formato de canalización.
+ ■ Se puede descargar el formato en un archivo Word.
+ ■ El documento contiene la información registrada.
+ ■ El documento queda listo para entregarse al departamento correspondiente.
+ 
+
+PÁGINA 3
+HU-09 - Centralización de información
+ ■ La información personal de los alumnos está disponible en la plataforma.
+ ■ La información académica está disponible en la plataforma.
+ ■ Los registros de tutoría están almacenados en el sistema.
+ ■ Los registros de tutoría están asociados al alumno correspondiente.
+ ■ Las canalizaciones están almacenadas en el sistema.
+ ■ Las canalizaciones forman parte del expediente correspondiente.
+ ■ La información puede consultarse desde un mismo expediente.
+ ■ No es necesario depender de registros externos para consultar la información almacenada en Tutolify.
+ 
+HU-10 - Protección de información
+ ■ El acceso al sistema requiere autenticación.
+ ■ Un usuario no autenticado no puede consultar información.
+ ■ Los datos solo están disponibles para usuarios autorizados.
+ ■ Cada tutor únicamente puede consultar los alumnos que le corresponden.
+ ■ Un tutor no puede acceder al expediente de alumnos de otro tutor.
+ ■ El sistema aplica los permisos establecidos.
+ ■ El acceso directo a una sección restringida es rechazado si el usuario no tiene permiso.
+ ■ La información personal y académica permanece restringida según los permisos del usuario.
+ 

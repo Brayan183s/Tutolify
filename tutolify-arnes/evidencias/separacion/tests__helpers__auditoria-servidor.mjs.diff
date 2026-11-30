@@ -1,0 +1,12 @@
+--- original/tests/helpers/auditoria-servidor.mjs
++++ arnes/tests/helpers/auditoria-servidor.mjs
+@@ -1,6 +1,7 @@
++import { appFileURL } from './app-path.mjs';
+ // Proceso aislado para medir la memoria del servidor sin mezclarla con el cliente.
+-import { createApp } from '../../src/app.js';
+-import { loadConfig } from '../../src/config.js';
++const { createApp } = await import(appFileURL('src/app.js'));
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ import assert from 'node:assert/strict';
+ const config = loadConfig();
+ assert.equal(config.test,true);assert.equal(config.db.database,'tutolify_test');

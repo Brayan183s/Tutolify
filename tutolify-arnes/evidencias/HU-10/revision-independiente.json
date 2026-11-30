@@ -1,0 +1,13 @@
+{
+  "base": "tutolify_test",
+  "recursos_ajenos_rechazados": 3,
+  "uri_malformada_400": true,
+  "marcador_sql_nombre_rechazado": true,
+  "nombre_valido_identico": true,
+  "sql": {
+    "bcrypt": 3,
+    "usuarios_cifrados": 3,
+    "accesos_denegados": 3
+  },
+  "errores_navegador": []
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 390,
+    "segmento": 1,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 390,
+    "segmento": 2,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 390,
+    "segmento": 3,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 390,
+    "segmento": 4,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": false
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 768,
+    "segmento": 1,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 768,
+    "segmento": 2,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 768,
+    "segmento": 3,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 768,
+    "segmento": 4,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": false
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 1280,
+    "segmento": 1,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 1280,
+    "segmento": 2,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 1280,
+    "segmento": 3,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/alumnos/1/tutorias/nueva",
+    "width": 1280,
+    "segmento": 4,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": false
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 390,
+    "segmento": 1,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 390,
+    "segmento": 2,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 390,
+    "segmento": 3,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 390,
+    "segmento": 4,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": false
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 768,
+    "segmento": 1,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 768,
+    "segmento": 2,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 768,
+    "segmento": 3,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 768,
+    "segmento": 4,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": false
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 1280,
+    "segmento": 1,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 1280,
+    "segmento": 2,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 1280,
+    "segmento": 3,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": true
+  },
+  {
+    "path": "/tutorias/1/editar",
+    "width": 1280,
+    "segmento": 4,
+    "id": "fecha",
+    "outline": "solid",
+    "within": true,
+    "visible": false
+  }
+]

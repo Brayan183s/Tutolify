@@ -1,0 +1,11 @@
+{
+  "base": "tutolify_test",
+  "seis_campos_verificados": true,
+  "nombre_conservado": "D'Angelo-Pérez Jr.",
+  "correo_normalizado": "nuevo@itszn.edu.mx",
+  "telefono_normalizado": "4984567890",
+  "control_y_tutor_sin_cambios": true,
+  "cancelar_no_modifica": true,
+  "foco_en_primer_error": true,
+  "errores_navegador": []
+}

@@ -1,0 +1,220 @@
+{
+  "fecha": "2026-11-30T16:38:01.102Z",
+  "respaldo": "../tutolify-respaldo-20261130-0957",
+  "huellas": [
+    {
+      "archivo": "scripts/gate.mjs",
+      "sha256": "d089b8063e3d638f3a669b50d09f0cf54cbfba08b4a26840a3edaf7089944c3c",
+      "inicial": "d089b8063e3d638f3a669b50d09f0cf54cbfba08b4a26840a3edaf7089944c3c",
+      "final": "d089b8063e3d638f3a669b50d09f0cf54cbfba08b4a26840a3edaf7089944c3c",
+      "igual": true
+    },
+    {
+      "archivo": "scripts/security-scan.mjs",
+      "sha256": "e66f3f63850a1ad05616d27ff6a8f2e522a8984ceff32fd50ad3ba0f7fff671e",
+      "inicial": "e66f3f63850a1ad05616d27ff6a8f2e522a8984ceff32fd50ad3ba0f7fff671e",
+      "final": "e66f3f63850a1ad05616d27ff6a8f2e522a8984ceff32fd50ad3ba0f7fff671e",
+      "igual": true
+    },
+    {
+      "archivo": "scripts/db-reset.mjs",
+      "sha256": "85e563662712ee2fe48b87026efaf56d5f2b52aadf3e6948f418bdbfaf6f0cf5",
+      "inicial": "85e563662712ee2fe48b87026efaf56d5f2b52aadf3e6948f418bdbfaf6f0cf5",
+      "final": "85e563662712ee2fe48b87026efaf56d5f2b52aadf3e6948f418bdbfaf6f0cf5",
+      "igual": true
+    },
+    {
+      "archivo": "playwright.config.mjs",
+      "sha256": "0a8ceea47ac610e339cbb02397435d63fb3a7aaf0b63c2be1147c3686f10a8aa",
+      "inicial": "0a8ceea47ac610e339cbb02397435d63fb3a7aaf0b63c2be1147c3686f10a8aa",
+      "final": "0a8ceea47ac610e339cbb02397435d63fb3a7aaf0b63c2be1147c3686f10a8aa",
+      "igual": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "sha256": "5fdb93e5484a151df882137a7471615ed21bf87bbe2494006fd87fdd35c84b3e",
+      "inicial": "5fdb93e5484a151df882137a7471615ed21bf87bbe2494006fd87fdd35c84b3e",
+      "final": "5fdb93e5484a151df882137a7471615ed21bf87bbe2494006fd87fdd35c84b3e",
+      "igual": true
+    },
+    {
+      "archivo": "gate.mjs",
+      "inicial": "d089b8063e3d638f3a669b50d09f0cf54cbfba08b4a26840a3edaf7089944c3c",
+      "final": "d089b8063e3d638f3a669b50d09f0cf54cbfba08b4a26840a3edaf7089944c3c",
+      "igual": true
+    },
+    {
+      "archivo": "package.json",
+      "inicial": "cea56a6192985e03c7a2ec39882bfad7ccaac589440899493e15e665b9029f25",
+      "final": "cea56a6192985e03c7a2ec39882bfad7ccaac589440899493e15e665b9029f25",
+      "igual": true
+    },
+    {
+      "archivo": "package-lock.json",
+      "inicial": "b5c93a25870b40149a56e32e7a086410cdee1f9eae6c932437a5fd19ff8f8f3f",
+      "final": "b5c93a25870b40149a56e32e7a086410cdee1f9eae6c932437a5fd19ff8f8f3f",
+      "igual": true
+    },
+    {
+      "archivo": ".env",
+      "inicial": "240ab41e1a03f6c1a2d4f8888b89d2405f7091e1f70b069f3719c53297008357",
+      "final": "240ab41e1a03f6c1a2d4f8888b89d2405f7091e1f70b069f3719c53297008357",
+      "igual": true
+    }
+  ],
+  "pruebas": [
+    {
+      "archivo": "tests\\api\\hu00-fundaciones.test.mjs",
+      "antes": 6,
+      "despues": 6,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu01-autenticacion.test.mjs",
+      "antes": 9,
+      "despues": 9,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu02-alumnos.test.mjs",
+      "antes": 4,
+      "despues": 4,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu03-expediente.test.mjs",
+      "antes": 3,
+      "despues": 3,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu04-fichas.test.mjs",
+      "antes": 10,
+      "despues": 10,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu05-editar.test.mjs",
+      "antes": 5,
+      "despues": 5,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu06-tutorias.test.mjs",
+      "antes": 4,
+      "despues": 4,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu07-historial.test.mjs",
+      "antes": 3,
+      "despues": 3,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu08-canalizaciones.test.mjs",
+      "antes": 6,
+      "despues": 6,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu09-centralizacion.test.mjs",
+      "antes": 5,
+      "despues": 5,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\api\\hu10-seguridad.test.mjs",
+      "antes": 12,
+      "despues": 12,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu00-fundaciones.spec.mjs",
+      "antes": 1,
+      "despues": 1,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu01-autenticacion.spec.mjs",
+      "antes": 4,
+      "despues": 4,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu02-alumnos.spec.mjs",
+      "antes": 4,
+      "despues": 4,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu03-expediente.spec.mjs",
+      "antes": 4,
+      "despues": 4,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu04-fichas.spec.mjs",
+      "antes": 3,
+      "despues": 3,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu05-editar.spec.mjs",
+      "antes": 4,
+      "despues": 4,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu06-tutorias.spec.mjs",
+      "antes": 3,
+      "despues": 3,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu07-historial.spec.mjs",
+      "antes": 4,
+      "despues": 4,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu08-canalizaciones.spec.mjs",
+      "antes": 4,
+      "despues": 4,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu09-centralizacion.spec.mjs",
+      "antes": 3,
+      "despues": 3,
+      "sha256Igual": true
+    },
+    {
+      "archivo": "tests\\e2e\\hu10-seguridad.spec.mjs",
+      "antes": 3,
+      "despues": 3,
+      "sha256Igual": true
+    }
+  ],
+  "estado": {
+    "huAprobadas": 11,
+    "comparadoCon": "../tutolify-respaldo-20261130-0957/estado-antes-gate-auditoria.json",
+    "gatesEjecutados": [
+      "HU-10"
+    ],
+    "diferencias": [
+      {
+        "hu": "HU-10",
+        "campo": "fecha",
+        "antes": "2026-11-30T15:53:55.368Z",
+        "despues": "2026-11-30T16:36:22.181Z",
+        "permitido": true
+      }
+    ],
+    "soloCambiosPermitidos": true
+  },
+  "incidentes": [],
+  "preguntasAbiertas": 0,
+  "archivosPruebasRestantes": [],
+  "temporalesGrandesRestantes": []
+}

@@ -1,0 +1,16 @@
+{
+  "dpr": 1.0000000149011612,
+  "regla": "outline: 2px solid rgb(45, 45, 45); outline-offset: 2px;",
+  "foco": "1.6px",
+  "referencia2px": "1.6px",
+  "rect": {
+    "x": 8,
+    "y": 8,
+    "width": 127.0875015258789,
+    "height": 21.200000762939453,
+    "top": 8,
+    "right": 135.0875015258789,
+    "bottom": 29.200000762939453,
+    "left": 8
+  }
+}

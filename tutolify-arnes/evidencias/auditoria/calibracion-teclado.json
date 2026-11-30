@@ -1,0 +1,241 @@
+{
+  "inventory": [
+    {
+      "index": 0,
+      "tag": "A",
+      "text": "Saltar al contenido",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true
+    },
+    {
+      "index": 1,
+      "tag": "BUTTON",
+      "text": "",
+      "tabIndex": 0,
+      "rects": 0,
+      "visibility": "visible",
+      "checkVisibility": false
+    },
+    {
+      "index": 2,
+      "tag": "A",
+      "text": "TUTOLIFY",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true
+    },
+    {
+      "index": 3,
+      "tag": "SUMMARY",
+      "text": "Prof. María Elena García Ruiz",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true,
+      "details": "<details class=\"profile-menu\"><summary><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"4\"></circle><path d=\"M4 22v-2a8 8 0 0 1 16 0v2\"></path></svg><span class=\"profile-name\">Prof. María Elena García Ruiz</span></summary><button type=\"button\" class=\"button secondary\" data-logout=\"\">Cerrar sesión</button></details>"
+    },
+    {
+      "index": 4,
+      "tag": "BUTTON",
+      "text": "Cerrar sesión",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": false,
+      "details": "<details class=\"profile-menu\"><summary><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"4\"></circle><path d=\"M4 22v-2a8 8 0 0 1 16 0v2\"></path></svg><span class=\"profile-name\">Prof. María Elena García Ruiz</span></summary><button type=\"button\" class=\"button secondary\" data-logout=\"\">Cerrar sesión</button></details>"
+    },
+    {
+      "index": 5,
+      "tag": "A",
+      "text": "Inicio",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true
+    },
+    {
+      "index": 6,
+      "tag": "A",
+      "text": "Mis alumnos",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true
+    },
+    {
+      "index": 7,
+      "tag": "A",
+      "text": "Expedientes",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true
+    },
+    {
+      "index": 8,
+      "tag": "A",
+      "text": "Tutorías",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true
+    },
+    {
+      "index": 9,
+      "tag": "A",
+      "text": "Canalizaciones",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true
+    },
+    {
+      "index": 10,
+      "tag": "BUTTON",
+      "text": "Cerrar sesión",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true
+    },
+    {
+      "index": 11,
+      "tag": "A",
+      "text": "Consultar mis alumnos",
+      "tabIndex": 0,
+      "rects": 1,
+      "visibility": "visible",
+      "checkVisibility": true
+    }
+  ],
+  "focused": [
+    {
+      "index": 2,
+      "tag": "A",
+      "text": "TUTOLIFY"
+    },
+    {
+      "index": 3,
+      "tag": "SUMMARY",
+      "text": "Prof. María Elena García Ruiz"
+    },
+    {
+      "index": 5,
+      "tag": "A",
+      "text": "Inicio"
+    },
+    {
+      "index": 6,
+      "tag": "A",
+      "text": "Mis alumnos"
+    },
+    {
+      "index": 7,
+      "tag": "A",
+      "text": "Expedientes"
+    },
+    {
+      "index": 8,
+      "tag": "A",
+      "text": "Tutorías"
+    },
+    {
+      "index": 9,
+      "tag": "A",
+      "text": "Canalizaciones"
+    },
+    {
+      "index": 10,
+      "tag": "BUTTON",
+      "text": "Cerrar sesión"
+    },
+    {
+      "index": 11,
+      "tag": "A",
+      "text": "Consultar mis alumnos"
+    },
+    {
+      "index": -1,
+      "tag": "BODY",
+      "text": "Saltar al contenido\n    \n      \n      TUTOLIFY\n      Prof. María Elena García Ru"
+    },
+    {
+      "index": 0,
+      "tag": "A",
+      "text": "Saltar al contenido"
+    },
+    {
+      "index": 2,
+      "tag": "A",
+      "text": "TUTOLIFY"
+    },
+    {
+      "index": 3,
+      "tag": "SUMMARY",
+      "text": "Prof. María Elena García Ruiz"
+    },
+    {
+      "index": 5,
+      "tag": "A",
+      "text": "Inicio"
+    },
+    {
+      "index": 6,
+      "tag": "A",
+      "text": "Mis alumnos"
+    },
+    {
+      "index": 7,
+      "tag": "A",
+      "text": "Expedientes"
+    },
+    {
+      "index": 8,
+      "tag": "A",
+      "text": "Tutorías"
+    },
+    {
+      "index": 9,
+      "tag": "A",
+      "text": "Canalizaciones"
+    },
+    {
+      "index": 10,
+      "tag": "BUTTON",
+      "text": "Cerrar sesión"
+    },
+    {
+      "index": 11,
+      "tag": "A",
+      "text": "Consultar mis alumnos"
+    },
+    {
+      "index": -1,
+      "tag": "BODY",
+      "text": "Saltar al contenido\n    \n      \n      TUTOLIFY\n      Prof. María Elena García Ru"
+    },
+    {
+      "index": 0,
+      "tag": "A",
+      "text": "Saltar al contenido"
+    },
+    {
+      "index": 2,
+      "tag": "A",
+      "text": "TUTOLIFY"
+    },
+    {
+      "index": 3,
+      "tag": "SUMMARY",
+      "text": "Prof. María Elena García Ruiz"
+    },
+    {
+      "index": 5,
+      "tag": "A",
+      "text": "Inicio"
+    }
+  ]
+}

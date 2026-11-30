@@ -1,0 +1,148 @@
+{
+  "fecha": "2026-11-30",
+  "zona": "America/Mexico_City",
+  "respaldo": "../tutolify-respaldo-20261130-0957",
+  "archivosRespaldoVerificados": 698,
+  "diferenciasRespaldo": 0,
+  "gateEjecutado": false,
+  "motivo": "Pendiente aclarar autorización de escritura automática de .gate/estado.json por gate.mjs:134",
+  "hu00a10AprobadasInicialmente": true,
+  "hashes": [
+    {
+      "archivo": "scripts/gate.mjs",
+      "sha256": "d089b8063e3d638f3a669b50d09f0cf54cbfba08b4a26840a3edaf7089944c3c"
+    },
+    {
+      "archivo": "scripts/security-scan.mjs",
+      "sha256": "e66f3f63850a1ad05616d27ff6a8f2e522a8984ceff32fd50ad3ba0f7fff671e"
+    },
+    {
+      "archivo": "scripts/db-reset.mjs",
+      "sha256": "85e563662712ee2fe48b87026efaf56d5f2b52aadf3e6948f418bdbfaf6f0cf5"
+    },
+    {
+      "archivo": "playwright.config.mjs",
+      "sha256": "0a8ceea47ac610e339cbb02397435d63fb3a7aaf0b63c2be1147c3686f10a8aa"
+    },
+    {
+      "archivo": "AGENTS.md",
+      "sha256": "5fdb93e5484a151df882137a7471615ed21bf87bbe2494006fd87fdd35c84b3e"
+    },
+    {
+      "archivo": ".gate/estado.json",
+      "sha256": "0f6eaa8ce5ef306044d9abb588dd4c3cca18fb8fa7df9eeba9101b3f5c8d3767"
+    }
+  ],
+  "pruebas": [
+    {
+      "archivo": "tests\\api\\hu00-fundaciones.test.mjs",
+      "pruebas": 6,
+      "sha256": "a9f790a266d2d31715d53fe4374231b9a55f7632085e03245dfa9d6415121772"
+    },
+    {
+      "archivo": "tests\\api\\hu01-autenticacion.test.mjs",
+      "pruebas": 9,
+      "sha256": "934d67a732caa45c2ca89673a46dac2998d718aaa3e5b70585a9620e434afc8f"
+    },
+    {
+      "archivo": "tests\\api\\hu02-alumnos.test.mjs",
+      "pruebas": 4,
+      "sha256": "ae0c4cdc4ffd673ee96e41740ee743c4fab068779472b1f814546a312e4ef58a"
+    },
+    {
+      "archivo": "tests\\api\\hu03-expediente.test.mjs",
+      "pruebas": 3,
+      "sha256": "cd8006486804c9257477302d6f25666857a104630bf22404922333b8339937b9"
+    },
+    {
+      "archivo": "tests\\api\\hu04-fichas.test.mjs",
+      "pruebas": 10,
+      "sha256": "bdb99ace57a3d7631a6d3b4a7c676d51ccc400265b0915a1a856970947723173"
+    },
+    {
+      "archivo": "tests\\api\\hu05-editar.test.mjs",
+      "pruebas": 5,
+      "sha256": "60771cc2c019c9c1b41659af330927627718804627a556e4c8e39202e35854ed"
+    },
+    {
+      "archivo": "tests\\api\\hu06-tutorias.test.mjs",
+      "pruebas": 4,
+      "sha256": "ae794f3c22575cc101e2412dd340cc51bae39362acaa93ed7ae7d09a77c3b081"
+    },
+    {
+      "archivo": "tests\\api\\hu07-historial.test.mjs",
+      "pruebas": 3,
+      "sha256": "689d83de7b5bb6b859b210a3dbf26f72582978942fd5f5a0032254107c8042de"
+    },
+    {
+      "archivo": "tests\\api\\hu08-canalizaciones.test.mjs",
+      "pruebas": 6,
+      "sha256": "084d505229ce77a44df6c2d3dd43d3ff4efb420c79ae087dc43f999929073f56"
+    },
+    {
+      "archivo": "tests\\api\\hu09-centralizacion.test.mjs",
+      "pruebas": 5,
+      "sha256": "2e896fd3f9ca3dc4e9a911c66b48b85c348d6cd9f5082b5f1ca4b67bceb74f13"
+    },
+    {
+      "archivo": "tests\\api\\hu10-seguridad.test.mjs",
+      "pruebas": 12,
+      "sha256": "6a564af2c96a6c0e2179851ba500b9605463e67118a2581f61c6e398e317e6a4"
+    },
+    {
+      "archivo": "tests\\e2e\\hu00-fundaciones.spec.mjs",
+      "pruebas": 1,
+      "sha256": "6757ef57f163e28504accfd7cd0ff30907f8a6a299e63409486684edf6ee6321"
+    },
+    {
+      "archivo": "tests\\e2e\\hu01-autenticacion.spec.mjs",
+      "pruebas": 4,
+      "sha256": "03a3784e67acfe3596b67f293ea13d9b89fcce56b87aa2d63145a64568604132"
+    },
+    {
+      "archivo": "tests\\e2e\\hu02-alumnos.spec.mjs",
+      "pruebas": 4,
+      "sha256": "42890bf7a81319999fe95881141d99be84d4fe383df88c39845ab27df2ace1ab"
+    },
+    {
+      "archivo": "tests\\e2e\\hu03-expediente.spec.mjs",
+      "pruebas": 4,
+      "sha256": "b2aed25bd80e7c6902f8f6853717706e3741d77572688b4a9f2e8e2fbdea82a4"
+    },
+    {
+      "archivo": "tests\\e2e\\hu04-fichas.spec.mjs",
+      "pruebas": 3,
+      "sha256": "4c4cfafe1bbea341bb27914ea0ad800ac3ae22437b17d645d6d8e5cd04e973f3"
+    },
+    {
+      "archivo": "tests\\e2e\\hu05-editar.spec.mjs",
+      "pruebas": 4,
+      "sha256": "200cbe4e35f629479d99d0e11fff032b83a2c729f0124d3ca8cdcc9c42ed3aca"
+    },
+    {
+      "archivo": "tests\\e2e\\hu06-tutorias.spec.mjs",
+      "pruebas": 3,
+      "sha256": "a7016f2281da7a095b6cc06f0fade384fa158e251a9d0746d119638154e7e2b4"
+    },
+    {
+      "archivo": "tests\\e2e\\hu07-historial.spec.mjs",
+      "pruebas": 4,
+      "sha256": "79fd6c91e35bb1692f74bdcba0421aaf18caf9330dfc2d0bf414cf94125ce2ce"
+    },
+    {
+      "archivo": "tests\\e2e\\hu08-canalizaciones.spec.mjs",
+      "pruebas": 4,
+      "sha256": "8ebb01cbde368c0b339d21e0b8e4b51fda9a2928e1fa891781759c261406a338"
+    },
+    {
+      "archivo": "tests\\e2e\\hu09-centralizacion.spec.mjs",
+      "pruebas": 3,
+      "sha256": "235ff130ea1940d347d3fa10a12c8ab57d26e13bd413121d04e99bf5be6f37dc"
+    },
+    {
+      "archivo": "tests\\e2e\\hu10-seguridad.spec.mjs",
+      "pruebas": 3,
+      "sha256": "daff4710ddbc7a75082a89f59abedc6c4c5e2ff7aab0bff307fee0bdcab5c0d0"
+    }
+  ]
+}

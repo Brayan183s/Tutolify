@@ -1,0 +1,11 @@
+--- original-local/scripts/security-scan.mjs
++++ depurado/scripts/security-scan.mjs
+@@ -6,7 +6,7 @@
+ import { fileURLToPath } from 'node:url';
+ 
+ const ARNES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+-const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../tutolify-repo/Tutolify');
++const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../Tutolify');
+ const CARPETAS = ['src', 'public', 'db'];
+ const EXT = /\.(js|mjs|cjs|html)$/i;
+ const IGNORAR = /(node_modules|[\\/]fonts[\\/]|\.min\.js$)/i;

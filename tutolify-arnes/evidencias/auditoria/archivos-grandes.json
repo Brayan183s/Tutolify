@@ -1,0 +1,74 @@
+{
+  "base": "tutolify_test",
+  "espacioLibreBytes": 51827478528,
+  "maxUploadMB": 800,
+  "archivo300": {
+    "tamanoMiB": 300,
+    "tamanoBytes": 314572800,
+    "estado": 201,
+    "duracionMs": 629,
+    "memoria": {
+      "tipo": "memoria",
+      "baseline": {
+        "rss": 82079744,
+        "heapTotal": 35909632,
+        "heapUsed": 21024752,
+        "external": 5461004,
+        "arrayBuffers": 517974
+      },
+      "peak": {
+        "rss": 153706496,
+        "heapTotal": 36433920,
+        "heapUsed": 22329272,
+        "external": 75786926,
+        "arrayBuffers": 70369830
+      },
+      "final": {
+        "rss": 84516864,
+        "heapTotal": 35536896,
+        "heapUsed": 15759696,
+        "external": 5598153,
+        "arrayBuffers": 640219
+      }
+    },
+    "incrementoRssBytes": 71626752,
+    "sha256Origen": "369bb8db882810b9760f7cd89c8afdcfb42af9419fdf4b5bd63f9853940c72be",
+    "sha256Disco": "369bb8db882810b9760f7cd89c8afdcfb42af9419fdf4b5bd63f9853940c72be"
+  },
+  "archivo801": {
+    "tamanoMiB": 801,
+    "tamanoBytes": 839909376,
+    "estado": 413,
+    "duracionMs": 1663,
+    "memoria": {
+      "tipo": "memoria",
+      "baseline": {
+        "rss": 84520960,
+        "heapTotal": 35536896,
+        "heapUsed": 15813424,
+        "external": 5598153,
+        "arrayBuffers": 640219
+      },
+      "peak": {
+        "rss": 154673152,
+        "heapTotal": 36061184,
+        "heapUsed": 19121776,
+        "external": 75197157,
+        "arrayBuffers": 70304759
+      },
+      "final": {
+        "rss": 85061632,
+        "heapTotal": 35536896,
+        "heapUsed": 15749496,
+        "external": 5597936,
+        "arrayBuffers": 640002
+      }
+    },
+    "incrementoRssBytes": 70152192,
+    "sha256Origen": "51a628f01600ea1fcdf6ecc77494f5e3ea347aa8d4e8372362bbf64e20359602"
+  },
+  "logServidorSinErrores": true,
+  "logServidorSinSecretos": true,
+  "temporalesEliminados": true,
+  "archivosPruebasFinales": 0
+}

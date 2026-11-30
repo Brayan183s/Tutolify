@@ -1,0 +1,28 @@
+{
+  "base": "tutolify_test",
+  "sesion_despues_login": 1,
+  "sesion_despues_logout": 0,
+  "cookie_antigua_http": 401,
+  "enlaces_verificados": [
+    "/alumnos",
+    "/expedientes",
+    "/tutorias",
+    "/canalizaciones"
+  ],
+  "menu_movil_y_escape": true,
+  "auditoria": [
+    {
+      "evento": "login_correcto",
+      "cantidad": 4
+    },
+    {
+      "evento": "login_fallido",
+      "cantidad": 1
+    },
+    {
+      "evento": "logout",
+      "cantidad": 3
+    }
+  ],
+  "errores_navegador": []
+}

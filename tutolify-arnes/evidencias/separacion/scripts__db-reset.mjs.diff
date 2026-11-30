@@ -1,0 +1,12 @@
+--- original/scripts/db-reset.mjs
++++ arnes/scripts/db-reset.mjs
+@@ -6,7 +6,8 @@
+ import path from 'node:path';
+ import { fileURLToPath, pathToFileURL } from 'node:url';
+ 
+-const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
++const ARNES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
++const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../Tutolify');
+ const args = process.argv.slice(2);
+ const principal = args.includes('--main');
+ 

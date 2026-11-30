@@ -1,0 +1,24 @@
+{
+  "archivos": [
+    {
+      "archivo": "tutolify-arnes/evidencias/auditoria/canalizacion-auditoria.docx",
+      "camposAutor": 2,
+      "nombreRealDetectado": 0,
+      "excluido": false
+    },
+    {
+      "archivo": "tutolify-arnes/evidencias/HU-08/Canalizacion_20260001_20261129.docx",
+      "camposAutor": 2,
+      "nombreRealDetectado": 0,
+      "excluido": false
+    },
+    {
+      "archivo": "tutolify-arnes/evidencias/HU-08/Canalizacion_20260001_20261130.docx",
+      "camposAutor": 2,
+      "nombreRealDetectado": 0,
+      "excluido": false
+    }
+  ],
+  "revisados": 3,
+  "excluidos": 0
+}

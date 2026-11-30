@@ -1,0 +1,14 @@
+--- original/PREGUNTAS.md
++++ arnes/PREGUNTAS.md
+@@ -9,7 +9,11 @@
+ 
+ 
+ 
++
++
+ ## Respondidas
++
++- [x] HU-10 · Separación: tests/helpers/api-inventory.mjs:19 y :23 leen src/app.js y src/routes mediante fs.readFile relativo al arnés. La autorización actual solo permite modificar rutas de importación en tests. ¿Autorizas adaptar también esas rutas de lectura a APP_DIR, y las demás rutas de acceso a archivos de la web que lo requieran en tests/helpers, conservando todas las comprobaciones y documentando SHA-256 y diff? · Opciones: ampliar únicamente esta autorización de rutas, o mantener la separación detenida · Recomendación: autorizar esas adaptaciones de rutas sin cambiar ninguna aserción. → Respuesta del usuario (2026-11-30): autorizado adaptar APP_DIR en imports y lecturas de archivos de la web en tests/helpers, tests/api y tests/e2e; conservar todas las aserciones, SHA-256 y diff por archivo, inventario exacto de 24 endpoints y mismos conteos finales.
+ 
+ - [x] HU-10 · Auditoría final: actualización automática de `.gate/estado.json` al aprobar el gate. → Respuesta del usuario (2026-11-30): permite exclusivamente la actualización automática mediante el gate; prohíbe editar, restaurar o manipular el estado a mano. Ordena guardar copia en el respaldo antes del gate y comprobar al terminar que las 11 HU sigan APROBADAS y solo cambien las fechas de las HU cuyo gate se haya ejecutado. Cualquier otra diferencia se reportará como incidente. Regla 1.3 de docs/08 y Decisiones tomadas de PROGRESS.md actualizadas.
+ 

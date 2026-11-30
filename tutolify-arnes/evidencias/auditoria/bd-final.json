@@ -1,0 +1,2561 @@
+{
+  "fecha": "2026-11-30T16:38:00.519Z",
+  "principal": {
+    "environment": {
+      "version": "26.10.0",
+      "base": "tutolify",
+      "sql_mode": "IGNORE_SPACE,ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+      "charset": "utf8mb4",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    "rows": [
+      {
+        "tabla": "roles",
+        "filas": 2,
+        "sha256": "11870031ea7c9150e42269d9c8af8798a6b2932795661c0d94fd19eed3095a16"
+      },
+      {
+        "tabla": "usuarios",
+        "filas": 3,
+        "sha256": "64ce079457ea9a400e4ab05fbfd26618dd92e059b093bde7b279767503ba8a05"
+      },
+      {
+        "tabla": "tutores",
+        "filas": 3,
+        "sha256": "47dde493a1afddc7003a742db8c0e06d0b2d2beac32e87b4e3e44a5859336e7e"
+      },
+      {
+        "tabla": "carreras",
+        "filas": 5,
+        "sha256": "acaab827ad4c747faa75079a9c7874494eed6dfbcccafc867614cc27cee3cba5"
+      },
+      {
+        "tabla": "areas_apoyo",
+        "filas": 5,
+        "sha256": "73d214abbfe34cac73869f4602ba72439ac8910bec5e49524166519c5cc4e197"
+      },
+      {
+        "tabla": "alumnos",
+        "filas": 24,
+        "sha256": "3b38f7ff7a8dcea76760ca504ea543aee1eb93a5650e101ca53317bc12cd6d3c"
+      },
+      {
+        "tabla": "fichas_identificacion",
+        "filas": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "tabla": "tutorias",
+        "filas": 21,
+        "sha256": "89e92100e5f25d2e8bd011877a97d36bc2da1f8bbb51198d6be84fac3599301f"
+      },
+      {
+        "tabla": "canalizaciones",
+        "filas": 12,
+        "sha256": "315b4dfd4a20d9251bee1b448296b9719333e39a291d52236c0bc49acd031758"
+      },
+      {
+        "tabla": "bitacora_seguridad",
+        "filas": 10,
+        "sha256": "94aba8bef996916efc1e3116b421020444ab54d3d3ed7f5d8bf56382bb921664"
+      },
+      {
+        "tabla": "sesiones",
+        "filas": 1,
+        "sha256": "0f890fb78802c74291382a03336ee4dee46e7d99fb531e7e1441dc3018b376ad"
+      }
+    ],
+    "columns": [
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "tutor_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "numero_control",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "nombre_completo",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "varchar(120)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "correo",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "varchar(254)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "telefono",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "char(10)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "carrera_id",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "semestre",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "tinyint unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "grupo",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "varchar(10)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 10,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "actualizado_en",
+        "ORDINAL_POSITION": 11,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "areas_apoyo",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "areas_apoyo",
+        "COLUMN_NAME": "nombre",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "bigint unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "usuario_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "evento",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "varchar(40)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "ip",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "detalle",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "",
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "alumno_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "tutor_id",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "area_apoyo_id",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "motivo",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "fecha",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "date",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "estatus",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "enum('pendiente','atendida')",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "pendiente",
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "actualizado_en",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "eliminado_en",
+        "ORDINAL_POSITION": 10,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "carreras",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "carreras",
+        "COLUMN_NAME": "nombre",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "varchar(120)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "alumno_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "subido_por_tutor_id",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "nombre_original",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "nombre_almacenado",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "varchar(41)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "ruta_relativa",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "mime",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "tamano_bytes",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "bigint unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "requisitada",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 10,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "eliminado_en",
+        "ORDINAL_POSITION": 11,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "vigencia",
+        "ORDINAL_POSITION": 12,
+        "COLUMN_TYPE": "tinyint",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "STORED GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": "(case when (`eliminado_en` is null) then 1 else NULL end)"
+      },
+      {
+        "TABLE_NAME": "roles",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "roles",
+        "COLUMN_NAME": "nombre",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "varchar(30)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "COLUMN_NAME": "session_id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "varchar(128)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_bin",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "COLUMN_NAME": "expires",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "COLUMN_NAME": "data",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "mediumtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_bin",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "COLUMN_NAME": "usuario_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "COLUMN_NAME": "nombre_completo",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "varchar(120)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "alumno_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "tutor_id",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "tipo",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "enum('entrevista_inicial','atencion_individual')",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "fecha",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "date",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "observaciones",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "actualizado_en",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "eliminado_en",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "usuario_cifrado",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "varbinary(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "usuario_hash",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "char(64)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "ascii",
+        "COLLATION_NAME": "ascii_bin",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "password_hash",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "ascii",
+        "COLLATION_NAME": "ascii_general_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "rol_id",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "intentos_fallidos",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "tinyint unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "0",
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "bloqueado_hasta",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "datetime(3)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "ultimo_acceso",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "datetime(3)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "activo",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "1",
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 10,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      }
+    ],
+    "indexes": [
+      {
+        "TABLE_NAME": "alumnos",
+        "INDEX_NAME": "carrera_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "carrera_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "INDEX_NAME": "idx_alumnos_tutor",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "tutor_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "INDEX_NAME": "numero_control",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "numero_control",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "areas_apoyo",
+        "INDEX_NAME": "nombre",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "nombre",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "areas_apoyo",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "INDEX_NAME": "usuario_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "usuario_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "area_apoyo_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "area_apoyo_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "idx_canalizaciones_alumno_estatus",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "alumno_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "idx_canalizaciones_alumno_estatus",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 2,
+        "COLUMN_NAME": "estatus",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "tutor_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "tutor_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "carreras",
+        "INDEX_NAME": "nombre",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "nombre",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "carreras",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "nombre_almacenado",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "nombre_almacenado",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "subido_por_tutor_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "subido_por_tutor_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "uq_ficha_vigente",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "alumno_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "uq_ficha_vigente",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 2,
+        "COLUMN_NAME": "vigencia",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "roles",
+        "INDEX_NAME": "nombre",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "nombre",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "roles",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "INDEX_NAME": "idx_sesiones_expires",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "expires",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "session_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "INDEX_NAME": "usuario_id",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "usuario_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "INDEX_NAME": "idx_tutorias_alumno_fecha",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "alumno_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "INDEX_NAME": "idx_tutorias_alumno_fecha",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 2,
+        "COLUMN_NAME": "fecha",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "INDEX_NAME": "tutor_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "tutor_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "INDEX_NAME": "rol_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "rol_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "INDEX_NAME": "usuario_hash",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "usuario_hash",
+        "INDEX_TYPE": "BTREE"
+      }
+    ],
+    "foreignKeys": [
+      {
+        "TABLE_NAME": "alumnos",
+        "CONSTRAINT_NAME": "alumnos_ibfk_1",
+        "REFERENCED_TABLE_NAME": "tutores",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "CONSTRAINT_NAME": "alumnos_ibfk_2",
+        "REFERENCED_TABLE_NAME": "carreras",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "CONSTRAINT_NAME": "bitacora_seguridad_ibfk_1",
+        "REFERENCED_TABLE_NAME": "usuarios",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "CONSTRAINT_NAME": "canalizaciones_ibfk_1",
+        "REFERENCED_TABLE_NAME": "alumnos",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "CONSTRAINT_NAME": "canalizaciones_ibfk_2",
+        "REFERENCED_TABLE_NAME": "tutores",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "CONSTRAINT_NAME": "canalizaciones_ibfk_3",
+        "REFERENCED_TABLE_NAME": "areas_apoyo",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "CONSTRAINT_NAME": "fichas_identificacion_ibfk_1",
+        "REFERENCED_TABLE_NAME": "alumnos",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "CONSTRAINT_NAME": "fichas_identificacion_ibfk_2",
+        "REFERENCED_TABLE_NAME": "tutores",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "CONSTRAINT_NAME": "tutores_ibfk_1",
+        "REFERENCED_TABLE_NAME": "usuarios",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "CONSTRAINT_NAME": "tutorias_ibfk_1",
+        "REFERENCED_TABLE_NAME": "alumnos",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "CONSTRAINT_NAME": "tutorias_ibfk_2",
+        "REFERENCED_TABLE_NAME": "tutores",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "CONSTRAINT_NAME": "usuarios_ibfk_1",
+        "REFERENCED_TABLE_NAME": "roles",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      }
+    ],
+    "integrity": {
+      "alumnos_huerfanos": 0,
+      "tutorias_inconsistentes": 0,
+      "canalizaciones_inconsistentes": 0,
+      "fichas_inconsistentes": 0,
+      "credenciales_mal_formadas": 0,
+      "tutorias_ocultas": 3,
+      "canalizaciones_ocultas": 3,
+      "nombres_con_acentos": 21
+    },
+    "credenciales": {
+      "filas": 3,
+      "descifradoGcmValido": true,
+      "hmacCoincide": true,
+      "usuariosNoEnClaro": true,
+      "bcryptCosteMinimo": 12
+    },
+    "schemaSha256": "66f8b3904072a88127a782bf756eb8b9ba25bcf318ccb58dfd80454ab55c9303"
+  },
+  "principalSinCambios": true,
+  "pruebas": {
+    "environment": {
+      "version": "26.10.0",
+      "base": "tutolify_test",
+      "sql_mode": "IGNORE_SPACE,ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+      "charset": "utf8mb4",
+      "collation": "utf8mb4_0900_ai_ci"
+    },
+    "rows": [
+      {
+        "tabla": "roles",
+        "filas": 2,
+        "sha256": "11870031ea7c9150e42269d9c8af8798a6b2932795661c0d94fd19eed3095a16"
+      },
+      {
+        "tabla": "usuarios",
+        "filas": 3,
+        "sha256": "3586bf7590c554e2a7b5c4438b4301b6611ab6cf42ee9f9c14f8bb2e5d24d4d6"
+      },
+      {
+        "tabla": "tutores",
+        "filas": 3,
+        "sha256": "47dde493a1afddc7003a742db8c0e06d0b2d2beac32e87b4e3e44a5859336e7e"
+      },
+      {
+        "tabla": "carreras",
+        "filas": 5,
+        "sha256": "acaab827ad4c747faa75079a9c7874494eed6dfbcccafc867614cc27cee3cba5"
+      },
+      {
+        "tabla": "areas_apoyo",
+        "filas": 5,
+        "sha256": "73d214abbfe34cac73869f4602ba72439ac8910bec5e49524166519c5cc4e197"
+      },
+      {
+        "tabla": "alumnos",
+        "filas": 24,
+        "sha256": "7fd4cb247b74715a6f61489ba025cb2a17effd41db30e59481ae74143a83e6e2"
+      },
+      {
+        "tabla": "fichas_identificacion",
+        "filas": 1,
+        "sha256": "9ab2f23cb007efa7e85986f519906b552a4679d9970f12c1b04a12e0f2a05cee"
+      },
+      {
+        "tabla": "tutorias",
+        "filas": 22,
+        "sha256": "5f9066c200c0f9a1a69c1fe0d79d61837b6e2f5f45a6c6389f06be4b28e9bb58"
+      },
+      {
+        "tabla": "canalizaciones",
+        "filas": 13,
+        "sha256": "a75e919f3a01b996a087b9c6f4764d4b37421ec2c1c1327fb5089f08a27f533f"
+      },
+      {
+        "tabla": "bitacora_seguridad",
+        "filas": 2,
+        "sha256": "ca1b033cc32d8769c33d8bf713cd913b45f7f0c10261f3052cadf114dfee35d2"
+      },
+      {
+        "tabla": "sesiones",
+        "filas": 2,
+        "sha256": "c898e209a5c058727e628a41133f13ebb3ba5ba667f69b6f3bf2a240b4f5463b"
+      }
+    ],
+    "columns": [
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "tutor_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "numero_control",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "nombre_completo",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "varchar(120)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "correo",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "varchar(254)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "telefono",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "char(10)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "carrera_id",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "semestre",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "tinyint unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "grupo",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "varchar(10)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 10,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "COLUMN_NAME": "actualizado_en",
+        "ORDINAL_POSITION": 11,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "areas_apoyo",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "areas_apoyo",
+        "COLUMN_NAME": "nombre",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "bigint unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "usuario_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "evento",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "varchar(40)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "ip",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "detalle",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "",
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "alumno_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "tutor_id",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "area_apoyo_id",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "motivo",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "fecha",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "date",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "estatus",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "enum('pendiente','atendida')",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "pendiente",
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "actualizado_en",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "COLUMN_NAME": "eliminado_en",
+        "ORDINAL_POSITION": 10,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "carreras",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "carreras",
+        "COLUMN_NAME": "nombre",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "varchar(120)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "alumno_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "subido_por_tutor_id",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "nombre_original",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "nombre_almacenado",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "varchar(41)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "ruta_relativa",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "mime",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "tamano_bytes",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "bigint unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "requisitada",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 10,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "eliminado_en",
+        "ORDINAL_POSITION": 11,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "COLUMN_NAME": "vigencia",
+        "ORDINAL_POSITION": 12,
+        "COLUMN_TYPE": "tinyint",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "STORED GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": "(case when (`eliminado_en` is null) then 1 else NULL end)"
+      },
+      {
+        "TABLE_NAME": "roles",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "roles",
+        "COLUMN_NAME": "nombre",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "varchar(30)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "COLUMN_NAME": "session_id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "varchar(128)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_bin",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "COLUMN_NAME": "expires",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "COLUMN_NAME": "data",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "mediumtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_bin",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "COLUMN_NAME": "usuario_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "COLUMN_NAME": "nombre_completo",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "varchar(120)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "alumno_id",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "tutor_id",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "tipo",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "enum('entrevista_inicial','atencion_individual')",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "fecha",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "date",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "observaciones",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "utf8mb4",
+        "COLLATION_NAME": "utf8mb4_0900_ai_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "actualizado_en",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "COLUMN_NAME": "eliminado_en",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "id",
+        "ORDINAL_POSITION": 1,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "auto_increment",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "usuario_cifrado",
+        "ORDINAL_POSITION": 2,
+        "COLUMN_TYPE": "varbinary(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "usuario_hash",
+        "ORDINAL_POSITION": 3,
+        "COLUMN_TYPE": "char(64)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "ascii",
+        "COLLATION_NAME": "ascii_bin",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "password_hash",
+        "ORDINAL_POSITION": 4,
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": "ascii",
+        "COLLATION_NAME": "ascii_general_ci",
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "rol_id",
+        "ORDINAL_POSITION": 5,
+        "COLUMN_TYPE": "int unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "intentos_fallidos",
+        "ORDINAL_POSITION": 6,
+        "COLUMN_TYPE": "tinyint unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "0",
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "bloqueado_hasta",
+        "ORDINAL_POSITION": 7,
+        "COLUMN_TYPE": "datetime(3)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "ultimo_acceso",
+        "ORDINAL_POSITION": 8,
+        "COLUMN_TYPE": "datetime(3)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_DEFAULT": null,
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "activo",
+        "ORDINAL_POSITION": 9,
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "1",
+        "EXTRA": "",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "COLUMN_NAME": "creado_en",
+        "ORDINAL_POSITION": 10,
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+        "EXTRA": "DEFAULT_GENERATED",
+        "CHARACTER_SET_NAME": null,
+        "COLLATION_NAME": null,
+        "GENERATION_EXPRESSION": ""
+      }
+    ],
+    "indexes": [
+      {
+        "TABLE_NAME": "alumnos",
+        "INDEX_NAME": "carrera_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "carrera_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "INDEX_NAME": "idx_alumnos_tutor",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "tutor_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "INDEX_NAME": "numero_control",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "numero_control",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "areas_apoyo",
+        "INDEX_NAME": "nombre",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "nombre",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "areas_apoyo",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "INDEX_NAME": "usuario_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "usuario_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "area_apoyo_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "area_apoyo_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "idx_canalizaciones_alumno_estatus",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "alumno_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "idx_canalizaciones_alumno_estatus",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 2,
+        "COLUMN_NAME": "estatus",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "INDEX_NAME": "tutor_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "tutor_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "carreras",
+        "INDEX_NAME": "nombre",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "nombre",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "carreras",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "nombre_almacenado",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "nombre_almacenado",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "subido_por_tutor_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "subido_por_tutor_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "uq_ficha_vigente",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "alumno_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "INDEX_NAME": "uq_ficha_vigente",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 2,
+        "COLUMN_NAME": "vigencia",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "roles",
+        "INDEX_NAME": "nombre",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "nombre",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "roles",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "INDEX_NAME": "idx_sesiones_expires",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "expires",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "sesiones",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "session_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "INDEX_NAME": "usuario_id",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "usuario_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "INDEX_NAME": "idx_tutorias_alumno_fecha",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "alumno_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "INDEX_NAME": "idx_tutorias_alumno_fecha",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 2,
+        "COLUMN_NAME": "fecha",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "INDEX_NAME": "tutor_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "tutor_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "INDEX_NAME": "PRIMARY",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "INDEX_NAME": "rol_id",
+        "NON_UNIQUE": 1,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "rol_id",
+        "INDEX_TYPE": "BTREE"
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "INDEX_NAME": "usuario_hash",
+        "NON_UNIQUE": 0,
+        "SEQ_IN_INDEX": 1,
+        "COLUMN_NAME": "usuario_hash",
+        "INDEX_TYPE": "BTREE"
+      }
+    ],
+    "foreignKeys": [
+      {
+        "TABLE_NAME": "alumnos",
+        "CONSTRAINT_NAME": "alumnos_ibfk_1",
+        "REFERENCED_TABLE_NAME": "tutores",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "alumnos",
+        "CONSTRAINT_NAME": "alumnos_ibfk_2",
+        "REFERENCED_TABLE_NAME": "carreras",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "bitacora_seguridad",
+        "CONSTRAINT_NAME": "bitacora_seguridad_ibfk_1",
+        "REFERENCED_TABLE_NAME": "usuarios",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "CONSTRAINT_NAME": "canalizaciones_ibfk_1",
+        "REFERENCED_TABLE_NAME": "alumnos",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "CONSTRAINT_NAME": "canalizaciones_ibfk_2",
+        "REFERENCED_TABLE_NAME": "tutores",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "canalizaciones",
+        "CONSTRAINT_NAME": "canalizaciones_ibfk_3",
+        "REFERENCED_TABLE_NAME": "areas_apoyo",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "CONSTRAINT_NAME": "fichas_identificacion_ibfk_1",
+        "REFERENCED_TABLE_NAME": "alumnos",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "fichas_identificacion",
+        "CONSTRAINT_NAME": "fichas_identificacion_ibfk_2",
+        "REFERENCED_TABLE_NAME": "tutores",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "tutores",
+        "CONSTRAINT_NAME": "tutores_ibfk_1",
+        "REFERENCED_TABLE_NAME": "usuarios",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "CONSTRAINT_NAME": "tutorias_ibfk_1",
+        "REFERENCED_TABLE_NAME": "alumnos",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "tutorias",
+        "CONSTRAINT_NAME": "tutorias_ibfk_2",
+        "REFERENCED_TABLE_NAME": "tutores",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      },
+      {
+        "TABLE_NAME": "usuarios",
+        "CONSTRAINT_NAME": "usuarios_ibfk_1",
+        "REFERENCED_TABLE_NAME": "roles",
+        "UPDATE_RULE": "CASCADE",
+        "DELETE_RULE": "NO ACTION"
+      }
+    ],
+    "integrity": {
+      "alumnos_huerfanos": 0,
+      "tutorias_inconsistentes": 0,
+      "canalizaciones_inconsistentes": 0,
+      "fichas_inconsistentes": 0,
+      "credenciales_mal_formadas": 0,
+      "tutorias_ocultas": 3,
+      "canalizaciones_ocultas": 3,
+      "nombres_con_acentos": 21
+    },
+    "credenciales": {
+      "filas": 3,
+      "descifradoGcmValido": true,
+      "hmacCoincide": true,
+      "usuariosNoEnClaro": true,
+      "bcryptCosteMinimo": 12
+    },
+    "schemaSha256": "66f8b3904072a88127a782bf756eb8b9ba25bcf318ccb58dfd80454ab55c9303"
+  },
+  "esquemaPrincipalIgualTest": true
+}

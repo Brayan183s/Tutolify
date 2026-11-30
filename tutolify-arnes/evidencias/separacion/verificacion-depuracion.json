@@ -1,0 +1,20 @@
+{
+  "archivosRevisados": 423,
+  "indiceRealVerificado": false,
+  "coincidencias": {
+    "DB_PASSWORD": 0,
+    "ENCRYPTION_KEY": 0,
+    "HMAC_KEY": 0,
+    "SESSION_SECRET": 0,
+    "usuarioWindows": 0,
+    "rutasLocales": 0,
+    "correosPersonales": 0,
+    "cliente": 0,
+    "tokensGitHubClasicos": 0,
+    "tokensGitHubGranulares": 0,
+    "prefijoAws": 0,
+    "bloquesClave": 0
+  },
+  "totalCoincidencias": 0,
+  "archivosConHallazgos": 0
+}

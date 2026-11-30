@@ -1,0 +1,23 @@
+{
+  "archivosRevisados": 65,
+  "hallazgos": [],
+  "envPrivadoIgnorado": true,
+  "dependencias": {
+    "web": {
+      "versionesOriginalesConservadas": true,
+      "paquetes": 108
+    },
+    "arnes": {
+      "versionesOriginalesConservadas": true,
+      "paquetes": 30
+    }
+  },
+  "conteosOriginales": {
+    "apiHU": 67,
+    "e2eHU": 37,
+    "apiAuditoria": 3,
+    "e2eAuditoria": 2
+  },
+  "archivosTestsSoloRutas": 33,
+  "READMEraizSHA256": "c58cc2a128d9ed63af91f665f273d8208eb14536820e3a5d08e541dd1861cf6d"
+}

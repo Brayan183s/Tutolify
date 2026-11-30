@@ -1,0 +1,15 @@
+{
+  "base": "tutolify_test",
+  "registro": {
+    "id": 24,
+    "alumno_id": 8,
+    "tutor_id": 1,
+    "tipo": "entrevista_inicial",
+    "fecha": "2026-02-28",
+    "observaciones": "Revisión independiente con acentos, ñ y \"comillas\"."
+  },
+  "foco_atrapado": true,
+  "escape_restituye_foco": true,
+  "escape_no_borra": true,
+  "errores": []
+}

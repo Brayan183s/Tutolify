@@ -1,0 +1,19 @@
+{
+  "gate": {
+    "api": 67,
+    "e2eRegresion": 34,
+    "e2eHU10": 3,
+    "aprobado": true
+  },
+  "auditoria": {
+    "api": 3,
+    "e2e": 2,
+    "fallos": 0,
+    "omisiones": 0
+  },
+  "total": {
+    "api": 70,
+    "e2e": 39
+  },
+  "docxRevisados": 3
+}

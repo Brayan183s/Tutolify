@@ -1,0 +1,1421 @@
+{
+  "fecha": "2026-11-30T16:40:32.075Z",
+  "respaldo": "../tutolify-respaldo-20261130-0957",
+  "excluido": "node_modules; storage y test-results no tenían línea base por regla del respaldo",
+  "archivos": [
+    {
+      "archivo": ".gate/estado.json",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Modificado",
+      "sha256Inicial": "0f6eaa8ce5ef306044d9abb588dd4c3cca18fb8fa7df9eeba9101b3f5c8d3767",
+      "sha256Final": "afeb83cad398e4c4e8a62d4b0315d94b246dcd3b693b7dbebd027451b1a08a00"
+    },
+    {
+      "archivo": ".npm-cache/_logs/2026-11-30T16_19_25_796Z-debug-0.log",
+      "grupo": "cache npm",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "5db0afea17b8f221cf7fb34445903e270457c169d0dd918abeddf25658689fda"
+    },
+    {
+      "archivo": "AUDITORIA.md",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "cd546a44e47e38330982454747eb409aaa544eff06f5f2dcb460fe8fba93806a"
+    },
+    {
+      "archivo": "docs/08-auditoria-final.md",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Modificado",
+      "sha256Inicial": "f201f6dad57c55db7255599db13f0b9df83f5188d88d8094262713e5259ceb77",
+      "sha256Final": "99d961f4fb1af63cc85fd49082b24b1c5d9f225059047e5b76480ccd1d176ad4"
+    },
+    {
+      "archivo": "evidencias/auditoria/alumnos-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2f35ae4bca728d3081d695e62637cde2867ca41de05027991f80e7761697a098"
+    },
+    {
+      "archivo": "evidencias/auditoria/alumnos-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "bda3a9335dd595a6e8d46ffb029daae1f24198eec2762fc95868a5b3ae2d163f"
+    },
+    {
+      "archivo": "evidencias/auditoria/alumnos-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "7a50fa8451059887f8e967b05ee3e318a32874c4223b6b4f1ee80b3f08c1ea31"
+    },
+    {
+      "archivo": "evidencias/auditoria/alumnos-vacio-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "fe6472280a20a12c9cc29ac69e186501acb3c6018111afe76877a1930d8f0250"
+    },
+    {
+      "archivo": "evidencias/auditoria/alumnos-vacio-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "240e5d9726efca8546c7b3fed3350fa87e4023d3d741a44f1abd9146cd6a5a94"
+    },
+    {
+      "archivo": "evidencias/auditoria/alumnos-vacio-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2c1ca5589399710c084a9cc5e806c5a99d8960f0cb3d5936979a8907d95030f3"
+    },
+    {
+      "archivo": "evidencias/auditoria/api-auditoria-02.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "13a946cb0b2cd13a50207b02abd4b0dec53ac640e96edeee11b91a4e794b6da4"
+    },
+    {
+      "archivo": "evidencias/auditoria/api-auditoria.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "64824624b5f7464aa370cf7e70bca50bcdcb87f3034692d6b3c276bd51aaf003"
+    },
+    {
+      "archivo": "evidencias/auditoria/archivos-grandes.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "3786c63af4381cd3ebaf46edf775bea890a3f9753ca4cc510d449c1111ab8a11"
+    },
+    {
+      "archivo": "evidencias/auditoria/archivos-hostiles.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "b7348acb63b42c96620e276fa61dec498b46c491d37642e96a1266c663cfe2e5"
+    },
+    {
+      "archivo": "evidencias/auditoria/arranque-db-reset-test.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "dafc8c86b85b2ee107b71d36d85b99fe07724889e2a00a15f2008c52a8ed0487"
+    },
+    {
+      "archivo": "evidencias/auditoria/arranque-dev.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c7b09281b5396cda01a46bea6adc13166b660eed7910446d937c05a74653a8ed"
+    },
+    {
+      "archivo": "evidencias/auditoria/arranque-install.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "09bda0024f510c17355fbb28fdbf405f6e4f87ae579dbfff95b266a2bf9172f4"
+    },
+    {
+      "archivo": "evidencias/auditoria/arranque-keys.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "479b36d1a46af3bd5e6714f99c5dd2fd59ddbdf70365eb33430489f6d40e2122"
+    },
+    {
+      "archivo": "evidencias/auditoria/arranque.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2462f137e0e524cdc545a194cf8b04102323c2b0cbcd62cd6073a69eb5c76f90"
+    },
+    {
+      "archivo": "evidencias/auditoria/ataques-adicionales.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "e59e7af4ec4f0041be6d9fdf152093009d7fdbcd8df77e8ddd56eb6a0aef0009"
+    },
+    {
+      "archivo": "evidencias/auditoria/AUD-01-antes.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "d115456a6f8feaf81d52e9037829bc6da2fa8c6e1fefd7f2a9f2b6289f7303b9"
+    },
+    {
+      "archivo": "evidencias/auditoria/AUD-01-rojo.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "a820c42cbb5db9bd2c104a57b9d7272cd9bd4ca8ab550ba0e08fca6069898380"
+    },
+    {
+      "archivo": "evidencias/auditoria/AUD-02-antes.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "d115456a6f8feaf81d52e9037829bc6da2fa8c6e1fefd7f2a9f2b6289f7303b9"
+    },
+    {
+      "archivo": "evidencias/auditoria/bd-final.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "6178be9047476bd21cc3b64e462258239b8d59d95af0c0c8b22d569aaf6fd91d"
+    },
+    {
+      "archivo": "evidencias/auditoria/bd-inicial.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "6b4f69a19c716617a1f41098339c1c30ed390de665dd9ebc6dd87d138b596462"
+    },
+    {
+      "archivo": "evidencias/auditoria/calibracion-foco.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "7591bd46019849da06f60409be437c000d66c3258e663f6a5dc4a9e9c93fc08c"
+    },
+    {
+      "archivo": "evidencias/auditoria/calibracion-teclado.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "392edb482c26036a28cd5b5ed8bf5913bdec39dc748f4994f37a4118179de97f"
+    },
+    {
+      "archivo": "evidencias/auditoria/cambios-archivos.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "nota": "Manifiesto: excluye su propio hash para evitar autorreferencia."
+    },
+    {
+      "archivo": "evidencias/auditoria/canalizacion-auditoria.docx",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "26b51f5e45ce64eb27ee63f574ff1eb72830a5142320efebb61b999bb8ded8f6"
+    },
+    {
+      "archivo": "evidencias/auditoria/canalizaciones-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2565b710bf7099b65f3cad62c46c5171413aa194ed791ffc04b476674313e5fb"
+    },
+    {
+      "archivo": "evidencias/auditoria/canalizaciones-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "6c17ef8d5ac229994975cf55eed9bc9183e8093a822fe258cfa608c5cfc20a19"
+    },
+    {
+      "archivo": "evidencias/auditoria/canalizaciones-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "89fb36737ad6aaa39a5c229ab67a690471b3f0d55b1e08ffb383b4ba958f82fb"
+    },
+    {
+      "archivo": "evidencias/auditoria/capturas.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "e68f040dddb6d3f38298d931200ffcba489c8387b6663ee7853a16abf9c4465a"
+    },
+    {
+      "archivo": "evidencias/auditoria/checklist-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "68e1154bbf21c2234173627751b95daf1070f17513be3c1ea007941660ed4cf7"
+    },
+    {
+      "archivo": "evidencias/auditoria/checklist-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "04d08fa6096063e6b2877e5b5eba411cb26da4b7d0fab00bb6d5089adc1c4852"
+    },
+    {
+      "archivo": "evidencias/auditoria/checklist-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c838838236c69c7361f15de053ac44187e96be786fe40d8d7d9f9c83673deb7b"
+    },
+    {
+      "archivo": "evidencias/auditoria/checklist-original.txt",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "be8f076d42b245c110520e1c23a83d83255e216d29f199024f387271bfaa0322"
+    },
+    {
+      "archivo": "evidencias/auditoria/configuracion-desarrollo.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "0a2b92dff60e34cd759cb7d52f47961aeba3912cc3ebe2fc4f839636da0ed4e6"
+    },
+    {
+      "archivo": "evidencias/auditoria/consultas-bd-final.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1ead39573c9817a3bc921f8857f6769b5bd86f26e57febf30c717c433aba8304"
+    },
+    {
+      "archivo": "evidencias/auditoria/consultas-bd-inicial.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "4414f84e87206eae7b4bdca092df583a1fc28d47d1d0bb70e283209108cc1e44"
+    },
+    {
+      "archivo": "evidencias/auditoria/contraste.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "81eec0f05991d5c388eb89b31d915864ad5d4f81464c664fd1bb34be3339c7c8"
+    },
+    {
+      "archivo": "evidencias/auditoria/dialogo-canalizacion-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ff343e86ecc22627b5d3acadce547af8c485d5106c9d026fc3b49c1f7052472d"
+    },
+    {
+      "archivo": "evidencias/auditoria/dialogo-canalizacion-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "f8715dfad099db5e3cf706f3cd6f321883adb6487c7342451f1aad32b74e2815"
+    },
+    {
+      "archivo": "evidencias/auditoria/dialogo-canalizacion-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "58f7fae1767fd264e256fff002008bf025c88f13f4580e86c444c878c8ce06cd"
+    },
+    {
+      "archivo": "evidencias/auditoria/dialogo-tutoria-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "a0c8a65854b95e10f6c3b71d735a03cba5b50a03f2c8cf31b2bb6ce5d46d3292"
+    },
+    {
+      "archivo": "evidencias/auditoria/dialogo-tutoria-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "4403167cf9ccf2bb1093852e44fb81010d3bd07330209f75281e4f68ed6864c0"
+    },
+    {
+      "archivo": "evidencias/auditoria/dialogo-tutoria-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "e21afeb44445980fd3258281e6899b76cfa6b50fadeebbaa492709fb4e905468"
+    },
+    {
+      "archivo": "evidencias/auditoria/e2e-regresion-completa.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "af054927f9c62af3383dd1137b873579ceeffe591275d4dd950f899ec0ec3a9b"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-alumno-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c3506b6c285176febc041730fe01428e5d89d88c45db7741c0eb26714ae66577"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-alumno-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "9faffaaf67695a7cd6201a24e669df2ba99421f2c0a8b8f7549df2773801ebb4"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-alumno-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "24fd515e6e7ab588049e897895ffbd4411bd18b014fa88083cd413610246e080"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-canalizacion-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ec01f688df7b9259379a92cbd913d0e9cd65b37f1f5c3799e30e669346d929e3"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-canalizacion-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "4df176b608d6a278adab511459d33f4beec75df69a928a276691fbb5a96e9780"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-canalizacion-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1f6453b4288ba05db28e2d1fb3004e446ed853be4e482fd9fa386b38bed8d4b6"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-error-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "80a59a4cf6c1dd882a5d1a927d66e0df2e927e9ddfbda04b9f341fd994f4d982"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-error-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "b4e78c43594538a19d13dba8bcf000e078c6602edfdfd8d434d39a9330a38d73"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-error-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "4515473ca8829a13ff3df336559b3909758b3b4ac4bcfd054222251807bca4b8"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-tutoria-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "8399a6940de88658a9412e8cb5431f1428cf8fc8df645a9b380652f54287f9dc"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-tutoria-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "e6f3fd54c3bf4263fc092860075e75a1747ac7ae759a92432add716000ec5422"
+    },
+    {
+      "archivo": "evidencias/auditoria/editar-tutoria-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "a9c883d70d72847f9626ac5ef6eaca8f6c5001c5b769739ac11f1265848b25c5"
+    },
+    {
+      "archivo": "evidencias/auditoria/expediente-con-registros-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1ff365e9090e42131fc64739f45ee3c38e844fa2a2aa31f20f164ce4cde2e590"
+    },
+    {
+      "archivo": "evidencias/auditoria/expediente-con-registros-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "fe30b1124a2cd8ff8a172ddf612ed372fffdb676952f9eefcb25bdbf62fbe8ad"
+    },
+    {
+      "archivo": "evidencias/auditoria/expediente-con-registros-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ecdc3cb6f98dfe449a0ed433943b512c63e6b91409b30978a54bcb0089ede77b"
+    },
+    {
+      "archivo": "evidencias/auditoria/expediente-vacio-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "0991d13ad310512d9b3e0e65314538f91235c202282c8c59b2b66366b2a3ee3a"
+    },
+    {
+      "archivo": "evidencias/auditoria/expediente-vacio-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "5e32de3a252bb554fa0a38b6e34f9eaf0138b8460d16bdf05718a033bf6218a5"
+    },
+    {
+      "archivo": "evidencias/auditoria/expediente-vacio-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "40903cb0b4cab745bcca0462b8831cfb7d284baad4031ffb9dbe442e73859eff"
+    },
+    {
+      "archivo": "evidencias/auditoria/expedientes-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c35c8903e8115245cd91afa14d12644f89d45a5475840d4e42a1f734487890c9"
+    },
+    {
+      "archivo": "evidencias/auditoria/expedientes-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "d9c59da16a94cfdc8aa554cd42e24363abaf0786d585758b6bba1c03bf3f0be5"
+    },
+    {
+      "archivo": "evidencias/auditoria/expedientes-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "76cba7d6dab8c40e5fa5cdb929173a65b1358061778b601459bdf58c91f173e0"
+    },
+    {
+      "archivo": "evidencias/auditoria/ficha-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "b0968eb0b34139a69cc58472f094dbf8e491f683820f5514fb037dea589bbb40"
+    },
+    {
+      "archivo": "evidencias/auditoria/ficha-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "f2b0948adfc4453617065a728b4d86f440592c5ece8e0bae9bbca8e17330b794"
+    },
+    {
+      "archivo": "evidencias/auditoria/ficha-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "21658f2f82583d5a0e38668413dce3a19b6d819a56b2ccbd214fc91f928d973e"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-1280-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1ab9a8dbb0736f28f971f1abdefb1b5ba17d2625cf3d9bb47a5222158f46fecf"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-1280-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "6a57a5116f4a856575274f96f3b3f70a5484db6aeb91c9f5e04998baa2206fca"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-1280-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "9df3cca2508facc50402a279b33f67d32d300ebe3828b3774edd38adcedd8dc8"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-1280-4.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1dc3d5723a7a4e89370b7e8c2a9501f22018d765078e569e5d3ebc7e17036e6e"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-390-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "6633234f7e31f5eaabd60bb8a9384ccb2c74c449ae14f416c07f37f8ad44ec02"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-390-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "767324da54062f42e9bd7758f6cf367ebd2029fb1dd6535713f688a43642c037"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-390-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "af4e4139d3706ffc3b7883b06abbf972d2beebe718d21edc04cd5bd51ca1becf"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-390-4.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "6df716838111ca27d14f606aa0b2df0e771c911069009fe79b402a775dcbcedf"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-768-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "36e4515a400b89d7b303feaa8a79fe673c903bd4f6be1f938df8ef4f241a42fd"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-768-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "0a739939e342fa094495823939121c7513ec74697b202ec0982d3da4b3ad7f1e"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-768-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1dd6e43b53166da0c356a8a8eb8f6ebc8a6fe6b46624b5869ab7a7af68824873"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-editar-768-4.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1efadad39638e50b0435b129bca1a0f9406c708abc055c70e7ab33499eca7aef"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-1280-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "b9126d145870fe838e5aa97374626c9fe605fdeb80ce20a9cebf454ad9326f58"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-1280-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "7c5ed05e300d5897f0417a80de73308a5f49ae0e30dd062b7086dbf335023e1d"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-1280-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "3bdc0e1f6aba719c0a9438d5d78d595d6d6fac378c9dd6ce2b682f12c72b06eb"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-1280-4.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "d139dfdb10d45c4988de13e8b54178e29c2bdd609bf4356e7031fd3c54d64346"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-390-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "d3d9506555ebc4559e21b5f97d7eb1deb6ad50b4e624b31bb423f02a48d759e5"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-390-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "493ea2d8f9381441d01824d6816f76201206f0b87daa855a453654140ad1cc98"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-390-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1712022c36cc0ba480904c3a8249f71c78dd7b4db9852f2d5b1a1bdaf80a6039"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-390-4.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "539cd5419f0b5ce6951853012355f32ec49b66d764539fe4c6976854b445be2e"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-768-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "a0ac86682c5332db9d94aaa88d6f1b0553ae96ba3db389766e1f81262848948a"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-768-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "968ce3b8bb41919068220672d5d44b571ee2dbede9dc45a52536e37079c7c22a"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-768-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "37e858cfee36463ba04b58409fec6621f8ceac2f746ce87efee98921c5d98287"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha-nueva-768-4.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "0cc60a2d738b0b14989b3f3ea75c1c3069c8f736c45a337aefa4b44abf6db66e"
+    },
+    {
+      "archivo": "evidencias/auditoria/foco-fecha.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c498baba00bab52d10c2643cf27f5fddff688b0448a3db858b1e608a20ae4051"
+    },
+    {
+      "archivo": "evidencias/auditoria/formato-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "b561f284fbf2c198c2284ebf3fc70ee32c9cad64b377003751420768d52c956a"
+    },
+    {
+      "archivo": "evidencias/auditoria/formato-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "dce439609858bfe06d1b175894ed450c1dafdce621eacc677075b3d3833ffbb1"
+    },
+    {
+      "archivo": "evidencias/auditoria/formato-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "e6b406d0e16633ea98e9efe8673a7585754fb0834dc5cd7c372b6151d1f04a2d"
+    },
+    {
+      "archivo": "evidencias/auditoria/gate-correccion-AUD02.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2e1e029d5451747603a46c9fe46617e1985d4187707cef1729c7dcb98b98468d"
+    },
+    {
+      "archivo": "evidencias/auditoria/gate-final.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "34b76389e621d98b59efe1d9d1a122d5be07ca04f4e98079d9a887584ed4c365"
+    },
+    {
+      "archivo": "evidencias/auditoria/gate-linea-base-local.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "5c0a0355d7665577bcc2bba2bd4f5f3e6d0d5165db292b342af7addd160f9d07"
+    },
+    {
+      "archivo": "evidencias/auditoria/gate-linea-base.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "dbe3fa55c2c082733bdae17e53aa6994e1cd77a8f38d381e87ce025e844567b2"
+    },
+    {
+      "archivo": "evidencias/auditoria/historial-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c32354ccee6131a6b48eb8bece4f283f64df959939f7f01e5c5f5a2ad9fb6955"
+    },
+    {
+      "archivo": "evidencias/auditoria/historial-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ed8b09ac52aab5775052f4498f2573049f0786e45cf127cc33abcb94ffee79f7"
+    },
+    {
+      "archivo": "evidencias/auditoria/historial-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "76796585ef7a9ca62afe6866faab776e6efee9fd1d7992caf2593c0cf8fbffd2"
+    },
+    {
+      "archivo": "evidencias/auditoria/historial-vacio-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "18858030e5af4540295a83518deeac141b6e275205d2e57b2538a425e820d69d"
+    },
+    {
+      "archivo": "evidencias/auditoria/historial-vacio-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "323fd74ea0883c5b1565655aec4d56a6cd7522c1890ca0f2887b6f96abb540b6"
+    },
+    {
+      "archivo": "evidencias/auditoria/historial-vacio-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "93a6167a6c69df4dbe645f0e74493354fdc5b1d12b9a8bd52135bc0e7df315a6"
+    },
+    {
+      "archivo": "evidencias/auditoria/inicio-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "f602d721eda2d76ba80228c0b17dfd104fc05656b8da1437ee70789e1b5e822f"
+    },
+    {
+      "archivo": "evidencias/auditoria/inicio-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c8b5ef58c73afda3351648aa212b55b79443bae2a1e9967e3a5c0d3c9decefbd"
+    },
+    {
+      "archivo": "evidencias/auditoria/inicio-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "db5c5b00ab79e4da5bbfd798edae3d1baf6f7183656999620648e61d9ebff78e"
+    },
+    {
+      "archivo": "evidencias/auditoria/inspector-regresion.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c3103870869a7ba9be78d8175c0ad21e09e681adcce83835ff6dababfd132342"
+    },
+    {
+      "archivo": "evidencias/auditoria/integridad-final.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "15d9e80abe7b8ec587b0d3ee94e1655c87591bf8ab8ba590da386c8ec976aded"
+    },
+    {
+      "archivo": "evidencias/auditoria/linea-base-inicial.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "43e19f0928dc5c0f89f31ea4b5d3be7aa295af723969bb2f148184c05a77cb00"
+    },
+    {
+      "archivo": "evidencias/auditoria/login-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "da0778231d8c1695806b865e24e32dae06db1b79631c0025cb207e62bfea1f73"
+    },
+    {
+      "archivo": "evidencias/auditoria/login-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "35d4408108163029e13c373d95c938e7b45c4591f7f8b092cdce7104c108bfe3"
+    },
+    {
+      "archivo": "evidencias/auditoria/login-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "a1c2e5f09f4d9ac6b7a35c8b751c3035934b3bfe4e948af5d989ef1f57b92068"
+    },
+    {
+      "archivo": "evidencias/auditoria/login-bloqueado-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "35be956d8679859063a756e5c21035e1aaadbb5a2ef8b5c9ba661cd8731a8375"
+    },
+    {
+      "archivo": "evidencias/auditoria/login-bloqueado-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "24cc2298354181ec3822ea428971e4f44ea46f94c5a5913aa0ad9a98fcc8c473"
+    },
+    {
+      "archivo": "evidencias/auditoria/login-bloqueado-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "3bd063c89739c01d8726ba963af39f88bc2e84458a9318490ef491d7fa9bb314"
+    },
+    {
+      "archivo": "evidencias/auditoria/login-error-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "f6ad2e4197faa0c624518d18bd802034630eb930922aa68b7ab866f02ba4cf30"
+    },
+    {
+      "archivo": "evidencias/auditoria/login-error-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "9281b50c1b7a3c26e06ae21a4846f5881fdb532516fb678aa71ba2998cd9f825"
+    },
+    {
+      "archivo": "evidencias/auditoria/login-error-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1ef9eea5caffa3b3ac8d56a34ad330c845d6e25aea2e626d4e75ef9f0742aad6"
+    },
+    {
+      "archivo": "evidencias/auditoria/matriz-autorizacion.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "08f0abe07df72d996978ba122f21d97df8dd2c147786aa48d4d4d217f815c8ea"
+    },
+    {
+      "archivo": "evidencias/auditoria/menu-movil-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "30c8fcea858b35889a5fab9a66291bdf6c67fbe44a8eb32aee2aff503b0133ee"
+    },
+    {
+      "archivo": "evidencias/auditoria/no-encontrado-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "d8411a24bd8f893388772547b22b54fbec88e4792f22db51c050e33ced84f3dd"
+    },
+    {
+      "archivo": "evidencias/auditoria/no-encontrado-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c92cc3ff7a823f2d8d5ee787464e92af44fb3bbfd0227cd86bdd90b384c68d5f"
+    },
+    {
+      "archivo": "evidencias/auditoria/no-encontrado-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ef4c32a089051ab4331a0272f9a5efba8d03a0c77ac2ec181b4b5e280785f98c"
+    },
+    {
+      "archivo": "evidencias/auditoria/nueva-canalizacion-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2d0d1e9dc0141a966ef70775c58c8b1748c3ac69921529a91c268bb2ac1b505c"
+    },
+    {
+      "archivo": "evidencias/auditoria/nueva-canalizacion-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "28ca13cfa426bb6129cbebead17a9771af02236c9fe6588fe63cf800f7d404b5"
+    },
+    {
+      "archivo": "evidencias/auditoria/nueva-canalizacion-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1955fdcb60fdf7c3c09d6e926bae375b14cdba3ce412fa5260c05467be85dd45"
+    },
+    {
+      "archivo": "evidencias/auditoria/planes-consultas.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "320386925c181c788f064f7779b90365de209a139f6636472779699255434240"
+    },
+    {
+      "archivo": "evidencias/auditoria/planes-consultas.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "b87c9b74ac0d6910d850499ac4029062f90c64e46b983d647093f96768d623f1"
+    },
+    {
+      "archivo": "evidencias/auditoria/planes-consultas.txt",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "688b598f82d6ac0740d8f0388acebb8d1e6fd9a99867b28899b178ae3fb3332a"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-1280-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "46e1dfe110181447c83cf5929f7d83751ccf01936dd2f82583210871584b43b5"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-1280-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "669a8a4ed4851eeb954a0c6ad4fb3039b97d7d2e7851bbfeb3470ef4a9d45a61"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-1280-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "40bf1c3d7091a777365e08bda6a807f1817edff4af3b39b7b358b9f44e733670"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-1280-4.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "b6e8cd48979ec9bc68512727d07147f868f123bad6feb313808447101eb72448"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-1280-5.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2797ecb00861e6687f16cb551bf08be78efccf93d6bd58dccf282f98c2a9302b"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-1280-6.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "652d6c8d1eb5e9cc9ede9dcaea09876c14f046ac71109948ee6181f684015d80"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-390-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ece61f188d8b1d05ea19d0b02304f84ae50eb6d8122f674ad5132a2688a03090"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-390-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "98a5bda2d902ba9f15708d0c2495b5e6ded380b1410861a09ce8df92ff4bb784"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-390-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ca05183b955054ffb0910ffaaf4866d8bf31e49c7ae1440c1da2436f5c86228a"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-390-4.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "23523e37b895017f5d02571362516d02c6c707f2cb2111ba7b1064275c8ed5b0"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-390-5.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "4afbdbc0600f5818d982b0aebffabd1aee85807f80b509f86ccf38678fb98081"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-390-6.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "40b858d9fdfb899fbd916df10d226a8967dee4fc9644d0df0922dcbf9f87dbb9"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-390-7.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "8be585087740908cb237b5642e6d66dcf7ddbc2200ae5fca8fc9f191664f60f7"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-768-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "bf226b34388fb510bb29a7645cf612c2846e48643aa4359ab6b11b26707f507d"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-768-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "01dd117109eecfbbe5eaddf23ac946994ffc9afa57da3d52bcd9750c06c88c2e"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-768-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "f20835998db4097993127645be5cb789c3995b9c9db42edf089db734f48f1148"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-768-4.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "9e8a7b191a25f2cee70033e71fd7780e19c5a2c0838a3ee4f4606a58af5f91b1"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-768-5.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ddbc7675d8b326be2d9a2eef7049467210e3c44369634259c41075550217df29"
+    },
+    {
+      "archivo": "evidencias/auditoria/qa-768-6.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2bdff01fd79dea7908ea29dc1fef2c38f1568a0a2b48bd89084aa6ca3838573b"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido-headed-02.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "0b3d6aee3da157d883fe191f84690344f9f4d248703c82bcdfaddc75e433fea4"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido-headed-03.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "492440b4047a2c65b2d165b66d69bf5a7bdc128d10a15061c38a4f1f238b3c00"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido-headed-04.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c44d5235b52723ff955a827b28273cffa395b9c737897fb7c7e4fc9c8523679e"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido-headed-05.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ed873e29995a5c2a07ef7f4a2db4174548eadb5cccd6ace97c512f3f24068890"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido-headed-06.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2b0dd94583508986b635dc10a1b3e1177da54805e4fbaaddabb6f47ab627d6a0"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido-headed-07.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "eea45916f08debd21e32f29da127a3be911e84f351516a44ae3e881f1486e8aa"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido-headed-final.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "f7a0c63aa1838ea764d1eb21fe0286a7461dba1e4db6f665c14d27ce00899245"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido-headed.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1ba72359f35f6be30e947ce8fc5370428b0c61870b2603e72d7836a3018510c9"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido-headed.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c6130ea4effa811b0b1993b252920d3686c30c7b784b758c7f7304b712360c8b"
+    },
+    {
+      "archivo": "evidencias/auditoria/recorrido.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "676b93a06aac03deae09c9bfedaab6ac52651ed643a12c12e6350ae64a65cef4"
+    },
+    {
+      "archivo": "evidencias/auditoria/referencias-1.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "86dd5ab0766f3741e61cf6e6c30ef69e04b929ae257c205902094ef7e680fe81"
+    },
+    {
+      "archivo": "evidencias/auditoria/referencias-2.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "11d23a2bb27872fe67071239e0925e3a67a4086ec62fae1abbbe66e95b396642"
+    },
+    {
+      "archivo": "evidencias/auditoria/referencias-3.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "a25ec00c720ea43de224c9272e91f22dfbc5848cd73d9e5b1687195e585e9ad3"
+    },
+    {
+      "archivo": "evidencias/auditoria/registrar-tutoria-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "a628484ddbc0355c853b2064cc022ebe938d96ff4599c766a44b38657e6979ae"
+    },
+    {
+      "archivo": "evidencias/auditoria/registrar-tutoria-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "2f3b7b6de64c1787cf6f8f9ec60a2b189b72670eaeadc6e87f115241e2a6e999"
+    },
+    {
+      "archivo": "evidencias/auditoria/registrar-tutoria-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "142a84e323216e82d75b2eb2f6c027e1c7b2e005706ba93f56973482321d46bd"
+    },
+    {
+      "archivo": "evidencias/auditoria/T-AUD-02-rojo.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "be212a9c6aa54bc4944c84d0607de9554b110dfb6b24f1636147570c63abe8a5"
+    },
+    {
+      "archivo": "evidencias/auditoria/T-AUD-02-verde.log",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "13103760a5f3c500f919c7ddd16439e5dfe4c345cdeb2c9cfa29bb4e8ccfba48"
+    },
+    {
+      "archivo": "evidencias/auditoria/tutorias-general-1280.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "0a982306375a896235cbc824fba019d10b3eadd99d5b7d659111e8f048d2ea51"
+    },
+    {
+      "archivo": "evidencias/auditoria/tutorias-general-390.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "9dd5fb017608ef500cf0bca7842f677f5dea1bb4e7c1714fcf5fd5aa164a462f"
+    },
+    {
+      "archivo": "evidencias/auditoria/tutorias-general-768.png",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "5b3b77bbc55fc5b13137f7d1a03e47d2ef0cd5e4083ea80efe83149cb7e69d77"
+    },
+    {
+      "archivo": "evidencias/auditoria/word-validacion.json",
+      "grupo": "evidencia",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "96e2e7119775479f6f9da70bda78f9187649ed07769f620f264dc2b2b223fa85"
+    },
+    {
+      "archivo": "evidencias/HU-01/login-error.png",
+      "grupo": "evidencia",
+      "estado": "Modificado",
+      "sha256Inicial": "869e41830c6d487c70604537afeab009efd5bdee5c86f98156b2bdd2e3240141",
+      "sha256Final": "45711df6fb4f5e4fe143307579da2892de5aa5850e1d715184e0161643adeddb"
+    },
+    {
+      "archivo": "evidencias/HU-04/expediente-con-ficha-390.png",
+      "grupo": "evidencia",
+      "estado": "Modificado",
+      "sha256Inicial": "3a70faa46e5ee40b24a1b500c48656e3c2ae081c597338cdcd57af3177c0375b",
+      "sha256Final": "071ce61032b897f0522250bd23230d7896f3ac4fc1fa977f22dec108f10daec5"
+    },
+    {
+      "archivo": "evidencias/HU-08/Canalizacion_20260001_20261130.docx",
+      "grupo": "evidencia",
+      "estado": "Modificado",
+      "sha256Inicial": "b97c7235a9e74bf892d41127d75b8121e2fd78e275731f0d4e23013f4d150429",
+      "sha256Final": "8372592cc5328491284480ee5691c24199552e0f79fdffbeb4f4c5a596dfaade"
+    },
+    {
+      "archivo": "evidencias/HU-10/inspector-390.png",
+      "grupo": "evidencia",
+      "estado": "Modificado",
+      "sha256Inicial": "4f58ab81862f4109f5402f363993858c6526df1ec7e107274ec13a5d10faffd5",
+      "sha256Final": "145cc0a2cb0b9f25700f4306912b3b0972b2c28549783eb016f3496136284060"
+    },
+    {
+      "archivo": "PREGUNTAS.md",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Modificado",
+      "sha256Inicial": "cf3970845ebea56b7c45cacb7206665616b331e93c5ec53069c181a436ba98c1",
+      "sha256Final": "578899c55d5685e20b231130aaf39b33ac92ad5a491011f1e5126324ff27e541"
+    },
+    {
+      "archivo": "PROGRESS.md",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Modificado",
+      "sha256Inicial": "a13395addfd9f821314df1067ba70bec4b8b25fa7375143a34cd012f318f1deb",
+      "sha256Final": "c1d6ee3fe029bf61d0be204c8a389610dd4622b5b26cd749d35a9bc3e755fec6"
+    },
+    {
+      "archivo": "public/css/components.css",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Modificado",
+      "sha256Inicial": "aed4ae7101888dc6a7de923bfdf9d460832920a52cfda30d8230e231d474f0f0",
+      "sha256Final": "ba766afe7774ead6ee2312439166ef59499812a421b6b09170adac43abd9db95"
+    },
+    {
+      "archivo": "storage/.gitkeep",
+      "grupo": "almacenamiento (sin respaldo inicial)",
+      "estado": "Sin línea base por exclusión del respaldo",
+      "sha256Inicial": null,
+      "sha256Final": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archivo": "test-results/.last-run.json",
+      "grupo": "artefacto Playwright",
+      "estado": "Sin línea base por exclusión del respaldo",
+      "sha256Inicial": null,
+      "sha256Final": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "archivo": "tests/api/auditoria-archivos-grandes.test.mjs",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "fdc720febea8843354b00b5897eaeecae24d756bb06e87c11733c0d7c8a2dc05"
+    },
+    {
+      "archivo": "tests/api/auditoria-seguridad.test.mjs",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "ff4ad8e5c9ea6187bd6718804c0f273a45571745e47f3c8905e0f026be4a23c0"
+    },
+    {
+      "archivo": "tests/e2e/auditoria-foco-fecha.spec.mjs",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "5d62b947c51040af0fcd128ea8ecec24c2254e389fc3882cc3f653c62f2cf2e1"
+    },
+    {
+      "archivo": "tests/e2e/auditoria-recorrido-completo.spec.mjs",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "b0cc696b5a248c00801d6957de2a847b386cf26ed360e53ee5c958f16213e68b"
+    },
+    {
+      "archivo": "tests/helpers/auditoria-servidor.mjs",
+      "grupo": "fuente/configuración/registro",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "a722eef164b7f3a6d06af9cadbb9189a0421a94ed9ed60cb55b9640d723ea929"
+    },
+    {
+      "archivo": "tmp/auditoria-arranque.mjs",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "f2a887f7287eae5e5c69dd46c89325808e70c3e719fd63fc752cf7701443191f"
+    },
+    {
+      "archivo": "tmp/auditoria-bd.mjs",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "1216f97a24119e5955d2430bc32013dcea7b166dcd1ca278064320d17330c348"
+    },
+    {
+      "archivo": "tmp/auditoria-capturas.py",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "36e435ef1ff2d574d032d44842c9ff28d4b68a2396ba78fb6dac400f0e0a563c"
+    },
+    {
+      "archivo": "tmp/auditoria-contraste.mjs",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "f30aa920ec70b756d6aadc8e1ca80c2f27e9a21ff641a70f600d384bdfe8e9e1"
+    },
+    {
+      "archivo": "tmp/auditoria-foco.mjs",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "01490af1650d0f43914863e69674a152ce3d57019efcdfeeaaaf6fbbf1d09a4b"
+    },
+    {
+      "archivo": "tmp/auditoria-indices.mjs",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "c5f4f00cd157df875adcb2798cdcfa5454a74fd5ddd190e9d209d93ded60e8ce"
+    },
+    {
+      "archivo": "tmp/auditoria-informe.mjs",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "5403762682e585ffeef1761b06517233063d7e3c48ffa7f976c76b3631d7563b"
+    },
+    {
+      "archivo": "tmp/auditoria-integridad.mjs",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "cba7043035fd1ff39b388cb9bccdae7eb4c9b8100d455424a6eedf3173e36789"
+    },
+    {
+      "archivo": "tmp/auditoria-manifiesto.mjs",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "3881b7200b680468d034ce153e8e24c10634397533037978d756b8138774fb7d"
+    },
+    {
+      "archivo": "tmp/auditoria-referencias.py",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "a12acaf25f14b9fc735e809ac2fad2a8b6ec2aa592683a8d12c70b339a1bd709"
+    },
+    {
+      "archivo": "tmp/auditoria-teclado.mjs",
+      "grupo": "utilidad/artefacto de auditoría",
+      "estado": "Creado",
+      "sha256Inicial": null,
+      "sha256Final": "20d36c478e80242f17b7db0ecf05711b87dcd3d90bf27fc9358e104d29c6bcda"
+    }
+  ],
+  "eliminados": []
+}

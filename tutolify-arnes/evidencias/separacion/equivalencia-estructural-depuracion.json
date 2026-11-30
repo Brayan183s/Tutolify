@@ -1,0 +1,15 @@
+{
+  "conteos": {
+    "apiHU": 67,
+    "e2eHU": 37,
+    "apiAuditoria": 3,
+    "e2eAuditoria": 2
+  },
+  "archivosTestsIdenticos": 32,
+  "archivosTestsConCambiosAutorizados": 2,
+  "asercionesOriginalesConservadas": true,
+  "casillasHUConservadas": true,
+  "archivosOriginalArnesIntactos": 377,
+  "archivosWebSinCambios": 64,
+  "seedSinCambios": true
+}

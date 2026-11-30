@@ -1,0 +1,25 @@
+--- original/tests/api/hu01-autenticacion.test.mjs
++++ arnes/tests/api/hu01-autenticacion.test.mjs
+@@ -1,3 +1,4 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { beforeEach, afterEach, test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import { setTimeout } from 'node:timers/promises';
+@@ -72,7 +73,7 @@
+   assert.equal((await client.request('/api/login', { method: 'POST', body: credentials })).status, 423);
+   await setTimeout(1200);
+   assert.equal((await client.request('/api/login', { method: 'POST', body: credentials })).status, 200);
+-  const { usernameHash } = await import('../../src/services/credentials.js');
++  const { usernameHash } = await import(appFileURL('src/services/credentials.js'));
+   const [[row]] = await context.pool.execute('SELECT intentos_fallidos, bloqueado_hasta, ultimo_acceso FROM usuarios WHERE usuario_hash = ?', [usernameHash(credentials.usuario)]);
+   assert.equal(row.intentos_fallidos, 0);
+   assert.equal(row.bloqueado_hasta, null);
+@@ -115,7 +116,7 @@
+ });
+ 
+ test('T-HU01-09 AES-GCM round-trip, HMAC normalizado, IV distintos y rechazo de manipulación', async () => {
+-  const { encryptUsername, decryptUsername, usernameHash } = await import('../../src/services/credentials.js');
++  const { encryptUsername, decryptUsername, usernameHash } = await import(appFileURL('src/services/credentials.js'));
+   const first = encryptUsername('Tutor.Uno');
+   const second = encryptUsername('tutor.dos');
+   assert.equal(decryptUsername(first), 'tutor.uno');

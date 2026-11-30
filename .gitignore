@@ -1,0 +1,17 @@
+# Configuración privada y archivos generados en ambas carpetas
+.env
+node_modules/
+storage/
+test-results/
+tmp/
+.gate/
+.npm-cache/
+*.log
+# Respaldos locales
+*respaldo*/
+*backup*/
+*antes-de-*/
+# Documentos privados de origen; los PNG y la paleta se conservan
+**/docs/CREDENCIALES_PRUEBA.md
+*.pdf
+*.PDF

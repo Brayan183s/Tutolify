@@ -1,0 +1,102 @@
+--- original-local/scripts/gate.mjs
++++ depurado/scripts/gate.mjs
+@@ -7,7 +7,7 @@
+ import { fileURLToPath } from 'node:url';
+ 
+ const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+-const APP_DIR = path.resolve(RAIZ, process.env.APP_DIR || '../tutolify-repo/Tutolify');
++const APP_DIR = path.resolve(RAIZ, process.env.APP_DIR || '../Tutolify');
+ const HUS = ['HU-00', 'HU-01', 'HU-02', 'HU-03', 'HU-04', 'HU-05', 'HU-06', 'HU-07', 'HU-08', 'HU-09', 'HU-10'];
+ const ESTADO = path.join(RAIZ, '.gate', 'estado.json');
+ const sinVentana = process.argv.includes('--sin-ventana');
+
+--- original-local/scripts/security-scan.mjs
++++ depurado/scripts/security-scan.mjs
+@@ -6,7 +6,7 @@
+ import { fileURLToPath } from 'node:url';
+ 
+ const ARNES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+-const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../tutolify-repo/Tutolify');
++const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../Tutolify');
+ const CARPETAS = ['src', 'public', 'db'];
+ const EXT = /\.(js|mjs|cjs|html)$/i;
+ const IGNORAR = /(node_modules|[\\/]fonts[\\/]|\.min\.js$)/i;
+
+--- original-local/scripts/db-reset.mjs
++++ depurado/scripts/db-reset.mjs
+@@ -7,7 +7,7 @@
+ import { fileURLToPath, pathToFileURL } from 'node:url';
+ 
+ const ARNES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+-const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../tutolify-repo/Tutolify');
++const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../Tutolify');
+ const args = process.argv.slice(2);
+ const principal = args.includes('--main');
+ 
+
+--- original-local/tests/helpers/app-path.mjs
++++ depurado/tests/helpers/app-path.mjs
+@@ -1,6 +1,6 @@
+ import path from 'node:path';
+ import { fileURLToPath, pathToFileURL } from 'node:url';
+ export const HARNESS_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+-export const APP_DIR = path.resolve(HARNESS_DIR, process.env.APP_DIR || '../tutolify-repo/Tutolify');
++export const APP_DIR = path.resolve(HARNESS_DIR, process.env.APP_DIR || '../Tutolify');
+ export const appPath = (...parts) => path.join(APP_DIR, ...parts);
+ export const appFileURL = relative => pathToFileURL(appPath(relative)).href;
+
+--- original-local/evidencias/separacion/comprobar-web-sola.mjs
++++ depurado/evidencias/separacion/comprobar-web-sola.mjs
+@@ -1,3 +1,4 @@
++import { APP_DIR } from '../../tests/helpers/app-path.mjs';
+ import fs from 'node:fs/promises';
+ import path from 'node:path';
+ import { spawn, spawnSync } from 'node:child_process';
+@@ -7,7 +8,7 @@
+ import mysql from 'mysql2/promise';
+ import dotenv from 'dotenv';
+ const workspace = path.resolve('..');
+-const app = path.join(workspace, 'tutolify-repo', 'Tutolify');
++const app = APP_DIR;
+ const evidence = path.resolve('evidencias/separacion');
+ const temp = await fs.mkdtemp(path.join(workspace, 'tmp-web-sola-'));
+ assert.equal(path.dirname(temp), workspace);
+@@ -80,8 +81,11 @@
+   const csrfResponse = await fetch(url+'/api/csrf');
+   const { token } = await csrfResponse.json();
+   const cookie = csrfResponse.headers.getSetCookie().map(x=>x.split(';')[0]).join('; ');
+-  const credentialsDocument = await fs.readFile('docs/CREDENCIALES_PRUEBA.md','utf8');
+-  const row = credentialsDocument.split('\n').find(line=>line.includes('`tutor.garcia`')).split('|').slice(1,4).map(cell=>cell.trim().replace(/^`|`$/g,''));
++  const sampleSeed = await fs.readFile(path.join(app, 'db', 'seed.mjs'), 'utf8');
++  const sample = sampleSeed.match(/\bconst tutors = (\[[\s\S]*?\n\]);/);
++  assert.ok(sample, 'El seed debe declarar las cuentas ficticias de prueba.');
++  const row = JSON.parse(sample[1]).find(entry => entry[0] === 'tutor.garcia');
++  assert.ok(row, 'La cuenta ficticia debe existir en el seed.');
+   const login = await fetch(url+'/api/login',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':token,Cookie:cookie},body:JSON.stringify({usuario:row[0],contrasena:row[1]})});
+   assert.equal(login.status,200);report.loginPruebaHTTP=200;
+   const authenticatedCookie=login.headers.getSetCookie().map(x=>x.split(';')[0]).join('; ');
+
+--- original-local/tests/helpers/api.mjs
++++ depurado/tests/helpers/api.mjs
+@@ -1,4 +1,4 @@
+-import { appFileURL } from './app-path.mjs';
++import { appFileURL, appPath } from './app-path.mjs';
+ import assert from 'node:assert/strict';
+ import { once } from 'node:events';
+ import { spawnSync } from 'node:child_process';
+@@ -29,9 +29,12 @@
+ 
+ export async function testCredentials(username = 'tutor.garcia') {
+   const { readFile } = await import('node:fs/promises');
+-  const content = await readFile('docs/CREDENCIALES_PRUEBA.md', 'utf8');
+-  const row = content.split('\n').find(line => line.includes('`' + username + '`'));
+-  const [usuario, contrasena, nombre] = row.split('|').slice(1, 4).map(cell => cell.trim().replace(/^`|`$/g, ''));
++  const content = await readFile(appPath('db/seed.mjs'), 'utf8');
++  const sample = content.match(/\bconst tutors = (\[[\s\S]*?\n\]);/);
++  assert.ok(sample, 'El seed debe declarar las cuentas ficticias de prueba.');
++  const row = JSON.parse(sample[1]).find(entry => entry[0] === username);
++  assert.ok(row, 'La cuenta ficticia solicitada debe existir en el seed.');
++  const [usuario, contrasena, nombre] = row;
+   return { usuario, contrasena, nombre };
+ }
+ 

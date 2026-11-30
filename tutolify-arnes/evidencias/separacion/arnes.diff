@@ -1,0 +1,389 @@
+--- original/scripts/gate.mjs
++++ arnes/scripts/gate.mjs
+@@ -7,6 +7,7 @@
+ import { fileURLToPath } from 'node:url';
+ 
+ const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
++const APP_DIR = path.resolve(RAIZ, process.env.APP_DIR || '../Tutolify');
+ const HUS = ['HU-00', 'HU-01', 'HU-02', 'HU-03', 'HU-04', 'HU-05', 'HU-06', 'HU-07', 'HU-08', 'HU-09', 'HU-10'];
+ const ESTADO = path.join(RAIZ, '.gate', 'estado.json');
+ const sinVentana = process.argv.includes('--sin-ventana');
+@@ -84,7 +85,7 @@
+ // helper de ejecución
+ function correr(titulo, cmd, args, env = {}) {
+   console.log(gris(`  $ ${cmd} ${args.join(' ')}`));
+-  const r = spawnSync(cmd, args, { cwd: RAIZ, stdio: 'inherit', shell: true, env: { ...process.env, NODE_ENV: 'test', ...env } });
++  const r = spawnSync(cmd, args, { cwd: RAIZ, stdio: 'inherit', shell: true, env: { ...process.env, APP_DIR, NODE_ENV: 'test', ...env } });
+   if (r.status !== 0) falla(`${titulo} falló (código ${r.status}).`);
+   ok(titulo);
+ }
+
+--- original/scripts/security-scan.mjs
++++ arnes/scripts/security-scan.mjs
+@@ -5,7 +5,8 @@
+ import path from 'node:path';
+ import { fileURLToPath } from 'node:url';
+ 
+-const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
++const ARNES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
++const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../Tutolify');
+ const CARPETAS = ['src', 'public', 'db'];
+ const EXT = /\.(js|mjs|cjs|html)$/i;
+ const IGNORAR = /(node_modules|[\\/]fonts[\\/]|\.min\.js$)/i;
+
+--- original/scripts/db-reset.mjs
++++ arnes/scripts/db-reset.mjs
+@@ -6,7 +6,8 @@
+ import path from 'node:path';
+ import { fileURLToPath, pathToFileURL } from 'node:url';
+ 
+-const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
++const ARNES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
++const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../Tutolify');
+ const args = process.argv.slice(2);
+ const principal = args.includes('--main');
+ 
+
+--- original/playwright.config.mjs
++++ arnes/playwright.config.mjs
+@@ -1,4 +1,5 @@
+ import { defineConfig, devices } from '@playwright/test';
++import { APP_DIR } from './tests/helpers/app-path.mjs';
+ 
+ const headed = process.argv.includes('--headed');
+ 
+@@ -25,6 +26,7 @@
+   },
+   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
+   webServer: {
++    cwd: APP_DIR,
+     command: 'node src/server.js',
+     url: 'http://127.0.0.1:3001/login',
+     reuseExistingServer: false,
+
+--- original/AGENTS.md
++++ arnes/AGENTS.md
+@@ -74,3 +74,9 @@
+ - No ejecutar `npm run db:reset:main` sin que el usuario lo pida en el chat.
+ - No subir, imprimir ni registrar contraseñas o claves.
+ - No marcar casillas de autoevaluación sin haber verificado de verdad.
++
++## 8. Separación autorizada (2026-11-30)
++
++Este directorio contiene el arnés; la web vive en ../Tutolify. APP_DIR permite otra ubicación, absoluta o relativa a la raíz del arnés. Cada carpeta usa npm install propio. tests/helpers/app-path.mjs resuelve imports y lecturas de la web. Playwright inicia el servidor con cwd en la web; db-reset usa su .env, esquema y seed; security-scan inspecciona su código y .gitignore.
++
++El usuario autoriza exclusivamente adaptar rutas en scripts/gate.mjs, scripts/security-scan.mjs, scripts/db-reset.mjs, playwright.config.mjs e imports/lecturas de la web en tests/helpers, tests/api y tests/e2e. Esta autorización prevalece sobre la prohibición de edición anterior únicamente para rutas. No quitar ni relajar comprobaciones. Guardar SHA-256 antes/después y diff por archivo en evidencias/separacion/. Exigir 67 API y 37 e2e en el gate más 3 API y 2 e2e de auditoría; inventario exacto de los mismos 24 endpoints. No editar .gate/estado.json. Nunca modificar el proyecto original ni la BD principal. El .env privado vive en la web y se ignora en Git.
+
+--- original/PREGUNTAS.md
++++ arnes/PREGUNTAS.md
+@@ -9,7 +9,11 @@
+ 
+ 
+ 
++
++
+ ## Respondidas
++
++- [x] HU-10 · Separación: tests/helpers/api-inventory.mjs:19 y :23 leen src/app.js y src/routes mediante fs.readFile relativo al arnés. La autorización actual solo permite modificar rutas de importación en tests. ¿Autorizas adaptar también esas rutas de lectura a APP_DIR, y las demás rutas de acceso a archivos de la web que lo requieran en tests/helpers, conservando todas las comprobaciones y documentando SHA-256 y diff? · Opciones: ampliar únicamente esta autorización de rutas, o mantener la separación detenida · Recomendación: autorizar esas adaptaciones de rutas sin cambiar ninguna aserción. → Respuesta del usuario (2026-11-30): autorizado adaptar APP_DIR en imports y lecturas de archivos de la web en tests/helpers, tests/api y tests/e2e; conservar todas las aserciones, SHA-256 y diff por archivo, inventario exacto de 24 endpoints y mismos conteos finales.
+ 
+ - [x] HU-10 · Auditoría final: actualización automática de `.gate/estado.json` al aprobar el gate. → Respuesta del usuario (2026-11-30): permite exclusivamente la actualización automática mediante el gate; prohíbe editar, restaurar o manipular el estado a mano. Ordena guardar copia en el respaldo antes del gate y comprobar al terminar que las 11 HU sigan APROBADAS y solo cambien las fechas de las HU cuyo gate se haya ejecutado. Cualquier otra diferencia se reportará como incidente. Regla 1.3 de docs/08 y Decisiones tomadas de PROGRESS.md actualizadas.
+ 
+
+--- original/PROGRESS.md
++++ arnes/PROGRESS.md
+@@ -35,6 +35,7 @@
+ ## Decisiones tomadas (dudas menores resueltas sin preguntar)
+ | Fecha | HU | Decisión | Motivo |
+ |---|---|---|---|
++| 2026-11-30 | Separación | Autorización ampliada expresa del usuario: solo rutas de imports y lecturas de la web a APP_DIR en tests/helpers, tests/api y tests/e2e. | Conservar todas las aserciones, mismos 24 endpoints y conteos; SHA y diffs en evidencias/separacion. |
+ | 2026-11-30 | Auditoría final / HU-10 | El usuario autoriza exclusivamente la actualización automática de `.gate/estado.json` por el gate original, sin edición, restauración ni manipulación manual. Copia previa en el respaldo y comparación final: las 11 HU APROBADAS; solo fechas de HU cuyo gate se ejecute pueden cambiar. Cualquier otra diferencia será incidente. | Aclaración expresa del usuario; regla 1.3 de docs/08 actualizada y pregunta movida a Respondidas. |
+ | 2026-11-29 | HU-00 | Inicialización principal solo sobre base sin tablas con db:init:main; no se ejecutó db:reset:main. | Poblar datos solicitados sin reiniciar datos existentes ni infringir la restricción del arnés. |
+ | 2026-11-29 | HU-00 | Botón deshabilitado con texto carbón sobre gris. | Texto suave/gris tiene contraste 4.43:1; carbón/gris alcanza 9.36:1, según ajuste previsto en docs/03. |
+@@ -85,3 +86,13 @@
+ - HU-01: revisión independiente con Chrome visible completó todos los enlaces y controles. SQL en verificacion-sql.json confirma sesión 1→0 al entrar/salir, cookie anterior HTTP 401, auditoría persistida y cero errores de navegador. Captura adicional del menú a 390 px revisada.
+ - HU-01: migración `db/migraciones/001_precision_bloqueo.sql` aplicada a la base principal sin reinicio ni eliminación de filas. SQL independiente confirmó DATETIME_PRECISION=3 en bloqueado_hasta y ultimo_acceso; el esquema de pruebas usa la misma precisión.
+ - Nombre real del plugin como dato informativo no confirmado; el usuario autoriza continuar sin consultarlo en MySQL.
++
++## Separación de app y arnés — 2026-11-30
++- Reanudada con autorización ampliada de rutas; pregunta movida a Respondidas y decisión documentada.
++- Web en C:\Proyectos\tutolify-workspace\tutolify-repo\Tutolify; arnés en C:\Proyectos\tutolify-workspace\tutolify-arnes. Dependencias y locks separados, versiones originales conservadas. .env local copiado por autorización expresa y verificado como ignorado por Git.
++- Gate HU-10 APROBADO: 67/67 API y 37/37 e2e (34 regresión, 3 HU-10 visibles). Auditoría adicional 3/3 API y 2/2 e2e visibles; total 70 API y 39 e2e, sin fallos ni omisiones. Inventario exacto 24/24 endpoints. Los 33 archivos tests originales solo cambiaron rutas documentadas por SHA-256 y diff.
++- Controles negativos en copias temporales: gate rechaza falta de prueba; escáner detecta SELECT * y SQL interpolado. Temporales eliminados.
++- Web sola: npm install, .env desde plantilla, claves nuevas y conservación al repetir keys, db:init rechaza base con tablas sin cambios, inicialización vacía solo en tutolify_test con 3 tutores/24 alumnos, npm run dev, /login 200, login 200, /inicio 200. Primer intento del comprobador nuevo falló antes de MySQL por serializar vacíos como comillas vacías; corregido solo el fixture. Segundo intento completo correcto; proceso detenido y temporal eliminado. tutolify_test repoblada al terminar con las claves locales del arnés.
++- Seguridad: 65 candidatos sin secretos ni datos locales. .env, node_modules, storage y test-results ignorados y ausentes de Git. Original intacto (889 archivos comparados con respaldo). Ningún acceso a tutolify principal. .gate conserva las 11 HU APROBADAS y solo cambió automáticamente la fecha HU-10.
++- Commit único f68379dcd25dd3f7863b37c77a4d2905b1242d0b (Tutolify: aplicación web HU-01 a HU-10); solo 65 archivos bajo Tutolify/. README raíz sin cambios. Push completado y confirmado con git log -1 y git ls-remote origin main: f68379dcd25dd3f7863b37c77a4d2905b1242d0b. Exactamente un commit nuevo; árbol de trabajo limpio; cero cambios fuera de Tutolify/. Sin despliegue ni cambios a ajustes del repositorio. Caché temporal de instalación eliminada; original intacto.
++- Reporte: evidencias/separacion/REPORTE.md; lista exacta de archivos subidos en archivos-subidos.txt.
+
+--- original/docs/06-pruebas-y-gate.md
++++ arnes/docs/06-pruebas-y-gate.md
+@@ -14,10 +14,8 @@
+ 
+ ## Comandos
+ ```
+-npm run keys                 # genera claves en .env (solo las vacías)
+-npm run db:reset:test        # recrea tutolify_test (esquema + seed)
+-npm run db:reset:main        # recrea tutolify (principal) — SOLO si el usuario lo pide
+-npm run dev                  # app en http://localhost:3000 con BD principal
++npm install                  # instalar dependencias del arnés y también en la web
++npm run db:reset:test        # solo tutolify_test, con esquema/seed/.env de APP_DIR
+ npm run test:api             # todas las pruebas API
+ npm run test:e2e             # e2e sin ventana
+ npm run test:e2e:headed      # e2e con Chrome visible y lento
+@@ -45,3 +43,13 @@
+ 
+ ## Si el gate falla
+ Lee el mensaje, reproduce, corrige **el código** (no la prueba, salvo que el requisito haya cambiado). Si lo intentaste 3 veces sin entender la causa, escribe la duda en `PREGUNTAS.md` con lo que ya probaste y detente.
++
++## Diseño separado (2026-11-30)
++
++APP_DIR se resuelve respecto al arnés y por defecto vale ../Tutolify. En PowerShell: `$env:APP_DIR = '../Tutolify'`. tests/helpers/app-path.mjs resuelve imports y lecturas de la web sin cambiar aserciones. scripts/, docs/, evidencias/ y .gate siguen perteneciendo al arnés.
++
++Playwright mantiene todas sus opciones y arranca el servidor con cwd en la web. db-reset usa el .env, schema.sql y seed.mjs de la web y conserva las defensas de _test. security-scan conserva todas sus reglas y escanea src/, public/, db/ y .gitignore de APP_DIR. El gate conserva sus ocho etapas. Auditoría se ejecuta además explícitamente porque sus archivos no llevan prefijo huNN-.
++
++Iniciar la web desde su carpeta con npm run dev. keys y db:init pertenecen solo a la web; db:init rechaza cualquier base que ya tenga tablas. No ejecutarlo sobre la principal existente. La plantilla usa tutolify_app limitado a tutolify; el arnés usa el .env local autorizado con acceso a tutolify_test.
++
++Solo se autorizan cambios de rutas; SHA y diff por archivo en evidencias/separacion. Equivalencia: 67 API + 37 e2e, más 3 API + 2 e2e de auditoría; los mismos 24 endpoints.
+
+--- original/tests/api/auditoria-archivos-grandes.test.mjs
++++ arnes/tests/api/auditoria-archivos-grandes.test.mjs
+@@ -1,3 +1,4 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import fs from 'node:fs/promises';
+@@ -10,7 +11,7 @@
+ import mysql from 'mysql2/promise';
+ import { resetTestDatabase,httpClient } from '../helpers/api.mjs';
+ import { snapshotFiles,cleanupCreatedFiles,testUploadDirectory } from '../helpers/uploads.mjs';
+-import { loadConfig } from '../../src/config.js';
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ 
+ const MiB=1024*1024;
+ async function sha256(file){const hash=createHash('sha256');for await(const chunk of createReadStream(file))hash.update(chunk);return hash.digest('hex');}
+
+--- original/tests/api/hu00-fundaciones.test.mjs
++++ arnes/tests/api/hu00-fundaciones.test.mjs
+@@ -1,3 +1,4 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { before, after, test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import bcrypt from 'bcryptjs';
+@@ -43,7 +44,7 @@
+ });
+ 
+ test('T-HU00-03 usuarios cifrados con IV distinto, HMAC de 64 hex y bcrypt coste 12', async () => {
+-  const { decryptUsername, usernameHash } = await import('../../src/services/credentials.js');
++  const { decryptUsername, usernameHash } = await import(appFileURL('src/services/credentials.js'));
+   const [rows] = await context.pool.execute('SELECT usuario_cifrado, usuario_hash, password_hash FROM usuarios ORDER BY id');
+   assert.equal(rows.length, 3);
+   for (const row of rows) {
+@@ -87,7 +88,7 @@
+ });
+ 
+ test('Configuración segura: claves ausentes, iguales o cortas y base de pruebas errónea se rechazan', async () => {
+-  const { loadConfig } = await import('../../src/config.js');
++  const { loadConfig } = await import(appFileURL('src/config.js'));
+   for (const key of ['ENCRYPTION_KEY', 'HMAC_KEY', 'SESSION_SECRET']) {
+     assert.throws(() => loadConfig({ ...process.env, [key]: '' }));
+     assert.throws(() => loadConfig({ ...process.env, [key]: 'corta' }));
+
+--- original/tests/api/hu01-autenticacion.test.mjs
++++ arnes/tests/api/hu01-autenticacion.test.mjs
+@@ -1,3 +1,4 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { beforeEach, afterEach, test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import { setTimeout } from 'node:timers/promises';
+@@ -72,7 +73,7 @@
+   assert.equal((await client.request('/api/login', { method: 'POST', body: credentials })).status, 423);
+   await setTimeout(1200);
+   assert.equal((await client.request('/api/login', { method: 'POST', body: credentials })).status, 200);
+-  const { usernameHash } = await import('../../src/services/credentials.js');
++  const { usernameHash } = await import(appFileURL('src/services/credentials.js'));
+   const [[row]] = await context.pool.execute('SELECT intentos_fallidos, bloqueado_hasta, ultimo_acceso FROM usuarios WHERE usuario_hash = ?', [usernameHash(credentials.usuario)]);
+   assert.equal(row.intentos_fallidos, 0);
+   assert.equal(row.bloqueado_hasta, null);
+@@ -115,7 +116,7 @@
+ });
+ 
+ test('T-HU01-09 AES-GCM round-trip, HMAC normalizado, IV distintos y rechazo de manipulación', async () => {
+-  const { encryptUsername, decryptUsername, usernameHash } = await import('../../src/services/credentials.js');
++  const { encryptUsername, decryptUsername, usernameHash } = await import(appFileURL('src/services/credentials.js'));
+   const first = encryptUsername('Tutor.Uno');
+   const second = encryptUsername('tutor.dos');
+   assert.equal(decryptUsername(first), 'tutor.uno');
+
+--- original/tests/api/hu08-canalizaciones.test.mjs
++++ arnes/tests/api/hu08-canalizaciones.test.mjs
+@@ -1,8 +1,9 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { beforeEach,afterEach,test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import { resetTestDatabase,startApp,httpClient } from '../helpers/api.mjs';
+ import { wordXml,xmlText } from '../helpers/word.mjs';
+-import { hoyMexico } from '../../public/js/atencion-validacion.js';
++const { hoyMexico } = await import(appFileURL('public/js/atencion-validacion.js'));
+ let ctx,client;
+ const motive=`Atención psicológica & apoyo <script>window.__motivo=1</script> "comillas" D'Angelo\nSegunda línea ñ`;
+ const valid=()=>({alumno_id:1,area_apoyo_id:1,motivo:motive});
+
+--- original/tests/api/hu10-seguridad.test.mjs
++++ arnes/tests/api/hu10-seguridad.test.mjs
+@@ -1,3 +1,4 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { beforeEach,afterEach,test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import fs from 'node:fs/promises';
+@@ -6,8 +7,8 @@
+ import { resetTestDatabase,startApp,httpClient,testCredentials } from '../helpers/api.mjs';
+ import { form,snapshotFiles,cleanupCreatedFiles } from '../helpers/uploads.mjs';
+ import { apiInventory,declaredApiRoutes,preparedResources,alumnoBody,tutoriaBody,canalizacionBody } from '../helpers/api-inventory.mjs';
+-import { decryptUsername,usernameHash } from '../../src/services/credentials.js';
+-import { loadConfig } from '../../src/config.js';
++const { decryptUsername,usernameHash } = await import(appFileURL('src/services/credentials.js'));
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ let ctx,client,files;
+ beforeEach(async()=>{ctx=undefined;resetTestDatabase();ctx=await startApp({LOGIN_RATE_SECONDS_TEST:'900'});files=await snapshotFiles();client=httpClient(ctx.baseURL);await client.login();await client.refreshCsrf();});
+ afterEach(async()=>{if(ctx){await ctx.close();await cleanupCreatedFiles(files);}});
+
+--- original/tests/e2e/auditoria-recorrido-completo.spec.mjs
++++ arnes/tests/e2e/auditoria-recorrido-completo.spec.mjs
+@@ -1,3 +1,4 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { test, expect } from '@playwright/test';
+ import fs from 'node:fs/promises';
+ import { createHash } from 'node:crypto';
+@@ -6,8 +7,8 @@
+ import { withTestDatabase } from '../helpers/browser.mjs';
+ import { pdf, snapshotFiles, cleanupCreatedFiles } from '../helpers/uploads.mjs';
+ import { wordXml, xmlText } from '../helpers/word.mjs';
+-import { hoyMexico } from '../../public/js/atencion-validacion.js';
+-import { loadConfig } from '../../src/config.js';
++const { hoyMexico } = await import(appFileURL('public/js/atencion-validacion.js'));
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ 
+ const output = 'evidencias/auditoria';
+ const hash = bytes => createHash('sha256').update(bytes).digest('hex');
+
+--- original/tests/e2e/hu08-canalizaciones.spec.mjs
++++ arnes/tests/e2e/hu08-canalizaciones.spec.mjs
+@@ -1,9 +1,10 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { test,expect } from '@playwright/test';
+ import fs from 'node:fs/promises';
+ import { resetTestDatabase } from '../helpers/api.mjs';
+ import { loginAs,observePage,withTestDatabase } from '../helpers/browser.mjs';
+ import { wordXml,xmlText } from '../helpers/word.mjs';
+-import { hoyMexico } from '../../public/js/atencion-validacion.js';
++const { hoyMexico } = await import(appFileURL('public/js/atencion-validacion.js'));
+ const motivo=`Apoyo & orientación <script>window.__canal=1</script><img src=x onerror="window.__canal=2"> D'Angelo "texto"\nSegunda línea ñ`;
+ test.beforeEach(()=>resetTestDatabase());
+ test('T-HU08-02 errores desaparecen al corregir campos y Cancelar no guarda',async({page})=>{
+
+--- original/tests/e2e/hu10-seguridad.spec.mjs
++++ arnes/tests/e2e/hu10-seguridad.spec.mjs
+@@ -1,10 +1,11 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { test,expect } from '@playwright/test';
+ import fs from 'node:fs/promises';
+ import { resetTestDatabase,httpClient } from '../helpers/api.mjs';
+ import { loginAs,observePage,withTestDatabase } from '../helpers/browser.mjs';
+ import { preparedResources,tutoriaBody,canalizacionBody } from '../helpers/api-inventory.mjs';
+ import { snapshotFiles,cleanupCreatedFiles } from '../helpers/uploads.mjs';
+-import { loadConfig } from '../../src/config.js';
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ let files;
+ test.beforeEach(async()=>{resetTestDatabase();files=await snapshotFiles();});
+ test.afterEach(async()=>cleanupCreatedFiles(files));
+
+--- original/tests/helpers/api-inventory.mjs
++++ arnes/tests/helpers/api-inventory.mjs
+@@ -1,3 +1,4 @@
++import { appPath } from './app-path.mjs';
+ import fs from 'node:fs/promises';
+ import { form } from './uploads.mjs';
+ export const alumnoBody={nombre_completo:'Ana Sofía Martínez López',correo:'ana@itszn.edu.mx',telefono:'4981234567',carrera_id:1,semestre:1,grupo:'A'};
+@@ -16,11 +17,11 @@
+  ].map(([method,path,status,scope='session',url=path,options={}])=>({method,path:'/api'+path,url:'/api'+url,status,scope,options}));
+ }
+ export async function declaredApiRoutes(){
+- const app=await fs.readFile('src/app.js','utf8');const routes=[];
++ const app=await fs.readFile(appPath('src/app.js'),'utf8');const routes=[];
+  for(const [,name] of app.matchAll(/app\.use\('\/api',\s*(\w+)\(/g)){
+   if(name==='rateLimit')continue;
+   const imports=[...app.matchAll(/import \{([^}]+)\} from '([^']+)'/g)];const entry=imports.find(m=>m[1].split(',').some(s=>s.trim()===name));
+-  const source=await fs.readFile('src/'+entry[2].replace(/^\.\//,''),'utf8');const start=source.indexOf('export function '+name+'(');const end=source.indexOf('\nexport function ',start+1);const section=source.slice(start,end<0?undefined:end);
++  const source=await fs.readFile(appPath('src',entry[2].replace(/^\.\//,'')),'utf8');const start=source.indexOf('export function '+name+'(');const end=source.indexOf('\nexport function ',start+1);const section=source.slice(start,end<0?undefined:end);
+   for(const [,method,path] of section.matchAll(/router\.(get|post|put|delete)\('([^']+)'/g))routes.push(method.toUpperCase()+' /api'+path);
+  }
+  return routes.sort();
+
+--- original/tests/helpers/api.mjs
++++ arnes/tests/helpers/api.mjs
+@@ -1,3 +1,4 @@
++import { appFileURL } from './app-path.mjs';
+ import assert from 'node:assert/strict';
+ import { once } from 'node:events';
+ import { spawnSync } from 'node:child_process';
+@@ -12,8 +13,8 @@
+ }
+ 
+ export async function startApp(envOverrides = {}) {
+-  const { createApp } = await import('../../src/app.js');
+-  const { loadConfig } = await import('../../src/config.js');
++  const { createApp } = await import(appFileURL('src/app.js'));
++  const { loadConfig } = await import(appFileURL('src/config.js'));
+   const app = await createApp({ config: loadConfig({ ...process.env, ...envOverrides }) });
+   const server = app.listen(0, '127.0.0.1');
+   await once(server, 'listening');
+
+--- original/tests/helpers/app-path.mjs
++++ arnes/tests/helpers/app-path.mjs
+@@ -0,0 +1,6 @@
++import path from 'node:path';
++import { fileURLToPath, pathToFileURL } from 'node:url';
++export const HARNESS_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
++export const APP_DIR = path.resolve(HARNESS_DIR, process.env.APP_DIR || '../Tutolify');
++export const appPath = (...parts) => path.join(APP_DIR, ...parts);
++export const appFileURL = relative => pathToFileURL(appPath(relative)).href;
+
+--- original/tests/helpers/auditoria-servidor.mjs
++++ arnes/tests/helpers/auditoria-servidor.mjs
+@@ -1,6 +1,7 @@
++import { appFileURL } from './app-path.mjs';
+ // Proceso aislado para medir la memoria del servidor sin mezclarla con el cliente.
+-import { createApp } from '../../src/app.js';
+-import { loadConfig } from '../../src/config.js';
++const { createApp } = await import(appFileURL('src/app.js'));
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ import assert from 'node:assert/strict';
+ const config = loadConfig();
+ assert.equal(config.test,true);assert.equal(config.db.database,'tutolify_test');
+
+--- original/tests/helpers/browser.mjs
++++ arnes/tests/helpers/browser.mjs
+@@ -1,8 +1,9 @@
++import { appFileURL } from './app-path.mjs';
+ import assert from 'node:assert/strict';
+ import mysql from 'mysql2/promise';
+ import { expect } from '@playwright/test';
+ import { testCredentials } from './api.mjs';
+-import { loadConfig } from '../../src/config.js';
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ 
+ export async function withTestDatabase(action) {
+   const config = loadConfig();
+
+--- original/tests/helpers/uploads.mjs
++++ arnes/tests/helpers/uploads.mjs
+@@ -1,8 +1,9 @@
++import { appFileURL } from './app-path.mjs';
+ import fs from 'node:fs/promises';
+ import path from 'node:path';
+ import assert from 'node:assert/strict';
+ import JSZip from 'jszip';
+-import { ROOT } from '../../src/config.js';
++const { ROOT } = await import(appFileURL('src/config.js'));
+ 
+ export const testUploadDirectory = path.join(ROOT, 'storage', 'test-fichas');
+ export const uuidFile = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}\.(pdf|docx?|png|jpe?g)$/;

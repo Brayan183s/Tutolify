@@ -1,0 +1,142 @@
+[
+  {
+    "ruta": "GET /api/csrf",
+    "publica": true
+  },
+  {
+    "ruta": "POST /api/login",
+    "publica": true
+  },
+  {
+    "ruta": "GET /api/yo",
+    "anonimo": 401,
+    "tutor_b": 200,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "GET /api/alumnos",
+    "anonimo": 401,
+    "tutor_b": 200,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "GET /api/inicio/resumen",
+    "anonimo": 401,
+    "tutor_b": 200,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "GET /api/expedientes",
+    "anonimo": 401,
+    "tutor_b": 200,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "GET /api/tutorias",
+    "anonimo": 401,
+    "tutor_b": 200,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "GET /api/canalizaciones",
+    "anonimo": 401,
+    "tutor_b": 200,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "GET /api/alumnos/:id",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "PUT /api/alumnos/:id",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "GET /api/alumnos/:id/tutorias",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "GET /api/alumnos/:id/expediente",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "POST /api/fichas",
+    "anonimo": 401,
+    "tutor_b": 400,
+    "tutor_a": 400
+  },
+  {
+    "ruta": "POST /api/alumnos/:id/ficha",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 201
+  },
+  {
+    "ruta": "GET /api/fichas/:id/descargar",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "POST /api/tutorias",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 201
+  },
+  {
+    "ruta": "PUT /api/tutorias/:id",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "POST /api/canalizaciones",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 201
+  },
+  {
+    "ruta": "GET /api/canalizaciones/:id",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "PUT /api/canalizaciones/:id",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "GET /api/canalizaciones/:id/formato.docx",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 200
+  },
+  {
+    "ruta": "DELETE /api/tutorias/:id",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 204
+  },
+  {
+    "ruta": "DELETE /api/canalizaciones/:id",
+    "anonimo": 401,
+    "tutor_b": 404,
+    "tutor_a": 204
+  },
+  {
+    "ruta": "POST /api/logout",
+    "anonimo": 401,
+    "tutor_b": 204,
+    "tutor_a": 204
+  }
+]

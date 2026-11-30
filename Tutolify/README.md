@@ -57,10 +57,6 @@ Las pruebas, evidencias y documentación del arnés están en una carpeta indepe
 
 Todas las cuentas del seed y las personas y datos de alumnos son ficticios. Son datos de demostración aceptados; **estas cuentas nunca deben usarse en internet**. Se usa bcrypt para contraseñas y AES-GCM/HMAC para usuarios.
 
-| Usuario ficticio | Contraseña ficticia | Tutor ficticio |
-|---|---|---|
-| `tutor.garcia` | `Tutolify-Garcia1` | Prof. María Elena García Ruiz |
-| `tutor.lopez` | `Tutolify-Lopez2` | Prof. Jorge Alberto López Díaz |
-| `tutor.ramos` | `Tutolify-Ramos3` | Prof. Laura Patricia Ramos Soto |
+Las cuentas de prueba ficticias se crean con db/seed.mjs; nunca las uses en un entorno accesible desde internet.
 
 La app está pensada para **127.0.0.1**. Antes de publicarla están pendientes HTTPS, cuentas reales y preparación del entorno de producción. Subir el código a Git no despliega la aplicación.

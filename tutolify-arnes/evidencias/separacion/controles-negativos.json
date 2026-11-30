@@ -1,0 +1,20 @@
+{
+  "gateSinPrueba": {
+    "exit": 1,
+    "detectado": true
+  },
+  "escaneo": {
+    "select-asterisco": {
+      "exit": 1,
+      "regla": "SELECT-ASTERISCO",
+      "detectado": true
+    },
+    "sql-interpolado": {
+      "exit": 1,
+      "regla": "SQL-INTERPOLADO",
+      "detectado": true
+    }
+  },
+  "soloCopiasTemporales": true,
+  "temporalesEliminados": true
+}

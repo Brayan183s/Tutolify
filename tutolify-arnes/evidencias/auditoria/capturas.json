@@ -1,0 +1,440 @@
+[
+  {
+    "archivo": "alumnos-390.png",
+    "ancho": 390,
+    "alto": 3138,
+    "sha256": "bda3a9335dd595a6e8d46ffb029daae1f24198eec2762fc95868a5b3ae2d163f"
+  },
+  {
+    "archivo": "alumnos-vacio-390.png",
+    "ancho": 390,
+    "alto": 900,
+    "sha256": "240e5d9726efca8546c7b3fed3350fa87e4023d3d741a44f1abd9146cd6a5a94"
+  },
+  {
+    "archivo": "canalizaciones-390.png",
+    "ancho": 390,
+    "alto": 1982,
+    "sha256": "6c17ef8d5ac229994975cf55eed9bc9183e8093a822fe258cfa608c5cfc20a19"
+  },
+  {
+    "archivo": "dialogo-canalizacion-390.png",
+    "ancho": 390,
+    "alto": 1982,
+    "sha256": "f8715dfad099db5e3cf706f3cd6f321883adb6487c7342451f1aad32b74e2815"
+  },
+  {
+    "archivo": "dialogo-tutoria-390.png",
+    "ancho": 390,
+    "alto": 2343,
+    "sha256": "4403167cf9ccf2bb1093852e44fb81010d3bd07330209f75281e4f68ed6864c0"
+  },
+  {
+    "archivo": "editar-alumno-390.png",
+    "ancho": 390,
+    "alto": 1387,
+    "sha256": "9faffaaf67695a7cd6201a24e669df2ba99421f2c0a8b8f7549df2773801ebb4"
+  },
+  {
+    "archivo": "editar-canalizacion-390.png",
+    "ancho": 390,
+    "alto": 1018,
+    "sha256": "4df176b608d6a278adab511459d33f4beec75df69a928a276691fbb5a96e9780"
+  },
+  {
+    "archivo": "editar-error-390.png",
+    "ancho": 390,
+    "alto": 1417,
+    "sha256": "b4e78c43594538a19d13dba8bcf000e078c6602edfdfd8d434d39a9330a38d73"
+  },
+  {
+    "archivo": "editar-tutoria-390.png",
+    "ancho": 390,
+    "alto": 1018,
+    "sha256": "e6f3fd54c3bf4263fc092860075e75a1747ac7ae759a92432add716000ec5422"
+  },
+  {
+    "archivo": "expediente-con-registros-390.png",
+    "ancho": 390,
+    "alto": 2318,
+    "sha256": "fe30b1124a2cd8ff8a172ddf612ed372fffdb676952f9eefcb25bdbf62fbe8ad"
+  },
+  {
+    "archivo": "expediente-vacio-390.png",
+    "ancho": 390,
+    "alto": 2047,
+    "sha256": "5e32de3a252bb554fa0a38b6e34f9eaf0138b8460d16bdf05718a033bf6218a5"
+  },
+  {
+    "archivo": "expedientes-390.png",
+    "ancho": 390,
+    "alto": 2492,
+    "sha256": "d9c59da16a94cfdc8aa554cd42e24363abaf0786d585758b6bba1c03bf3f0be5"
+  },
+  {
+    "archivo": "ficha-390.png",
+    "ancho": 390,
+    "alto": 1008,
+    "sha256": "f2b0948adfc4453617065a728b4d86f440592c5ece8e0bae9bbca8e17330b794"
+  },
+  {
+    "archivo": "formato-390.png",
+    "ancho": 390,
+    "alto": 1252,
+    "sha256": "dce439609858bfe06d1b175894ed450c1dafdce621eacc677075b3d3833ffbb1"
+  },
+  {
+    "archivo": "historial-390.png",
+    "ancho": 390,
+    "alto": 939,
+    "sha256": "ed8b09ac52aab5775052f4498f2573049f0786e45cf127cc33abcb94ffee79f7"
+  },
+  {
+    "archivo": "historial-vacio-390.png",
+    "ancho": 390,
+    "alto": 926,
+    "sha256": "323fd74ea0883c5b1565655aec4d56a6cd7522c1890ca0f2887b6f96abb540b6"
+  },
+  {
+    "archivo": "inicio-390.png",
+    "ancho": 390,
+    "alto": 1108,
+    "sha256": "c8b5ef58c73afda3351648aa212b55b79443bae2a1e9967e3a5c0d3c9decefbd"
+  },
+  {
+    "archivo": "login-390.png",
+    "ancho": 390,
+    "alto": 900,
+    "sha256": "35d4408108163029e13c373d95c938e7b45c4591f7f8b092cdce7104c108bfe3"
+  },
+  {
+    "archivo": "login-bloqueado-390.png",
+    "ancho": 390,
+    "alto": 900,
+    "sha256": "24cc2298354181ec3822ea428971e4f44ea46f94c5a5913aa0ad9a98fcc8c473"
+  },
+  {
+    "archivo": "login-error-390.png",
+    "ancho": 390,
+    "alto": 900,
+    "sha256": "9281b50c1b7a3c26e06ae21a4846f5881fdb532516fb678aa71ba2998cd9f825"
+  },
+  {
+    "archivo": "menu-movil-390.png",
+    "ancho": 390,
+    "alto": 1108,
+    "sha256": "30c8fcea858b35889a5fab9a66291bdf6c67fbe44a8eb32aee2aff503b0133ee"
+  },
+  {
+    "archivo": "no-encontrado-390.png",
+    "ancho": 390,
+    "alto": 900,
+    "sha256": "c92cc3ff7a823f2d8d5ee787464e92af44fb3bbfd0227cd86bdd90b384c68d5f"
+  },
+  {
+    "archivo": "nueva-canalizacion-390.png",
+    "ancho": 390,
+    "alto": 916,
+    "sha256": "28ca13cfa426bb6129cbebead17a9771af02236c9fe6588fe63cf800f7d404b5"
+  },
+  {
+    "archivo": "registrar-tutoria-390.png",
+    "ancho": 390,
+    "alto": 1018,
+    "sha256": "2f3b7b6de64c1787cf6f8f9ec60a2b189b72670eaeadc6e87f115241e2a6e999"
+  },
+  {
+    "archivo": "tutorias-general-390.png",
+    "ancho": 390,
+    "alto": 2454,
+    "sha256": "9dd5fb017608ef500cf0bca7842f677f5dea1bb4e7c1714fcf5fd5aa164a462f"
+  },
+  {
+    "archivo": "alumnos-768.png",
+    "ancho": 768,
+    "alto": 1352,
+    "sha256": "7a50fa8451059887f8e967b05ee3e318a32874c4223b6b4f1ee80b3f08c1ea31"
+  },
+  {
+    "archivo": "alumnos-vacio-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "2c1ca5589399710c084a9cc5e806c5a99d8960f0cb3d5936979a8907d95030f3"
+  },
+  {
+    "archivo": "canalizaciones-768.png",
+    "ancho": 768,
+    "alto": 1597,
+    "sha256": "89fb36737ad6aaa39a5c229ab67a690471b3f0d55b1e08ffb383b4ba958f82fb"
+  },
+  {
+    "archivo": "dialogo-canalizacion-768.png",
+    "ancho": 768,
+    "alto": 1597,
+    "sha256": "58f7fae1767fd264e256fff002008bf025c88f13f4580e86c444c878c8ce06cd"
+  },
+  {
+    "archivo": "dialogo-tutoria-768.png",
+    "ancho": 768,
+    "alto": 1889,
+    "sha256": "e21afeb44445980fd3258281e6899b76cfa6b50fadeebbaa492709fb4e905468"
+  },
+  {
+    "archivo": "editar-alumno-768.png",
+    "ancho": 768,
+    "alto": 1182,
+    "sha256": "24fd515e6e7ab588049e897895ffbd4411bd18b014fa88083cd413610246e080"
+  },
+  {
+    "archivo": "editar-canalizacion-768.png",
+    "ancho": 768,
+    "alto": 948,
+    "sha256": "1f6453b4288ba05db28e2d1fb3004e446ed853be4e482fd9fa386b38bed8d4b6"
+  },
+  {
+    "archivo": "editar-error-768.png",
+    "ancho": 768,
+    "alto": 1213,
+    "sha256": "4515473ca8829a13ff3df336559b3909758b3b4ac4bcfd054222251807bca4b8"
+  },
+  {
+    "archivo": "editar-tutoria-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "a9c883d70d72847f9626ac5ef6eaca8f6c5001c5b769739ac11f1265848b25c5"
+  },
+  {
+    "archivo": "expediente-con-registros-768.png",
+    "ancho": 768,
+    "alto": 1889,
+    "sha256": "ecdc3cb6f98dfe449a0ed433943b512c63e6b91409b30978a54bcb0089ede77b"
+  },
+  {
+    "archivo": "expediente-vacio-768.png",
+    "ancho": 768,
+    "alto": 1676,
+    "sha256": "40903cb0b4cab745bcca0462b8831cfb7d284baad4031ffb9dbe442e73859eff"
+  },
+  {
+    "archivo": "expedientes-768.png",
+    "ancho": 768,
+    "alto": 1412,
+    "sha256": "76cba7d6dab8c40e5fa5cdb929173a65b1358061778b601459bdf58c91f173e0"
+  },
+  {
+    "archivo": "ficha-768.png",
+    "ancho": 768,
+    "alto": 902,
+    "sha256": "21658f2f82583d5a0e38668413dce3a19b6d819a56b2ccbd214fc91f928d973e"
+  },
+  {
+    "archivo": "formato-768.png",
+    "ancho": 768,
+    "alto": 1188,
+    "sha256": "e6b406d0e16633ea98e9efe8673a7585754fb0834dc5cd7c372b6151d1f04a2d"
+  },
+  {
+    "archivo": "historial-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "76796585ef7a9ca62afe6866faab776e6efee9fd1d7992caf2593c0cf8fbffd2"
+  },
+  {
+    "archivo": "historial-vacio-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "93a6167a6c69df4dbe645f0e74493354fdc5b1d12b9a8bd52135bc0e7df315a6"
+  },
+  {
+    "archivo": "inicio-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "db5c5b00ab79e4da5bbfd798edae3d1baf6f7183656999620648e61d9ebff78e"
+  },
+  {
+    "archivo": "login-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "a1c2e5f09f4d9ac6b7a35c8b751c3035934b3bfe4e948af5d989ef1f57b92068"
+  },
+  {
+    "archivo": "login-bloqueado-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "3bd063c89739c01d8726ba963af39f88bc2e84458a9318490ef491d7fa9bb314"
+  },
+  {
+    "archivo": "login-error-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "1ef9eea5caffa3b3ac8d56a34ad330c845d6e25aea2e626d4e75ef9f0742aad6"
+  },
+  {
+    "archivo": "no-encontrado-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "ef4c32a089051ab4331a0272f9a5efba8d03a0c77ac2ec181b4b5e280785f98c"
+  },
+  {
+    "archivo": "nueva-canalizacion-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "1955fdcb60fdf7c3c09d6e926bae375b14cdba3ce412fa5260c05467be85dd45"
+  },
+  {
+    "archivo": "registrar-tutoria-768.png",
+    "ancho": 768,
+    "alto": 900,
+    "sha256": "142a84e323216e82d75b2eb2f6c027e1c7b2e005706ba93f56973482321d46bd"
+  },
+  {
+    "archivo": "tutorias-general-768.png",
+    "ancho": 768,
+    "alto": 1676,
+    "sha256": "5b3b77bbc55fc5b13137f7d1a03e47d2ef0cd5e4083ea80efe83149cb7e69d77"
+  },
+  {
+    "archivo": "alumnos-1280.png",
+    "ancho": 1280,
+    "alto": 1223,
+    "sha256": "2f35ae4bca728d3081d695e62637cde2867ca41de05027991f80e7761697a098"
+  },
+  {
+    "archivo": "alumnos-vacio-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "fe6472280a20a12c9cc29ac69e186501acb3c6018111afe76877a1930d8f0250"
+  },
+  {
+    "archivo": "canalizaciones-1280.png",
+    "ancho": 1280,
+    "alto": 1561,
+    "sha256": "2565b710bf7099b65f3cad62c46c5171413aa194ed791ffc04b476674313e5fb"
+  },
+  {
+    "archivo": "dialogo-canalizacion-1280.png",
+    "ancho": 1280,
+    "alto": 1561,
+    "sha256": "ff343e86ecc22627b5d3acadce547af8c485d5106c9d026fc3b49c1f7052472d"
+  },
+  {
+    "archivo": "dialogo-tutoria-1280.png",
+    "ancho": 1280,
+    "alto": 1929,
+    "sha256": "a0c8a65854b95e10f6c3b71d735a03cba5b50a03f2c8cf31b2bb6ce5d46d3292"
+  },
+  {
+    "archivo": "editar-alumno-1280.png",
+    "ancho": 1280,
+    "alto": 1222,
+    "sha256": "c3506b6c285176febc041730fe01428e5d89d88c45db7741c0eb26714ae66577"
+  },
+  {
+    "archivo": "editar-canalizacion-1280.png",
+    "ancho": 1280,
+    "alto": 988,
+    "sha256": "ec01f688df7b9259379a92cbd913d0e9cd65b37f1f5c3799e30e669346d929e3"
+  },
+  {
+    "archivo": "editar-error-1280.png",
+    "ancho": 1280,
+    "alto": 1253,
+    "sha256": "80a59a4cf6c1dd882a5d1a927d66e0df2e927e9ddfbda04b9f341fd994f4d982"
+  },
+  {
+    "archivo": "editar-tutoria-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "8399a6940de88658a9412e8cb5431f1428cf8fc8df645a9b380652f54287f9dc"
+  },
+  {
+    "archivo": "expediente-con-registros-1280.png",
+    "ancho": 1280,
+    "alto": 1929,
+    "sha256": "1ff365e9090e42131fc64739f45ee3c38e844fa2a2aa31f20f164ce4cde2e590"
+  },
+  {
+    "archivo": "expediente-vacio-1280.png",
+    "ancho": 1280,
+    "alto": 1716,
+    "sha256": "0991d13ad310512d9b3e0e65314538f91235c202282c8c59b2b66366b2a3ee3a"
+  },
+  {
+    "archivo": "expedientes-1280.png",
+    "ancho": 1280,
+    "alto": 1249,
+    "sha256": "c35c8903e8115245cd91afa14d12644f89d45a5475840d4e42a1f734487890c9"
+  },
+  {
+    "archivo": "ficha-1280.png",
+    "ancho": 1280,
+    "alto": 942,
+    "sha256": "b0968eb0b34139a69cc58472f094dbf8e491f683820f5514fb037dea589bbb40"
+  },
+  {
+    "archivo": "formato-1280.png",
+    "ancho": 1280,
+    "alto": 1228,
+    "sha256": "b561f284fbf2c198c2284ebf3fc70ee32c9cad64b377003751420768d52c956a"
+  },
+  {
+    "archivo": "historial-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "c32354ccee6131a6b48eb8bece4f283f64df959939f7f01e5c5f5a2ad9fb6955"
+  },
+  {
+    "archivo": "historial-vacio-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "18858030e5af4540295a83518deeac141b6e275205d2e57b2538a425e820d69d"
+  },
+  {
+    "archivo": "inicio-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "f602d721eda2d76ba80228c0b17dfd104fc05656b8da1437ee70789e1b5e822f"
+  },
+  {
+    "archivo": "login-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "da0778231d8c1695806b865e24e32dae06db1b79631c0025cb207e62bfea1f73"
+  },
+  {
+    "archivo": "login-bloqueado-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "35be956d8679859063a756e5c21035e1aaadbb5a2ef8b5c9ba661cd8731a8375"
+  },
+  {
+    "archivo": "login-error-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "f6ad2e4197faa0c624518d18bd802034630eb930922aa68b7ab866f02ba4cf30"
+  },
+  {
+    "archivo": "no-encontrado-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "d8411a24bd8f893388772547b22b54fbec88e4792f22db51c050e33ced84f3dd"
+  },
+  {
+    "archivo": "nueva-canalizacion-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "2d0d1e9dc0141a966ef70775c58c8b1748c3ac69921529a91c268bb2ac1b505c"
+  },
+  {
+    "archivo": "registrar-tutoria-1280.png",
+    "ancho": 1280,
+    "alto": 900,
+    "sha256": "a628484ddbc0355c853b2064cc022ebe938d96ff4599c766a44b38657e6979ae"
+  },
+  {
+    "archivo": "tutorias-general-1280.png",
+    "ancho": 1280,
+    "alto": 1485,
+    "sha256": "0a982306375a896235cbc824fba019d10b3eadd99d5b7d659111e8f048d2ea51"
+  }
+]

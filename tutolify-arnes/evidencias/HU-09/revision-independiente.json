@@ -1,0 +1,11 @@
+{
+  "base": "tutolify_test",
+  "enlaces_verificados": 8,
+  "indicadores_coinciden_sql": true,
+  "sin_desbordes": [
+    1280,
+    768,
+    390
+  ],
+  "errores_navegador": []
+}

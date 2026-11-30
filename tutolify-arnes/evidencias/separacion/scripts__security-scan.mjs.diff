@@ -1,0 +1,12 @@
+--- original/scripts/security-scan.mjs
++++ arnes/scripts/security-scan.mjs
+@@ -5,7 +5,8 @@
+ import path from 'node:path';
+ import { fileURLToPath } from 'node:url';
+ 
+-const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
++const ARNES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
++const RAIZ = path.resolve(ARNES, process.env.APP_DIR || '../Tutolify');
+ const CARPETAS = ['src', 'public', 'db'];
+ const EXT = /\.(js|mjs|cjs|html)$/i;
+ const IGNORAR = /(node_modules|[\\/]fonts[\\/]|\.min\.js$)/i;

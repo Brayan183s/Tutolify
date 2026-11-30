@@ -1,0 +1,18 @@
+--- original/tests/api/hu10-seguridad.test.mjs
++++ arnes/tests/api/hu10-seguridad.test.mjs
+@@ -1,3 +1,4 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { beforeEach,afterEach,test } from 'node:test';
+ import assert from 'node:assert/strict';
+ import fs from 'node:fs/promises';
+@@ -6,8 +7,8 @@
+ import { resetTestDatabase,startApp,httpClient,testCredentials } from '../helpers/api.mjs';
+ import { form,snapshotFiles,cleanupCreatedFiles } from '../helpers/uploads.mjs';
+ import { apiInventory,declaredApiRoutes,preparedResources,alumnoBody,tutoriaBody,canalizacionBody } from '../helpers/api-inventory.mjs';
+-import { decryptUsername,usernameHash } from '../../src/services/credentials.js';
+-import { loadConfig } from '../../src/config.js';
++const { decryptUsername,usernameHash } = await import(appFileURL('src/services/credentials.js'));
++const { loadConfig } = await import(appFileURL('src/config.js'));
+ let ctx,client,files;
+ beforeEach(async()=>{ctx=undefined;resetTestDatabase();ctx=await startApp({LOGIN_RATE_SECONDS_TEST:'900'});files=await snapshotFiles();client=httpClient(ctx.baseURL);await client.login();await client.refreshCsrf();});
+ afterEach(async()=>{if(ctx){await ctx.close();await cleanupCreatedFiles(files);}});

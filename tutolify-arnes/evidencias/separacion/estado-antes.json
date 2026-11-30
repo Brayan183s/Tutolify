@@ -1,0 +1,46 @@
+{
+  "HU-00": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T02:27:58.144Z"
+  },
+  "HU-01": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T02:55:28.640Z"
+  },
+  "HU-02": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T03:05:16.605Z"
+  },
+  "HU-03": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T03:13:50.210Z"
+  },
+  "HU-04": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T03:37:44.046Z"
+  },
+  "HU-05": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T03:57:13.407Z"
+  },
+  "HU-06": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T04:06:31.821Z"
+  },
+  "HU-07": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T04:11:45.753Z"
+  },
+  "HU-08": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T04:21:01.337Z"
+  },
+  "HU-09": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T04:29:18.130Z"
+  },
+  "HU-10": {
+    "estado": "APROBADA",
+    "fecha": "2026-11-30T16:36:22.181Z"
+  }
+}

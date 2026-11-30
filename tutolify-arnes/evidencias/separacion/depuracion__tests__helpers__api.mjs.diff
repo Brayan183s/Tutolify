@@ -1,0 +1,24 @@
+--- original-local/tests/helpers/api.mjs
++++ depurado/tests/helpers/api.mjs
+@@ -1,4 +1,4 @@
+-import { appFileURL } from './app-path.mjs';
++import { appFileURL, appPath } from './app-path.mjs';
+ import assert from 'node:assert/strict';
+ import { once } from 'node:events';
+ import { spawnSync } from 'node:child_process';
+@@ -29,9 +29,12 @@
+ 
+ export async function testCredentials(username = 'tutor.garcia') {
+   const { readFile } = await import('node:fs/promises');
+-  const content = await readFile('docs/CREDENCIALES_PRUEBA.md', 'utf8');
+-  const row = content.split('\n').find(line => line.includes('`' + username + '`'));
+-  const [usuario, contrasena, nombre] = row.split('|').slice(1, 4).map(cell => cell.trim().replace(/^`|`$/g, ''));
++  const content = await readFile(appPath('db/seed.mjs'), 'utf8');
++  const sample = content.match(/\bconst tutors = (\[[\s\S]*?\n\]);/);
++  assert.ok(sample, 'El seed debe declarar las cuentas ficticias de prueba.');
++  const row = JSON.parse(sample[1]).find(entry => entry[0] === username);
++  assert.ok(row, 'La cuenta ficticia solicitada debe existir en el seed.');
++  const [usuario, contrasena, nombre] = row;
+   return { usuario, contrasena, nombre };
+ }
+ 

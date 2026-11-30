@@ -1,0 +1,21 @@
+--- original/tests/helpers/api-inventory.mjs
++++ arnes/tests/helpers/api-inventory.mjs
+@@ -1,3 +1,4 @@
++import { appPath } from './app-path.mjs';
+ import fs from 'node:fs/promises';
+ import { form } from './uploads.mjs';
+ export const alumnoBody={nombre_completo:'Ana Sofía Martínez López',correo:'ana@itszn.edu.mx',telefono:'4981234567',carrera_id:1,semestre:1,grupo:'A'};
+@@ -16,11 +17,11 @@
+  ].map(([method,path,status,scope='session',url=path,options={}])=>({method,path:'/api'+path,url:'/api'+url,status,scope,options}));
+ }
+ export async function declaredApiRoutes(){
+- const app=await fs.readFile('src/app.js','utf8');const routes=[];
++ const app=await fs.readFile(appPath('src/app.js'),'utf8');const routes=[];
+  for(const [,name] of app.matchAll(/app\.use\('\/api',\s*(\w+)\(/g)){
+   if(name==='rateLimit')continue;
+   const imports=[...app.matchAll(/import \{([^}]+)\} from '([^']+)'/g)];const entry=imports.find(m=>m[1].split(',').some(s=>s.trim()===name));
+-  const source=await fs.readFile('src/'+entry[2].replace(/^\.\//,''),'utf8');const start=source.indexOf('export function '+name+'(');const end=source.indexOf('\nexport function ',start+1);const section=source.slice(start,end<0?undefined:end);
++  const source=await fs.readFile(appPath('src',entry[2].replace(/^\.\//,'')),'utf8');const start=source.indexOf('export function '+name+'(');const end=source.indexOf('\nexport function ',start+1);const section=source.slice(start,end<0?undefined:end);
+   for(const [,method,path] of section.matchAll(/router\.(get|post|put|delete)\('([^']+)'/g))routes.push(method.toUpperCase()+' /api'+path);
+  }
+  return routes.sort();

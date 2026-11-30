@@ -1,0 +1,9 @@
+{
+  "base": "tutolify",
+  "test": false,
+  "idleMs": 1800000,
+  "lockoutMs": 900000,
+  "maxLoginAttempts": 5,
+  "loginRateWindowMs": 900000,
+  "maxUploadBytes": 838860800
+}

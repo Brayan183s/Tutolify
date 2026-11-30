@@ -1,0 +1,14 @@
+--- original/tests/e2e/hu08-canalizaciones.spec.mjs
++++ arnes/tests/e2e/hu08-canalizaciones.spec.mjs
+@@ -1,9 +1,10 @@
++import { appFileURL } from '../helpers/app-path.mjs';
+ import { test,expect } from '@playwright/test';
+ import fs from 'node:fs/promises';
+ import { resetTestDatabase } from '../helpers/api.mjs';
+ import { loginAs,observePage,withTestDatabase } from '../helpers/browser.mjs';
+ import { wordXml,xmlText } from '../helpers/word.mjs';
+-import { hoyMexico } from '../../public/js/atencion-validacion.js';
++const { hoyMexico } = await import(appFileURL('public/js/atencion-validacion.js'));
+ const motivo=`Apoyo & orientación <script>window.__canal=1</script><img src=x onerror="window.__canal=2"> D'Angelo "texto"\nSegunda línea ñ`;
+ test.beforeEach(()=>resetTestDatabase());
+ test('T-HU08-02 errores desaparecen al corregir campos y Cancelar no guarda',async({page})=>{

@@ -1,0 +1,236 @@
+[
+  {
+    "archivo": "scripts/gate.mjs",
+    "antes": "37bd57d61161cc8a0379a6680d9b43b56f8fca32abf9c2eff1dbd5a9671cec77",
+    "despues": "315a2066027ac08e7ce1a5806fbcadb427368e15ca161aed58d3ea1da7212793",
+    "modificado": true
+  },
+  {
+    "archivo": "scripts/security-scan.mjs",
+    "antes": "3c76492bdf17b00b3413a129769e585f8852603a95b13ea40353d13119705210",
+    "despues": "aab084aa72dc84ee2cf03fdce89a15bfb97268b828b7e7227b8440aa4ed51cb7",
+    "modificado": true
+  },
+  {
+    "archivo": "scripts/db-reset.mjs",
+    "antes": "d4173b456e5610f84aa0e67e6f443e2e73b9e8371695c72be414a2b97dad3609",
+    "despues": "61857faf41f455c4c712292ddd9bd21b0417b7249d98b5cf2022a25af61eb765",
+    "modificado": true
+  },
+  {
+    "archivo": "playwright.config.mjs",
+    "antes": "56647a5798cef433af9ddbef8fac57b88ca23306823a16a92d7497214dfa2dfa",
+    "despues": "56647a5798cef433af9ddbef8fac57b88ca23306823a16a92d7497214dfa2dfa",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/helpers/app-path.mjs",
+    "antes": "1bb56fa78d8b8b0c473df8af70f85506f700f7132910bf8b66564b2dff1a0ba7",
+    "despues": "ad1a78dc7b44e773ecd06430b312816f7efab4fc9207b276bfb131e1dddcc17e",
+    "modificado": true
+  },
+  {
+    "archivo": "evidencias/separacion/comprobar-web-sola.mjs",
+    "antes": "fd4f8640f4f98617128c12c75e4a9c263c2555277197d19a3e088d6724d91e9f",
+    "despues": "9cf8de7b4737834211b2e8a6a894a86c76dbb13fdc10f7f4e688bedd14cd5128",
+    "modificado": true
+  },
+  {
+    "archivo": "tests/api/auditoria-archivos-grandes.test.mjs",
+    "antes": "d03a254086e308d4257afa02a4c05fb78b8fb5869af55c6d773890514bef38da",
+    "despues": "d03a254086e308d4257afa02a4c05fb78b8fb5869af55c6d773890514bef38da",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/auditoria-seguridad.test.mjs",
+    "antes": "ff4ad8e5c9ea6187bd6718804c0f273a45571745e47f3c8905e0f026be4a23c0",
+    "despues": "ff4ad8e5c9ea6187bd6718804c0f273a45571745e47f3c8905e0f026be4a23c0",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu00-fundaciones.test.mjs",
+    "antes": "b3938274680c66ccf797191e73749bbe8108d7cfd5fefa9653611cb28351685d",
+    "despues": "b3938274680c66ccf797191e73749bbe8108d7cfd5fefa9653611cb28351685d",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu01-autenticacion.test.mjs",
+    "antes": "55874d07514e22c0b8c372c40450896ab6e2d28cd429d512110fcac52ce603bc",
+    "despues": "55874d07514e22c0b8c372c40450896ab6e2d28cd429d512110fcac52ce603bc",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu02-alumnos.test.mjs",
+    "antes": "ae0c4cdc4ffd673ee96e41740ee743c4fab068779472b1f814546a312e4ef58a",
+    "despues": "ae0c4cdc4ffd673ee96e41740ee743c4fab068779472b1f814546a312e4ef58a",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu03-expediente.test.mjs",
+    "antes": "cd8006486804c9257477302d6f25666857a104630bf22404922333b8339937b9",
+    "despues": "cd8006486804c9257477302d6f25666857a104630bf22404922333b8339937b9",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu04-fichas.test.mjs",
+    "antes": "bdb99ace57a3d7631a6d3b4a7c676d51ccc400265b0915a1a856970947723173",
+    "despues": "bdb99ace57a3d7631a6d3b4a7c676d51ccc400265b0915a1a856970947723173",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu05-editar.test.mjs",
+    "antes": "60771cc2c019c9c1b41659af330927627718804627a556e4c8e39202e35854ed",
+    "despues": "60771cc2c019c9c1b41659af330927627718804627a556e4c8e39202e35854ed",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu06-tutorias.test.mjs",
+    "antes": "ae794f3c22575cc101e2412dd340cc51bae39362acaa93ed7ae7d09a77c3b081",
+    "despues": "ae794f3c22575cc101e2412dd340cc51bae39362acaa93ed7ae7d09a77c3b081",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu07-historial.test.mjs",
+    "antes": "689d83de7b5bb6b859b210a3dbf26f72582978942fd5f5a0032254107c8042de",
+    "despues": "689d83de7b5bb6b859b210a3dbf26f72582978942fd5f5a0032254107c8042de",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu08-canalizaciones.test.mjs",
+    "antes": "c2f8608101de6e541b48683c3150e8b22c9fb283f71eb719244c4b18128e2649",
+    "despues": "c2f8608101de6e541b48683c3150e8b22c9fb283f71eb719244c4b18128e2649",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu09-centralizacion.test.mjs",
+    "antes": "2e896fd3f9ca3dc4e9a911c66b48b85c348d6cd9f5082b5f1ca4b67bceb74f13",
+    "despues": "2e896fd3f9ca3dc4e9a911c66b48b85c348d6cd9f5082b5f1ca4b67bceb74f13",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/api/hu10-seguridad.test.mjs",
+    "antes": "e1c4d7291c8827d448cb436df3d4fcd88601b2f8ba56454788d697385d980e12",
+    "despues": "e1c4d7291c8827d448cb436df3d4fcd88601b2f8ba56454788d697385d980e12",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/auditoria-foco-fecha.spec.mjs",
+    "antes": "5d62b947c51040af0fcd128ea8ecec24c2254e389fc3882cc3f653c62f2cf2e1",
+    "despues": "5d62b947c51040af0fcd128ea8ecec24c2254e389fc3882cc3f653c62f2cf2e1",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/auditoria-recorrido-completo.spec.mjs",
+    "antes": "f90edfe11133dcd17c7604b2399d841f5de304057933be0632c5bacde19f53ba",
+    "despues": "f90edfe11133dcd17c7604b2399d841f5de304057933be0632c5bacde19f53ba",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu00-fundaciones.spec.mjs",
+    "antes": "6757ef57f163e28504accfd7cd0ff30907f8a6a299e63409486684edf6ee6321",
+    "despues": "6757ef57f163e28504accfd7cd0ff30907f8a6a299e63409486684edf6ee6321",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu01-autenticacion.spec.mjs",
+    "antes": "03a3784e67acfe3596b67f293ea13d9b89fcce56b87aa2d63145a64568604132",
+    "despues": "03a3784e67acfe3596b67f293ea13d9b89fcce56b87aa2d63145a64568604132",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu02-alumnos.spec.mjs",
+    "antes": "42890bf7a81319999fe95881141d99be84d4fe383df88c39845ab27df2ace1ab",
+    "despues": "42890bf7a81319999fe95881141d99be84d4fe383df88c39845ab27df2ace1ab",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu03-expediente.spec.mjs",
+    "antes": "b2aed25bd80e7c6902f8f6853717706e3741d77572688b4a9f2e8e2fbdea82a4",
+    "despues": "b2aed25bd80e7c6902f8f6853717706e3741d77572688b4a9f2e8e2fbdea82a4",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu04-fichas.spec.mjs",
+    "antes": "4c4cfafe1bbea341bb27914ea0ad800ac3ae22437b17d645d6d8e5cd04e973f3",
+    "despues": "4c4cfafe1bbea341bb27914ea0ad800ac3ae22437b17d645d6d8e5cd04e973f3",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu05-editar.spec.mjs",
+    "antes": "200cbe4e35f629479d99d0e11fff032b83a2c729f0124d3ca8cdcc9c42ed3aca",
+    "despues": "200cbe4e35f629479d99d0e11fff032b83a2c729f0124d3ca8cdcc9c42ed3aca",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu06-tutorias.spec.mjs",
+    "antes": "a7016f2281da7a095b6cc06f0fade384fa158e251a9d0746d119638154e7e2b4",
+    "despues": "a7016f2281da7a095b6cc06f0fade384fa158e251a9d0746d119638154e7e2b4",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu07-historial.spec.mjs",
+    "antes": "79fd6c91e35bb1692f74bdcba0421aaf18caf9330dfc2d0bf414cf94125ce2ce",
+    "despues": "79fd6c91e35bb1692f74bdcba0421aaf18caf9330dfc2d0bf414cf94125ce2ce",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu08-canalizaciones.spec.mjs",
+    "antes": "6bdc8f1c3f948cbd4ff5db781e5f86eeda6100634991ed10fe386cacca996f89",
+    "despues": "6bdc8f1c3f948cbd4ff5db781e5f86eeda6100634991ed10fe386cacca996f89",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu09-centralizacion.spec.mjs",
+    "antes": "235ff130ea1940d347d3fa10a12c8ab57d26e13bd413121d04e99bf5be6f37dc",
+    "despues": "235ff130ea1940d347d3fa10a12c8ab57d26e13bd413121d04e99bf5be6f37dc",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/e2e/hu10-seguridad.spec.mjs",
+    "antes": "519ebfef0fb57e35a6ad5ee024979703bd0be689cca218bda00e92e256a7e3d1",
+    "despues": "519ebfef0fb57e35a6ad5ee024979703bd0be689cca218bda00e92e256a7e3d1",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/helpers/api-inventory.mjs",
+    "antes": "5491622e7d7cd61902e118cb4e8477e22c5140933e99d38ba3f2959804c09a98",
+    "despues": "5491622e7d7cd61902e118cb4e8477e22c5140933e99d38ba3f2959804c09a98",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/helpers/api.mjs",
+    "antes": "bb0298bd1346f7be28c3972337d46ad2b9321ba34085e2c0c76557692678cc4c",
+    "despues": "ef5a43618e5346905a220baf0b6a639850ac2dcea423e59e046f4bf34b873a44",
+    "modificado": true
+  },
+  {
+    "archivo": "tests/helpers/auditoria-servidor.mjs",
+    "antes": "6fd81dac538694f59c0e1959a8e5b176ce580335ceaa0e550508fbb71c39b263",
+    "despues": "6fd81dac538694f59c0e1959a8e5b176ce580335ceaa0e550508fbb71c39b263",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/helpers/browser.mjs",
+    "antes": "259262266e64c53460b9ce308ee5d146aa2645b7ff82c9423bfe39c30cc3b0ea",
+    "despues": "259262266e64c53460b9ce308ee5d146aa2645b7ff82c9423bfe39c30cc3b0ea",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/helpers/global-setup.mjs",
+    "antes": "b5d8140bbe01626bb6938853e72dc6568de09ad177b71b24fe538c2f66441248",
+    "despues": "b5d8140bbe01626bb6938853e72dc6568de09ad177b71b24fe538c2f66441248",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/helpers/uploads.mjs",
+    "antes": "82e49aef6041263f6655aac6bdd506515101d3d8aad6af1cca93c754c42aeb74",
+    "despues": "82e49aef6041263f6655aac6bdd506515101d3d8aad6af1cca93c754c42aeb74",
+    "modificado": false
+  },
+  {
+    "archivo": "tests/helpers/word.mjs",
+    "antes": "fdb7707025e31d65f574ea52e8454f933a6cd0fd0fcc7074e6fbf99e5fa7548a",
+    "despues": "fdb7707025e31d65f574ea52e8454f933a6cd0fd0fcc7074e6fbf99e5fa7548a",
+    "modificado": false
+  }
+]

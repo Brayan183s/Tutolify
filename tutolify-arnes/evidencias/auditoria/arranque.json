@@ -1,0 +1,36 @@
+{
+  "copia": "tmp/auditoria-arranque",
+  "base": "tutolify_test",
+  "pasos": [
+    {
+      "comando": "npm install --offline --no-audit --no-fund --cache <RUTA_LOCAL>",
+      "codigo": 0
+    },
+    {
+      "comando": "npm run keys",
+      "codigo": 0
+    },
+    {
+      "comando": "npm run db:reset:test",
+      "codigo": 0
+    },
+    {
+      "comando": "npm run dev",
+      "estadoHTTP": 200,
+      "servidorIniciado": true
+    }
+  ],
+  "originalHashes": {
+    "package.json": "cea56a6192985e03c7a2ec39882bfad7ccaac589440899493e15e665b9029f25",
+    "package-lock.json": "b5c93a25870b40149a56e32e7a086410cdee1f9eae6c932437a5fd19ff8f8f3f",
+    ".env": "240ab41e1a03f6c1a2d4f8888b89d2405f7091e1f70b069f3719c53297008357"
+  },
+  "instalacionSinPaquetesNuevos": true,
+  "lockOriginalIntacto": true,
+  "diferenciasVersiones": [],
+  "originalesIntactos": {
+    "package.json": true,
+    "package-lock.json": true,
+    ".env": true
+  }
+}

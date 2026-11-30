@@ -1,0 +1,16 @@
+{
+  "base": "tutolify_test",
+  "basePrincipalNoAccedida": true,
+  "carpetaSinEnvOriginal": true,
+  "clavesNuevasValidasYConservadas": true,
+  "dbInitRechazaBaseConTablasSinCambios": true,
+  "seed": {
+    "tutores": 3,
+    "alumnos": 24
+  },
+  "loginPaginaHTTP": 200,
+  "loginPruebaHTTP": 200,
+  "inicioAutenticadoHTTP": 200,
+  "npmDevFunciona": true,
+  "temporalesEliminados": true
+}

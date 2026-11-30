@@ -1,0 +1,48 @@
+{
+  "base": "tutolify_test",
+  "archivos": [
+    {
+      "nombre": "ficha.pdf.exe",
+      "estado": 415,
+      "contenido": "MZ falso"
+    },
+    {
+      "nombre": "ficha.exe.pdf",
+      "estado": 415,
+      "contenido": "MZ falso"
+    },
+    {
+      "nombre": "../../ficha.pdf",
+      "estado": 201,
+      "contenido": "PDF real"
+    },
+    {
+      "nombre": "ficha.pdf.pdf",
+      "estado": 201,
+      "contenido": "PDF real"
+    }
+  ],
+  "recursos": [
+    {
+      "ruta": "/storage",
+      "estado": 404
+    },
+    {
+      "ruta": "/storage/fichas",
+      "estado": 404
+    },
+    {
+      "ruta": "/.env",
+      "estado": 404
+    },
+    {
+      "ruta": "/src",
+      "estado": 404
+    },
+    {
+      "ruta": "/src/app.js",
+      "estado": 404
+    }
+  ],
+  "cookieRobadaTrasLogout": 401
+}
