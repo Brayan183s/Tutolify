@@ -12,7 +12,7 @@ export function validateTutoria(data) {
   const campos={};
   if (!value.alumno_id) campos.alumno_id='Selecciona un alumno.';
   if (!['entrevista_inicial','atencion_individual'].includes(value.tipo)) campos.tipo='Selecciona el tipo de atención.';
-  if (!fechaValida(value.fecha) || value.fecha > hoyMexico()) campos.fecha='Escribe una fecha válida que no sea futura.';
+  if (!fechaValida(value.fecha)) campos.fecha='Escribe una fecha válida.';
   if (typeof value.observaciones !== 'string' || value.observaciones.trim().length < 5 || value.observaciones.length > 2000) campos.observaciones='Escribe observaciones de 5 a 2000 caracteres.';
   return {value,campos};
 }
